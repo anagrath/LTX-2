@@ -135,6 +135,15 @@ def parser():
 
 
 def glm_state():
+    # Media models are exclusive; parked CPU workers do not own the RTX.
+    import importlib.util
+    guard_path = Path('/home/anagrath/ai/code/Granite-Speech/gpu_guard.py')
+    if guard_path.exists():
+        spec = importlib.util.spec_from_file_location('_ltx_media_guard', guard_path)
+        guard = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(guard)
+        if guard.media_owners():
+            raise RuntimeError('Park image/speech GPU models before starting LTX')
     state=json.loads(subprocess.check_output(['/usr/bin/python3',
         '/home/anagrath/ai/code/stripe-runtime-worktrees/prefill-critical-20261102/python/draft_model.py','status'],text=True))
     if state['draft_loaded'] or state['worker_running']:
