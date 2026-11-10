@@ -1,5 +1,12 @@
 # Local LTX work on Ripper3
 
+Owner correction November10: LTX must not render lettering or subtitles. All
+intentional text is added separately with ffmpeg/deterministic graphics after
+agreement with the owner. A negative prompt is not proof of compliance: inspect
+the actual opening and each spoken section for burned-in generated text. Do not
+accept a take with generated captions even if their wording looks correct. The
+counting preamble v2 violated this rule and needs replacement; it is not approved.
+
 For the baby JE counting-song project, the owner selected landscape as the main
 episode format and portrait for Reels. Use the supplied ACE-Step track as fixed
 audio rather than generating music separately for each video window. Optional
