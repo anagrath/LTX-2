@@ -57,6 +57,34 @@ class WorkerTests(unittest.TestCase):
         self.assertTrue(args.keep_auxiliary_models)
         self.assertEqual(args.decoder_mode,'chunked_compile')
 
+    def test_audio_jobs_preserve_landscape_and_require_absolute_audio(self):
+        config=argparse.Namespace(compile=True,decoder_mode='chunked_compile')
+        job={'output_dir':'/output/new','image':'/reference.png','story_plan':'/plan.json',
+             'audio':'/song.wav','width':1024,'height':576}
+        args=job_args(job,config)
+        self.assertEqual(args.audio,Path('/song.wav'))
+        self.assertEqual((args.width,args.height),(1024,576))
+        self.assertIsNone(job_args({k:v for k,v in job.items() if k!='audio'},config).audio)
+        with self.assertRaises(ValueError):job_args({**job,'audio':'relative.wav'},config)
+        config.scene_cache_dir=Path('/native-scene-cache')
+        with self.assertRaisesRegex(ValueError,'scene cache'):job_args(job,config)
+
+    def test_submit_cli_accepts_audio_without_enabling_native_scene_cache(self):
+        import contextlib
+        import io
+        from unittest.mock import patch
+        import ripper3_ltx_worker
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);job_path=root/'input.json'
+            job={'output_dir':'/output/new','image':'/reference.png',
+                 'story_plan':'/plan.json','audio':'/song.wav','width':1024,'height':576}
+            job_path.write_text(json.dumps(job))
+            with patch('sys.argv',['worker','submit','--queue',str(root/'queue'),'--job',str(job_path)]),contextlib.redirect_stdout(io.StringIO()):
+                ripper3_ltx_worker.main()
+            queued=list((root/'queue').glob('*.job.json'))
+            self.assertEqual(len(queued),1)
+            self.assertEqual(json.loads(queued[0].read_text()),job)
+
 
 if __name__ == '__main__':
     unittest.main()

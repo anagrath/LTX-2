@@ -81,12 +81,17 @@ def write_json(path, value):
 
 
 def job_args(job, config):
-    allowed = {'action', 'output_dir', 'image', 'story_plan', 'num_frames', 'chunk_frames', 'carry_frames', 'seed', 'previous_scene_key'}
+    allowed = {'action', 'output_dir', 'image', 'story_plan', 'num_frames', 'chunk_frames', 'carry_frames', 'seed', 'previous_scene_key', 'audio', 'width', 'height'}
     unknown = set(job) - allowed
     if unknown:
         raise ValueError(f'Unknown job fields: {sorted(unknown)}')
     if job.get('previous_scene_key') is not None and not getattr(config, 'scene_cache_dir', None):
         raise ValueError('previous_scene_key requires --scene-cache-dir; it is an artifact dependency, not hidden-state continuation')
+    if job.get('audio') is not None:
+        if not Path(job['audio']).is_absolute():
+            raise ValueError('audio must be an absolute local path')
+        if getattr(config, 'scene_cache_dir', None):
+            raise ValueError('Audio-driven jobs do not use the native scene cache')
     action = job.get('action', 'render')
     if action not in ('render', 'prewarm'):
         raise ValueError('action must be render or prewarm')
@@ -95,8 +100,8 @@ def job_args(job, config):
         if name not in job or not Path(job[name]).is_absolute():
             raise ValueError(f'{name} must be an absolute path')
     return argparse.Namespace(**{**{'num_frames':145, 'chunk_frames':145, 'carry_frames':0, 'seed':42,
-        'output_dir':None, 'image':None, 'action':action}, **job,
-        **{name:Path(job[name]) for name in ('output_dir','image','story_plan') if job.get(name) is not None},
+        'output_dir':None, 'image':None, 'audio':None, 'width':576, 'height':1024, 'action':action}, **job,
+        **{name:Path(job[name]) for name in ('output_dir','image','story_plan','audio') if job.get(name) is not None},
         'compile':config.compile, 'decoder_mode':config.decoder_mode, 'keep_auxiliary_models':True})
 
 
@@ -239,6 +244,9 @@ def serve(config):
                 write_json(status,info)
                 # run_job checks the live draft/worker state before every request.
                 try:
+                    if args.audio is not None:
+                        from ripper3_audio_video import run_audio_job
+                        return run_audio_job(args, pipeline)
                     if getattr(config,'scene_cache_dir',None):
                         glm_state()
                         checkpoint = artifacts()
@@ -293,7 +301,8 @@ def main():
         serve(config)
     elif config.command == 'submit':
         job = json.loads(config.job.read_text())
-        job_args(job,argparse.Namespace(compile=True,decoder_mode='chunked_compile',scene_cache_dir=True))
+        job_args(job,argparse.Namespace(compile=True,decoder_mode='chunked_compile',
+            scene_cache_dir=not bool(job.get('audio'))))
         directory = config.queue.resolve()
         directory.mkdir(parents=True,exist_ok=True,mode=0o700)
         path = directory/(f'{time.time_ns():020d}-'+uuid.uuid4().hex+'.job.json')

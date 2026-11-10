@@ -1,5 +1,13 @@
 # Local LTX work on Ripper3
 
+For the baby JE counting-song project, the owner selected landscape as the main
+episode format and portrait for Reels. Use the supplied ACE-Step track as fixed
+audio rather than generating music separately for each video window. Optional
+`audio`/`width`/`height` jobs use `ripper3_audio_video.py`; see RIPPER3-RUNNER.md.
+Keep the baby reference identity and home setting. Precise educational quantities
+and labels are deterministic overlays aligned to the actual vocal recording.
+Do not change the song or claim perfect lip sync from successful generation.
+
 For future JE creative work, first read the canonical workflow and full examples
 at `/home/anagrath/Code/elschema/helpers/marketing/JE-VIDEO-WORKFLOW.md`, linked from
 that repo's MARKETING-WORKER.md. It covers clean-frame/new-scene image generation,

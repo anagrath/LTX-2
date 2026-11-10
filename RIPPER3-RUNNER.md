@@ -1,5 +1,48 @@
 # Ripper3 native LTX runner
 
+## Supplied-audio landscape jobs
+
+The owner requested continuous music first, then video driven by that approved
+track. Optional `audio`, `width` and `height` job fields select
+`ripper3_audio_video.py` instead of native joint audio generation. Example:
+
+```json
+{
+  "output_dir": "/absolute/fresh-output",
+  "image": "/absolute/landscape-reference.png",
+  "story_plan": "/absolute/prompts.json",
+  "audio": "/absolute/approved-song.wav",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 2041,
+  "chunk_frames": 313,
+  "carry_frames": 25,
+  "seed": 62
+}
+```
+
+The plan needs one visual prompt per generated window. Do not quote lyrics in
+the visual prompts: the supplied waveform supplies the performance. This local
+distilled composition reuses upstream audio VAE encoding, per-window source
+audio slicing, frozen audio in both denoising stages and original-waveform
+passthrough at decode. It retains the worker's prepared weights, caption cache,
+streaming transformer and progressive CPU encoding. It differs from the guided
+upstream A2Vid CLI and does not require downloading a second full transformer.
+
+Dimensions must be multiples of64; frame/window sizes retain their causal-grid
+requirements. The existing native portrait path is unchanged for jobs without
+`audio`. Audio jobs deliberately reject the opt-in native scene artifact cache
+because that cache's identity does not include a source soundtrack. Supply a new
+landscape reference rather than stretching the portrait image. Precise counting
+objects/labels should be composited deterministically, timed to the actual song.
+The music performance is preserved, but mouth-sync quality still needs review.
+
+CPU coverage: `python -m unittest test_ripper3_ltx_worker test_ripper3_audio_video -v`.
+The audio test verifies contiguous, unchanged source samples across chunk joins,
+including a source shorter than the video grid. Original media and previous
+portrait outputs remain intact. Local song/scene evidence lives under
+`outputs/ltx/baby-je-landscape-20261109-inputs` outside Git.
+
 For the complete JE creative process and executable sample plans/jobs, read
 `/home/anagrath/Code/elschema/helpers/marketing/JE-VIDEO-WORKFLOW.md` (helpers repo,
 linked from MARKETING-WORKER.md). This document covers runner operation; the
