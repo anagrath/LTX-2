@@ -1,5 +1,15 @@
 # Local LTX work on Ripper3
 
+Latest owner request: make the same baby JE episode format for shapes, using
+original general shape-recognition content rather than company curriculum data.
+Inputs are `outputs/ltx/baby-je-shapes-20261110-inputs`; use its visual-plan.json
+and render-job.json. Circle, square, triangle and rectangle drawings, side/corner
+labels, rotation and uniform scaling are deterministic post-production graphics.
+Keep the successful home reference and visual-only prompt. Long ASR initially
+missed the circle verse and square opening; focused original-source checks
+recovered them. Replacement verse takes remain unused. The shared QA reservation
+delayed rendering; run-after-qa.py waits for normal release and never bypasses it.
+
 Latest owner brief November10: recreate the entire counting soundtrack with
 ACE (spoken introduction plus all song sections), then make a fresh audio-driven
 LTX video. This explicitly permits a new song take; preserve earlier audio/video

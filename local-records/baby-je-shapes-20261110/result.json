@@ -1,0 +1,104 @@
+{
+  "status": "review_ready",
+  "request": "Original shape naming episode in the same format as counting; no company curriculum lookup or alignment claim.",
+  "inputs_directory": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-inputs",
+  "job": {
+    "output_dir": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-render",
+    "image": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-20261109-inputs/home-landscape.png",
+    "story_plan": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-inputs/visual-plan.json",
+    "audio": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - ACE v1.wav",
+    "width": 1024,
+    "height": 576,
+    "num_frames": 2361,
+    "chunk_frames": 313,
+    "carry_frames": 25,
+    "seed": 72
+  },
+  "audio": {
+    "intro_source": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-intro/88b1a535-78b5-c831-233d-230abda9b2e6.wav",
+    "intro_source_bounds": [
+      0,
+      8.15
+    ],
+    "song_source": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-song/b970a3f1-fa76-5887-71b5-1a7d2cf7f4f2.wav",
+    "song_source_bounds": [
+      0,
+      90
+    ],
+    "audio_output": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - ACE v1.wav",
+    "duration_seconds": 98.15,
+    "source_intro_take": 1,
+    "source_song_take": 1,
+    "replacement_verse_takes_used": false,
+    "curriculum_source": "None: original shape naming content requested by owner.",
+    "validation": "Focused circle recognition recovered curved edge and no corners; focused square recognition recovered four equal straight sides and four corners. Later verses name triangle three sides/three corners and displayed non-square rectangle four sides/four corners, with two long and two short sides."
+  },
+  "shapes": [
+    "circle",
+    "square",
+    "triangle",
+    "rectangle"
+  ],
+  "graphics_review": "Board preview inspected: circle has curved boundary and zero corners; square four equal sides/four corners; triangle three sides/three corners; displayed rectangle four sides/four corners. Rotation/uniform scaling preserve names.",
+  "transcription_note": "Long mixed-episode ASR omitted first-verse lines; focused original-source recognition recovered them. Preserve disagreeing ASR readings and do not use transcripts as proof of exact speech.",
+  "shared_compute": "Waited for owner-authorized QA reservation; normal video mode selected after release. No test workload overridden.",
+  "delivery": {
+    "status": "review_ready",
+    "curriculum_source": "None: original general shapes episode requested by the owner.",
+    "audio": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - ACE v1.wav",
+    "video_duration_seconds": 98.375,
+    "audio_duration_seconds": 98.15,
+    "render_wall_seconds": 519.0877520610811,
+    "review": "Opening sampled every half second and episode overview inspected before compositing; no generated lettering observed. Exact shape drawings and labels added in post-production; landscape contact sheet and portrait preview reviewed. Owner approval and perfect speech/mouth synchronization are not asserted.",
+    "outputs": {
+      "landscape": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - Landscape v1.mp4",
+        "url": "http://192.168.0.3:8768/45ZhNTP5UZI4w74jWdOOx1cG/landscape.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1024,
+            "height": 576,
+            "duration": "98.375000",
+            "nb_frames": "2361"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "98.150000",
+            "nb_frames": "4602"
+          }
+        ]
+      },
+      "portrait": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - Portrait v1.mp4",
+        "url": "http://192.168.0.3:8768/45ZhNTP5UZI4w74jWdOOx1cG/portrait.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 576,
+            "height": 1024,
+            "duration": "98.375000",
+            "nb_frames": "2361"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "98.150000",
+            "nb_frames": "4602"
+          }
+        ]
+      }
+    },
+    "audio_hashes": {
+      "raw": "SHA256=2b3b8587aef8d6f6da9704b3d51b49e294222d6d761aed8d916331cfafea798d",
+      "landscape": "SHA256=2b3b8587aef8d6f6da9704b3d51b49e294222d6d761aed8d916331cfafea798d",
+      "portrait": "SHA256=2b3b8587aef8d6f6da9704b3d51b49e294222d6d761aed8d916331cfafea798d"
+    },
+    "same_continuous_audio_in_all_exports": true
+  }
+}
