@@ -18,6 +18,15 @@ import ripper3_je_native as native
 
 
 class StreamingOutputTests(unittest.TestCase):
+    def test_native_story_forwards_landscape_geometry_and_keeps_portrait_default(self):
+        for dimensions,expected in (({},(576,1024)),({'width':1024,'height':576},(1024,576))):
+            args=SimpleNamespace(chunk_frames=265,carry_frames=0,seed=63,
+                num_frames=265,image=Path('/reference.png'),**dimensions)
+            with patch.object(native,'prepare_story_run',side_effect=RuntimeError('prepared')) as prepare:
+                with self.assertRaisesRegex(RuntimeError,'prepared'):
+                    native._story_chunks(None,args,{'prompts':['spoken introduction']})
+            self.assertEqual((prepare.call_args.kwargs['width'],prepare.call_args.kwargs['height']),expected)
+
     def test_split_is_lazy_releases_historical_video_and_copies_audio_to_cpu(self):
         events=[]
         video_refs=[]

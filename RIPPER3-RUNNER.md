@@ -49,6 +49,15 @@ linked from MARKETING-WORKER.md). This document covers runner operation; the
 marketing guide covers scene-reference creation, scripting/cadence, A/B editorial
 assembly, owner review, Google Drive delivery and the asset CSV.
 
+Native joint speech/video jobs also honor `width` and `height` (positive
+multiples of64), with the historical576x1024 portrait defaults unchanged. This
+allows a spoken landscape introduction to precede an existing song without
+regenerating that song. For the November10 baby JE introduction, exact dialogue,
+render job and edit commands are preserved in
+`outputs/ltx/baby-je-preamble-20261110-inputs` outside Git. The introduction uses
+native LTX speech; the existing ACE song follows at normal speed with no vocal
+overlap. Joining the two is an editorial cut, not latent-state continuation.
+
 Use this checkout's `.venv`. GLM stays serving; its draft model and dedicated RTX
 worker must be off. The runner checks this before every job. No network service
 or automatic boot service is installed by these scripts.

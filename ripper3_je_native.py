@@ -61,7 +61,8 @@ def _story_chunks(pipeline, args, plan):
     config=ChunkConfig(chunk_pixel_frames=args.chunk_frames,next_video_carry_frames=args.carry_frames)
     prompts=plan['prompts']
     frame_rate=24
-    ctx,contexts=prepare_story_run(pipeline,prompts,seed=args.seed,height=1024,width=576,
+    ctx,contexts=prepare_story_run(pipeline,prompts,seed=args.seed,
+        height=getattr(args,'height',1024),width=getattr(args,'width',576),
         frame_rate=24,num_frames=args.num_frames,
         images=[ImageConditioningInput.at(str(args.image),0,1.0)],color_space=None,
         enhance_prompt=False,enhance_static_cache=False,vae_dtype=None,tiling_config=AUTO_TILING,
@@ -128,6 +129,8 @@ def parser():
     p.add_argument('--carry-frames',type=int,default=0)
     p.add_argument('--story-plan',type=Path,required=True)
     p.add_argument('--seed',type=int,default=42)
+    p.add_argument('--width',type=int,default=576)
+    p.add_argument('--height',type=int,default=1024)
     p.add_argument('--compile',action='store_true',help='Compile transformer blocks without CUDA graphs for CPU offload')
     p.add_argument('--decoder-mode',choices=['chunked_eager','chunked_compile','combined_compile'],default='chunked_compile')
     p.add_argument('--no-keep-auxiliary-models',dest='keep_auxiliary_models',action='store_false',default=True)
@@ -168,13 +171,16 @@ def build_pipeline(*, compile_transformer=False, decoder_mode='chunked_compile')
 def run_job(args, pipeline=None):
     if args.num_frames<1 or (args.num_frames-1)%8:
         raise ValueError('Target frames must be 8*k+1')
+    width,height=getattr(args,'width',576),getattr(args,'height',1024)
+    if width<64 or height<64 or width%64 or height%64:
+        raise ValueError('Dimensions must be positive multiples of 64')
     state=glm_state()
     output=args.output_dir.resolve();output.mkdir(parents=True,exist_ok=True)
     if (output/'video.mp4').exists() or (output/'result.json').exists():
         raise ValueError('Choose a fresh output directory')
     report={'status':'running','native_audio':True,'external_tts':False,
             'dub_it_loaded':False,'audio_reference_used':False,'loras':[],
-            'target_frames':args.num_frames,'image':str(args.image),
+            'target_frames':args.num_frames,'image':str(args.image),'width':width,'height':height,
             'seed':args.seed,'glm_state':state,'sampler':'official LTX-2.5 Euler ancestral',
             'optimizations':{'single_encoder_lifetime':True,'persistent_streaming_transformer':True,
                              'compile':args.compile,'cuda_graphs':False,
