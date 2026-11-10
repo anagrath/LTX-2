@@ -1,0 +1,136 @@
+{
+  "status": "review_ready",
+  "owner_direction": "Recreate complete audio with introduction, then fresh fixed-audio LTX; no generated lettering/subtitles. Preserve previous versions.",
+  "inputs_directory": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-inputs",
+  "audio_assembly": {
+    "output": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Complete Counting Episode - ACE v3.wav",
+    "intro_source": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio-take3/efccede4-a011-4b76-d6da-3946d2c1f652.wav",
+    "intro_source_bounds": [
+      2,
+      13.125
+    ],
+    "intro_duration": 11.125,
+    "song_source": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-song-recreated/8f71a2f6-182c-c3aa-7218-c46e22e3dd86.wav",
+    "song_source_bounds": [
+      2,
+      85
+    ],
+    "song_start_in_episode": 11.125,
+    "duration": 94.125,
+    "song_recreated_from_original_blueprint": true,
+    "song_pcm_verification": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-inputs/song-recreation-verification.json",
+    "edits": "Remove introductory vocalization and repeated invitation; remove song opening Ah vocalization. Edge de-click fades only. No voice overlap or tempo change."
+  },
+  "song_recreation": {
+    "same_decoded_pcm": true,
+    "old": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - How Many Balls - ACE Song v1.wav",
+    "new": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-song-recreated/8f71a2f6-182c-c3aa-7218-c46e22e3dd86.wav",
+    "old_pcm_sha256": "7cb7cc8b32f7aadd22c9f4e728fd1bf3b844b06474f9487caa4c00bbfdee2933",
+    "new_pcm_sha256": "7cb7cc8b32f7aadd22c9f4e728fd1bf3b844b06474f9487caa4c00bbfdee2933",
+    "generation_s": 2.377033881028183
+  },
+  "render_job": {
+    "output_dir": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-render-clean",
+    "image": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-20261109-inputs/home-landscape.png",
+    "story_plan": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-inputs/visual-only-full-plan.json",
+    "audio": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Complete Counting Episode - ACE v3.wav",
+    "width": 1024,
+    "height": 576,
+    "num_frames": 2265,
+    "chunk_frames": 313,
+    "carry_frames": 25,
+    "seed": 72
+  },
+  "counting_totals": [
+    1,
+    2,
+    3,
+    3,
+    4,
+    5,
+    5
+  ],
+  "all_count_runs_observed": true,
+  "candidate_notes": "Joint narration/song attempts merged or omitted verses. Selected the complete clean introduction from planner-free take3; recreated the working song from its saved original semantic plan. Trimmed initial vocalizations and repeated invitation.",
+  "generation_seconds": {
+    "audio-receipt.json": 28.27253643993754,
+    "audio-receipt-take2.json": 32.01869492791593,
+    "audio-receipt-take3.json": 2.940921904053539,
+    "audio-receipt-song-only.json": 22.86578182701487,
+    "audio-receipt-song-recreated.json": 2.377033881028183
+  },
+  "rejected_first_video": {
+    "reason": "Generated garbled subtitles visible in opening and episode contact sheets; not delivered",
+    "wall_s": 501.3382047349587,
+    "output_dir": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-render"
+  },
+  "visual_only_smoke": {
+    "status": "completed",
+    "model": "LTX-2.5 distilled",
+    "audio_conditioned": true,
+    "audio_regenerated": false,
+    "width": 1024,
+    "height": 576,
+    "frames": 313,
+    "fps": 24,
+    "seed": 72,
+    "wall_s": 61.635972112067975
+  },
+  "delivery": {
+    "status": "review_ready",
+    "duration_seconds": 94.375,
+    "soundtrack": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Complete Counting Episode - ACE v3.wav",
+    "render_wall_seconds": 447.085620466969,
+    "review": "Half-second opening samples and episode overview inspected; no generated lettering seen. Final counting graphics reviewed separately. No claim of owner approval or perfect mouth synchronization.",
+    "outputs": {
+      "landscape": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Complete Counting Episode - Landscape v3.mp4",
+        "url": "http://192.168.0.3:8767/qwH4ch7wsfv3kPHKoVJjPhpZ/landscape.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1024,
+            "height": 576,
+            "duration": "94.375000",
+            "nb_frames": "2265"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "94.125000",
+            "nb_frames": "4414"
+          }
+        ]
+      },
+      "portrait": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Complete Counting Episode - Portrait v3.mp4",
+        "url": "http://192.168.0.3:8767/qwH4ch7wsfv3kPHKoVJjPhpZ/portrait.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 576,
+            "height": 1024,
+            "duration": "94.375000",
+            "nb_frames": "2265"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "94.125000",
+            "nb_frames": "4414"
+          }
+        ]
+      }
+    },
+    "aac_hashes": {
+      "raw": "SHA256=d53b22e18e5094e1ee58c74fc4e07d93828deee5e3bb8484a131cd1ec16ad27b",
+      "landscape": "SHA256=d53b22e18e5094e1ee58c74fc4e07d93828deee5e3bb8484a131cd1ec16ad27b",
+      "portrait": "SHA256=d53b22e18e5094e1ee58c74fc4e07d93828deee5e3bb8484a131cd1ec16ad27b"
+    },
+    "audio_unchanged_between_render_and_both_exports": true
+  }
+}

@@ -1,11 +1,23 @@
 # Local LTX work on Ripper3
 
+Latest owner brief November10: recreate the entire counting soundtrack with
+ACE (spoken introduction plus all song sections), then make a fresh audio-driven
+LTX video. This explicitly permits a new song take; preserve earlier audio/video
+versions. Current working evidence is
+`/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-inputs`.
+
 Owner correction November10: LTX must not render lettering or subtitles. All
 intentional text is added separately with ffmpeg/deterministic graphics after
 agreement with the owner. A negative prompt is not proof of compliance: inspect
 the actual opening and each spoken section for burned-in generated text. Do not
 accept a take with generated captions even if their wording looks correct. The
 counting preamble v2 violated this rule and needs replacement; it is not approved.
+The first new94-second fixed-audio take also generated captions and was rejected.
+The13-second seed72 purely visual prompt test was clean in half-second samples.
+For its full rerender use `visual-only-full-plan.json` / `render-job-clean.json`
+in the current inputs directory. Keep script, subtitle prohibitions and audio
+processing instructions out of these visual captions; describe the film scene.
+Still inspect actual footage before delivery; the test is not a guarantee.
 
 For the baby JE counting-song project, the owner selected landscape as the main
 episode format and portrait for Reels. Use the supplied ACE-Step track as fixed
