@@ -1,0 +1,113 @@
+{
+  "status": "review_ready",
+  "request": "Same baby JE format for more/less, using existing company curriculum.",
+  "inputs_directory": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs",
+  "curriculum": {
+    "database": "elfeet_dev",
+    "poset_name": "Beginning Comparison",
+    "poset_id": {
+      "$oid": "58d2ea696a7fe3c7276c19ba"
+    },
+    "parent_activity_name": "Compare Small Quantities",
+    "parent_activity_id": {
+      "$oid": "58dec1eee3870a0004fb965a"
+    },
+    "read_at": "2026-11-10T23:32:37.130Z",
+    "selection": "Perception, both more/fewer questions, reversed sides, counting closer quantities, matching and later object-size distraction. Spacing conservation is a supporting extension; no difference-unknown arithmetic question."
+  },
+  "audio": {
+    "source_song": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-song/261024c4-9ab4-98b4-d6dd-122c9eef1f5f.wav",
+    "song_source_bounds": [
+      0,
+      105
+    ],
+    "intro_type": "ACE sung question from the same performance",
+    "intro_source_bounds": [
+      4.38,
+      6.34
+    ],
+    "intro_gap_seconds": 0.2,
+    "song_start_seconds": 2.16,
+    "source_spoken_intro_used": false,
+    "reason": "Separate spoken opener was unclear; retain the clear sung invitation and consistent vocalist.",
+    "duration_seconds": 107.16,
+    "audio_output": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - ACE v1.wav",
+    "curriculum_evidence": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs/curriculum-evidence.json",
+    "curriculum_alignment": "Beginning Comparison: obvious quantity differences; both more/fewer questions; counting nearby quantities; one-to-one matching; later size distraction. Spacing conservation is a supporting extension. No arithmetic-difference question."
+  },
+  "job": {
+    "output_dir": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-render",
+    "image": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-20261109-inputs/home-landscape.png",
+    "story_plan": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs/visual-plan.json",
+    "audio": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - ACE v1.wav",
+    "width": 1024,
+    "height": 576,
+    "num_frames": 2577,
+    "chunk_frames": 313,
+    "carry_frames": 25,
+    "seed": 72
+  },
+  "graphics_review": "Board preview inspected: correct2/4 and4/2, count3/4, three matched pairs with one unpaired right ball, two spread objects still fewer than four, two larger objects fewer than four smaller ones.",
+  "timing_validation": "Observed original count words recover both complete ascending runs at source33\u201340seconds. Focused clips preserve other source sections; ASR is not proof of verbatim singing.",
+  "delivery": {
+    "status": "review_ready",
+    "curriculum": "elfeet_dev Beginning Comparison; ParentActivity Compare Small Quantities",
+    "curriculum_evidence": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs/curriculum-evidence.json",
+    "audio": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - ACE v1.wav",
+    "intro": "Short sung question from the same ACE song; unclear standalone spoken trial unused.",
+    "video_duration_seconds": 107.375,
+    "audio_duration_seconds": 107.16,
+    "render_wall_seconds": 546.0756063869921,
+    "review": "Opening sampled every half second and episode overview inspected before compositing; no generated lettering observed. Exact object counts, matching pairs, spacing and size variation added deterministically and final contact sheet reviewed. No owner approval or perfect speech/mouth synchronization is asserted.",
+    "outputs": {
+      "landscape": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Landscape v1.mp4",
+        "url": "http://192.168.0.3:8769/Scz8Wnkg5JATNQzhI6v6undW/landscape.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1024,
+            "height": 576,
+            "duration": "107.375000",
+            "nb_frames": "2577"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "107.160000",
+            "nb_frames": "5025"
+          }
+        ]
+      },
+      "portrait": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Portrait v1.mp4",
+        "url": "http://192.168.0.3:8769/Scz8Wnkg5JATNQzhI6v6undW/portrait.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 576,
+            "height": 1024,
+            "duration": "107.375000",
+            "nb_frames": "2577"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "107.160000",
+            "nb_frames": "5025"
+          }
+        ]
+      }
+    },
+    "audio_hashes": {
+      "raw": "SHA256=bfd234f78dcac1258a4143bea38360ad4f374c4899028860c502029626c231d5",
+      "landscape": "SHA256=bfd234f78dcac1258a4143bea38360ad4f374c4899028860c502029626c231d5",
+      "portrait": "SHA256=bfd234f78dcac1258a4143bea38360ad4f374c4899028860c502029626c231d5"
+    },
+    "same_continuous_audio_in_all_exports": true
+  }
+}

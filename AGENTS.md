@@ -1,5 +1,15 @@
 # Local LTX work on Ripper3
 
+Latest owner request: same episode format for more/less, using the existing
+curriculum. Inputs: `outputs/ltx/baby-je-more-less-20261110-inputs`. Read-only
+elfeet_dev evidence is saved there for Beginning Comparison and Compare Small
+Quantities. Teach both more/fewer, obvious2:4 comparisons with reversed sides,
+counting3:4, matching pairs, and the later size distraction (2 large versus4 small).
+Spacing conservation is a supporting extension. Do not introduce subtraction
+questions from the later comparison milestones. Use the same pure visual home
+prompt and add all quantities/labels in post-production. The opening is a short
+ACE sung question from the same performance; the unclear spoken trial is unused.
+
 Latest owner request: make the same baby JE episode format for shapes, using
 original general shape-recognition content rather than company curriculum data.
 Inputs are `outputs/ltx/baby-je-shapes-20261110-inputs`; use its visual-plan.json
