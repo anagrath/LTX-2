@@ -1,0 +1,542 @@
+{
+  "authorized_by": "Owner requested shared JE YouTube organization and deletion of all scratch files for this YouTube project; do not import scratch into share.",
+  "shared_root": "/mnt/mongo-raid/shared/Videos/JE/YouTube",
+  "shared_moves": [
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Counting to Five - Audio Review v3.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/._Baby JE - Counting to Five - Audio Review v3.m4a",
+      "bytes": 4096,
+      "sha256": "f4540f3905edea9e1c2c708f98a44f8150a06c964c3755da5df602e7f3fce9d0"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Counting to Five - Audio Review v4.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/._Baby JE - Counting to Five - Audio Review v4.m4a",
+      "bytes": 4096,
+      "sha256": "58c3d4dc2c44e72317554c00440ba3ad4b1fcdda79da51885a8a52cde1b0190b"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Counting to Five - Fresh ACE v6.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/._Baby JE - Counting to Five - Fresh ACE v6.m4a",
+      "bytes": 4096,
+      "sha256": "41d2a559e6e93a39f3bf2eaa43b5be543df182aed0d1ee91e47e6ca6190ed046"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Counting to Five - Word Pauses v5.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/._Baby JE - Counting to Five - Word Pauses v5.m4a",
+      "bytes": 4096,
+      "sha256": "c24f157c638c9787d59018ecf5aebff6134bc33576817c4881237a14188d23dd"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - More and Fewer - Audio Review v3.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/._Baby JE - More and Fewer - Audio Review v3.m4a",
+      "bytes": 4096,
+      "sha256": "4676ac3a7cf5dcf33065f676fc3b2e070accf80593d6a0d70b61a08a80c3d58c"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Name the Shapes - Audio Review v3.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/._Baby JE - Name the Shapes - Audio Review v3.m4a",
+      "bytes": 4096,
+      "sha256": "7dde8013c255143487ae342cdf76d9eca2715c0ec9dc6435d99ff083b23e31ac"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Complete Counting Episode - ACE v2.prompt.json",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Complete Counting Episode - ACE v2.prompt.json",
+      "bytes": 2150,
+      "sha256": "64fd422382634c513200f7f095a131549ccfe38b91f3477be5ebbf8259337b68"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting Introduction - ACE Spoken Trial v1.prompt.json",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting Introduction - ACE Spoken Trial v1.prompt.json",
+      "bytes": 911,
+      "sha256": "f863339e79271885d55c62fa6c17f4c5541fa7ee92ddb1e6cfbd299706c8254f"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Audio Review v3.m4a",
+      "bytes": 3846305,
+      "sha256": "dbca43aab4faff1258d62c6003b6a0b0b9905e2b3eddc3d8756aa931fdba3e67"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Audio Review v3.wav",
+      "bytes": 29760078,
+      "sha256": "fcf2b64875c58b9acafe8a356a3016111f59bf3478db4c5f274db491a61387ce"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v4.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Audio Review v4.m4a",
+      "bytes": 4546554,
+      "sha256": "c4772ffd7726c243e8b165fd3b2d57cf45ad19500bd619892b8353b781eaf4e6"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v4.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Audio Review v4.wav",
+      "bytes": 28091532,
+      "sha256": "8f2a1455cc4cb26816714f64c781682108387cb4d00b97eb301651ac2d66494f"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Fresh ACE v6.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Fresh ACE v6.m4a",
+      "bytes": 5474201,
+      "sha256": "e89ec13e3a4211db189c3c15d527f1c8dc60a27f3557690553296c94931b67a7"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Fresh ACE v6.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Fresh ACE v6.wav",
+      "bytes": 31680078,
+      "sha256": "298c59e14e66b9ef988ba0d904192bc17d3fd96153a1df413bb34fdef1be0672"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - One Take - Pause v2.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - One Take - Pause v2.wav",
+      "bytes": 25152078,
+      "sha256": "25d8c334f99caf9805194950841e8aee9d9e0158f319ad1f40c379fc7c4a052d"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - One Take.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - One Take.wav",
+      "bytes": 24960078,
+      "sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Word Pauses v5.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Word Pauses v5.m4a",
+      "bytes": 4347835,
+      "sha256": "074084dfce75bebe18a60ea492bcbe2c6e48f2bb57a1d55289d7ec1ae05e83dd"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Word Pauses v5.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Word Pauses v5.wav",
+      "bytes": 27337004,
+      "sha256": "01b05b6af5a8181f616df9145c7d0fcca53b087028bde940cf8f00a5a899059c"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - How Many Balls - ACE Song v1.prompt.json",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - How Many Balls - ACE Song v1.prompt.json",
+      "bytes": 1825,
+      "sha256": "8fb9fc8d1b7ae7b43b2471f778bc7576e437484d4813b4dd4bc72b8c67a4b274"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - Audio Review v3.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - More and Fewer - Audio Review v3.m4a",
+      "bytes": 4194230,
+      "sha256": "f1d73fc144caefeb46270237add5c9744b3b93302ecbb7ef5dc81e16ffdbc67b"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - Audio Review v3.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - More and Fewer - Audio Review v3.wav",
+      "bytes": 32640078,
+      "sha256": "45e8228b52ce8b680db5ae133a2bd39e43534956fba1d6f1b5063c88a8947e08"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - One Take.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - More and Fewer - One Take.wav",
+      "bytes": 27840078,
+      "sha256": "f1668d364f36ef242b8a8c66392069bb94d1ee95ba8d3900193b1d8ebf670d10"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.m4a",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Name the Shapes - Audio Review v3.m4a",
+      "bytes": 3848298,
+      "sha256": "ad033eace37b49aa82958190126330b41d9921e97883f7a2f95376ef23e8c534"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Name the Shapes - Audio Review v3.wav",
+      "bytes": 29760078,
+      "sha256": "ada85ecc632f0e51ad6ad7eead7bb79c22c8045027146aadd1f841109b4e831b"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - One Take.wav",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Name the Shapes - One Take.wav",
+      "bytes": 24960078,
+      "sha256": "e5aa63e998461ef7bd83126ab70c15ba809fab9fc592a63b40feb08d2362a91a"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Images/JE Counting/Baby JE - Home Landscape Reference.png",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Home Landscape Reference.png",
+      "bytes": 1953491,
+      "sha256": "d71dc4eee702c327edd371233b75d282208e6d87cfac932e756d832241f2bcd4"
+    },
+    {
+      "source": "/mnt/mongo-raid/shared/Images/JE Counting/Baby JE - Home Reference.png",
+      "destination": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Home Reference.png",
+      "bytes": 2316255,
+      "sha256": "4ae1c58187973c56ed412f2f70bb2f518f9c0880ee3b5d97b1e8f1ae8420a751"
+    }
+  ],
+  "orphan_appledouble_files": [
+    "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - Counting to Five - One Take - Landscape.mp4",
+    "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - Counting to Five - One Take - Pause v2 - Landscape.mp4",
+    "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - More and Fewer - One Take - Landscape.mp4",
+    "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - Name the Shapes - One Take - Landscape.mp4"
+  ],
+  "scratch_roots": [
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-audio-first-intro-20261110",
+      "regular_files": 6,
+      "regular_bytes": 3850860
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio-take2",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio-take3",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-inputs",
+      "regular_files": 50,
+      "regular_bytes": 10238640
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 873
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-render-clean",
+      "regular_files": 1,
+      "regular_bytes": 872
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-song-only",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-song-recreated",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-visual-only-smoke",
+      "regular_files": 1,
+      "regular_bytes": 873
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-counting-20261109-inputs",
+      "regular_files": 39,
+      "regular_bytes": 51467864
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-counting-20261109-render",
+      "regular_files": 1,
+      "regular_bytes": 20425
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-invitation-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 2617
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-20261109-inputs",
+      "regular_files": 16,
+      "regular_bytes": 3539114
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-ace-20261109-render",
+      "regular_files": 1,
+      "regular_bytes": 867
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs",
+      "regular_files": 44,
+      "regular_bytes": 5076066
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-intro",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 861
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-song",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-closing-speech-v3-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 2692
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-closing-visual-v3-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 894
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-ending-v3-20261110-inputs",
+      "regular_files": 11,
+      "regular_bytes": 1680250
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-intro-v2-20261110-inputs",
+      "regular_files": 36,
+      "regular_bytes": 9110680
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-spoken-intro-v2-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 2812
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-v2-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 870
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-inputs",
+      "regular_files": 23,
+      "regular_bytes": 2347941
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 2874
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-render-take2",
+      "regular_files": 1,
+      "regular_bytes": 2873
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-circle",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-circle-take2",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-inputs",
+      "regular_files": 65,
+      "regular_bytes": 4931716
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-intro",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-intro-take2",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-render",
+      "regular_files": 1,
+      "regular_bytes": 863
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-song",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-square",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-square-take2",
+      "regular_files": 0,
+      "regular_bytes": 0
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111",
+      "regular_files": 94,
+      "regular_bytes": 178115858
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111",
+      "regular_files": 38,
+      "regular_bytes": 56310664
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-counting-pause-20261110",
+      "regular_files": 7,
+      "regular_bytes": 117754
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110",
+      "regular_files": 171,
+      "regular_bytes": 354065158
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110",
+      "regular_files": 115,
+      "regular_bytes": 7661563
+    }
+  ],
+  "preview_files": [
+    "/home/anagrath/ai/outputs/phone-video-preview/counting-v4.log",
+    "/home/anagrath/ai/outputs/phone-video-preview/counting-v4.pid",
+    "/home/anagrath/ai/outputs/phone-video-preview/counting-v5.log",
+    "/home/anagrath/ai/outputs/phone-video-preview/counting-v5.pid",
+    "/home/anagrath/ai/outputs/phone-video-preview/counting-v6.log",
+    "/home/anagrath/ai/outputs/phone-video-preview/counting-v6.pid",
+    "/home/anagrath/ai/outputs/phone-video-preview/links-counting-v4.json",
+    "/home/anagrath/ai/outputs/phone-video-preview/links-counting-v5.json",
+    "/home/anagrath/ai/outputs/phone-video-preview/links-counting-v6.json",
+    "/home/anagrath/ai/outputs/phone-video-preview/links-preschool-audio-review.json",
+    "/home/anagrath/ai/outputs/phone-video-preview/links-preschool-one-take.json",
+    "/home/anagrath/ai/outputs/phone-video-preview/preschool-audio-review.log",
+    "/home/anagrath/ai/outputs/phone-video-preview/preschool-audio-review.pid",
+    "/home/anagrath/ai/outputs/phone-video-preview/preschool-one-take.log",
+    "/home/anagrath/ai/outputs/phone-video-preview/preschool-one-take.pid",
+    "/home/anagrath/ai/outputs/phone-video-preview/serve-counting-v4.py",
+    "/home/anagrath/ai/outputs/phone-video-preview/serve-counting-v5.py",
+    "/home/anagrath/ai/outputs/phone-video-preview/serve-counting-v6.py",
+    "/home/anagrath/ai/outputs/phone-video-preview/serve-preschool-audio-review.py",
+    "/home/anagrath/ai/outputs/phone-video-preview/serve-preschool-one-take.py"
+  ],
+  "completed_queue_files": [
+    "/home/anagrath/.local/share/ace-step/queue/00000001794333229401-28760ece-5b98-4046-bf21-2a398bd70f38.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794333229401-28760ece-5b98-4046-bf21-2a398bd70f38.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794338586835-1fe6a28c-f5de-4568-8f24-3842969ba982.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794338586835-1fe6a28c-f5de-4568-8f24-3842969ba982.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794338770173-275b1962-71bc-4b58-8fe2-bc8382a44567.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794338770173-275b1962-71bc-4b58-8fe2-bc8382a44567.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794338971820-16215d62-e1da-47df-9f2f-013f7748c746.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794338971820-16215d62-e1da-47df-9f2f-013f7748c746.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794339075266-a4132466-6088-4f27-b9a5-ec9353255244.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794339075266-a4132466-6088-4f27-b9a5-ec9353255244.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794339132026-28b38f73-362b-4627-bbf1-14ca4dc7268f.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794339132026-28b38f73-362b-4627-bbf1-14ca4dc7268f.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341466611-e22fa491-0551-4481-bce6-15baf46f2fd2.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341466611-e22fa491-0551-4481-bce6-15baf46f2fd2.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341493567-914a579a-5ed7-4bd2-8b50-7bdc0c2e84c8.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341493567-914a579a-5ed7-4bd2-8b50-7bdc0c2e84c8.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341703907-75aa43b6-e901-47f7-8665-d8aed3788107.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341703907-75aa43b6-e901-47f7-8665-d8aed3788107.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341708472-0bd04105-88ac-4bf1-89ae-23d3a7a2034f.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341708472-0bd04105-88ac-4bf1-89ae-23d3a7a2034f.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341900528-addfcd45-6bff-4013-86b8-df1ca2b371a0.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341900528-addfcd45-6bff-4013-86b8-df1ca2b371a0.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341909997-6249127e-df81-4ada-872b-74fd46052531.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794341909997-6249127e-df81-4ada-872b-74fd46052531.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794342237691-22246aa2-82b4-4ff7-9c26-254a108ead95.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794342237691-22246aa2-82b4-4ff7-9c26-254a108ead95.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794353581236-ab6057c2-7fdf-4424-8f2a-46dd1ba997ba.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794353581236-ab6057c2-7fdf-4424-8f2a-46dd1ba997ba.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794353613429-e3b47baf-57c2-4a05-a651-8780313511a7.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794353613429-e3b47baf-57c2-4a05-a651-8780313511a7.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794361418037-c1cb3a24-73ce-492e-8613-33cf914fa9c6.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794361418037-c1cb3a24-73ce-492e-8613-33cf914fa9c6.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794361455013-fe6935e3-4621-4456-a44c-67f4f41895f7.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794361455013-fe6935e3-4621-4456-a44c-67f4f41895f7.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794361491895-b4930ba7-e2cb-45a6-9153-5e13935197f2.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794361491895-b4930ba7-e2cb-45a6-9153-5e13935197f2.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794363562082-3c118262-3754-46a5-97b3-50c0b3d2fe41.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794363562082-3c118262-3754-46a5-97b3-50c0b3d2fe41.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365661503-df48d958-1085-4b9b-8b10-dc6807a0c7b7.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365661503-df48d958-1085-4b9b-8b10-dc6807a0c7b7.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365705668-111cebe5-9030-4659-bf54-d80679a940d5.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365705668-111cebe5-9030-4659-bf54-d80679a940d5.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365748988-7be7efa9-0040-4385-ab78-7479a4b39572.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365748988-7be7efa9-0040-4385-ab78-7479a4b39572.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365941243-44a222cf-4f63-4ac8-8e74-ccc9207abeb1.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365941243-44a222cf-4f63-4ac8-8e74-ccc9207abeb1.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365984294-fbdae215-f265-4282-8d36-eeb1dd35a9a0.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794365984294-fbdae215-f265-4282-8d36-eeb1dd35a9a0.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794366027364-52f901a9-650b-4d88-b484-b57304cead42.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794366027364-52f901a9-650b-4d88-b484-b57304cead42.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794366956034-9cb2334a-953c-4bcf-b4e3-760f42dbf12c.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794366956034-9cb2334a-953c-4bcf-b4e3-760f42dbf12c.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367111041-1b52421e-a8ba-4686-a368-5136e2f4caf9.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367111041-1b52421e-a8ba-4686-a368-5136e2f4caf9.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367454024-5aa61397-477c-4f4f-811e-307f182b9dd3.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367454024-5aa61397-477c-4f4f-811e-307f182b9dd3.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367585462-d91e3699-0358-43bc-afba-d664e1e589e7.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367585462-d91e3699-0358-43bc-afba-d664e1e589e7.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367646383-cb593f35-1c7b-49c6-9621-ac3f9efdf170.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367646383-cb593f35-1c7b-49c6-9621-ac3f9efdf170.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367792576-bd604faa-a72e-42bf-b59a-f075c6173306.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794367792576-bd604faa-a72e-42bf-b59a-f075c6173306.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794404709715-3f8c3807-82f6-44d5-8cf0-bcf53c10a66a.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794404709715-3f8c3807-82f6-44d5-8cf0-bcf53c10a66a.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407068284-827b4c7f-98ec-4083-a3b8-020ea0cdfea4.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407068284-827b4c7f-98ec-4083-a3b8-020ea0cdfea4.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407229544-6edd636e-6403-4289-b1d3-a4314b310b31.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407229544-6edd636e-6403-4289-b1d3-a4314b310b31.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407471900-60bdb4e7-3bbb-4a7f-9e26-d1ceb26bc7f2.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407471900-60bdb4e7-3bbb-4a7f-9e26-d1ceb26bc7f2.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407686285-79399101-3cdb-4149-9f71-28c47607bc4e.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407686285-79399101-3cdb-4149-9f71-28c47607bc4e.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407872438-57ec64f9-d066-4680-9c2c-9822c1c8305a.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794407872438-57ec64f9-d066-4680-9c2c-9822c1c8305a.request.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794408203009-e94c3eda-3530-43bc-9609-d76dd0755a36.done.json",
+    "/home/anagrath/.local/share/ace-step/queue/00000001794408203009-e94c3eda-3530-43bc-9609-d76dd0755a36.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794269484182059674-97943d4f91ee4cdead3b7adb11ad13ff.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794269484182059674-97943d4f91ee4cdead3b7adb11ad13ff.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794279509114446311-689f69f89fc041f8aeedd02ba7525cc0.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794279509114446311-689f69f89fc041f8aeedd02ba7525cc0.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794325261240965646-2ada95a746ae46f8803e9e9b6747baf9.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794325261240965646-2ada95a746ae46f8803e9e9b6747baf9.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794325446269662535-8ddd82e4eca34a40bfec6a8b8e0deb45.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794325446269662535-8ddd82e4eca34a40bfec6a8b8e0deb45.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794325610582623228-59cd3f6c65a94133bcd988d2f49eb89e.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794325610582623228-59cd3f6c65a94133bcd988d2f49eb89e.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794339231029628402-b7e20b1de5eb4185924d62bc21361114.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794339231029628402-b7e20b1de5eb4185924d62bc21361114.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794339807194994083-ee22a3612f924e21b9a0a1d268e82605.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794339807194994083-ee22a3612f924e21b9a0a1d268e82605.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794339901776875232-2a497177892f4c6f906492f7146010cf.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794339901776875232-2a497177892f4c6f906492f7146010cf.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794342731045702777-ab5314e3b4c84eb7bb7a03f9e09dd43a.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794342731045702777-ab5314e3b4c84eb7bb7a03f9e09dd43a.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794354091903628496-e4ebc8acbd75449d87a2ed8f39082ac1.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794354091903628496-e4ebc8acbd75449d87a2ed8f39082ac1.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794359771484336715-b2b51494092348d4a9784f90d4bd9766.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794359771484336715-b2b51494092348d4a9784f90d4bd9766.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794359962166725283-8c324ecdc6714054bea5ce60f1db0c32.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794359962166725283-8c324ecdc6714054bea5ce60f1db0c32.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794360957088273419-084380919d844d95a12980369a534575.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794360957088273419-084380919d844d95a12980369a534575.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794361064632782019-a664a11fc4544e94bb90b7a114080d0d.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794361064632782019-a664a11fc4544e94bb90b7a114080d0d.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794362196024145896-982a7e71983949019e99bb57652d0316.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794362196024145896-982a7e71983949019e99bb57652d0316.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794362234956166251-d620ec9f0bd748158d29ecb156834735.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794362234956166251-d620ec9f0bd748158d29ecb156834735.request.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794363727691539485-2ee69b883ccf46e9b31e801f33036bbd.done.json",
+    "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue/01794363727691539485-2ee69b883ccf46e9b31e801f33036bbd.request.json"
+  ],
+  "protected_adult_je_sha256": {
+    "/mnt/mongo-raid/shared/Videos/JE/._JE All Ages - Edited A+B.mp4": "2f9954adfa0f01d0282e4026ed4e64f07b44e913540272fbee8e24c0417f19e9",
+    "/mnt/mongo-raid/shared/Videos/JE/._JE All Ages - Final Cut - Pause.mp4": "cb13bcdfaced15dbcab955505b07a12609db2cc10fd18e3b78762802cb3b4915",
+    "/mnt/mongo-raid/shared/Videos/JE/._JE All Ages - Final Cut.mp4": "9edfeadfa983d3b14ad61a52d0fac50651357d899370444e7a8b00dd51e93b96",
+    "/mnt/mongo-raid/shared/Videos/JE/._JE All Ages - Four Windows - Take 2.mp4": "df0a7d455c013e62924d505065cfc466f0c3698ed4bf7d0f067c66afd839f5ab",
+    "/mnt/mongo-raid/shared/Videos/JE/._JE All Ages - Four Windows.mp4": "476aae2d74b1a05ccf6361cbeec243438294cdcc9de1c0747afb49b0b337d4c7",
+    "/mnt/mongo-raid/shared/Videos/JE/JE All Ages - Final.mp4": "f80e6588441f257fb39ba5abede792cb18c18dbb86b19a5c6a81da8ca6f51e2c",
+    "/mnt/mongo-raid/shared/Videos/JE/JE All Ages - Four Windows - Take 2.mp4": "5dd7029aa453a97b5fde6a8fcc55a1e9a6d3e678ffece92ca39d8f990a91fcf4",
+    "/mnt/mongo-raid/shared/Videos/JE/JE All Ages - Four Windows.mp4": "a9a81633e1af6de3bc62bfe7a64db3cac56da5854528fa5625605abf1def8f1b"
+  },
+  "status": "completed",
+  "timestamp": "2026-11-11T08:11:17-0700",
+  "stopped_preview_pids": [
+    1421547
+  ],
+  "moved_files": 27,
+  "scratch_root_count": 42,
+  "deleted_regular_scratch_bytes": 688555394,
+  "completed_queue_files_deleted": 110,
+  "preview_files_deleted": 20,
+  "adult_je_unchanged_verified": true,
+  "shared_hashes_verified": true
+}

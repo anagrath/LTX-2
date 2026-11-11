@@ -1,5 +1,18 @@
 # Local LTX work on Ripper3
 
+LATEST OWNER FEEDBACK/CLEANUP November11: Fresh ACE v6 pauses are TOO LONG;
+not approved. Next native counting take needs shorter word-boundary pauses,
+normal pronunciation, no time stretching. Do not generate during cleanup.
+Shared project now /mnt/mongo-raid/shared/Videos/JE/YouTube, Audio/ + References/.
+Existing adult JE movies remain in parent JE. On explicit owner instruction,
+all42YouTube scratch roots (baby-je-*, je-preschool-*, je-counting-*) were deleted,
+with completed project queue receipts and temporary previews. Older scratch paths
+below are intentionally gone. Use saved Git prompts/settings in
+local-records/counting-fresh-ace-v6-20261111 for the next fresh run. Cleanup audit:
+local-records/youtube-cleanup-20261111/manifest.json. Shared assets were moved
+from existing shared folders only; no scratch runs promoted. Counting only;
+owner audio approval still required before video or other episodes.
+
 CURRENT SELECTED REVIEW: Fresh ACE v6,165s,selected trial5/seed219. Entirely NEW
 native song with full intro,7sections and full goodbye; no prior audio reference,
 cover/codes or post-generation timing edits. Native WAV byte identity verified.

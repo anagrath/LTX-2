@@ -1,0 +1,20 @@
+{
+  "shared_file_hashes_verified": 27,
+  "scratch_roots_absent": 42,
+  "adult_je_hashes_unchanged": 8,
+  "mode_table_matches_live_catalog": [
+    "images",
+    "video",
+    "music",
+    "conversation",
+    "speech-conversation",
+    "worldgen",
+    "hunyuan3d",
+    "hunyuan-paint",
+    "worldmirror",
+    "hyworld-pano"
+  ],
+  "infra_exists": true,
+  "audio_feedback": "V6 pauses too long; shorter native pauses required; not approved",
+  "new_generation_started": false
+}
