@@ -1,0 +1,11 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/ace-take1",
+  "caption": "One complete original preschool musical episode with ONE consistent sweet youthful female cartoon elephant voice throughout. Begin with the complete supplied SPOKEN explanatory introduction in clear natural English. Then the same vocalist sings all the song sections in order with an easy repeating C-major nursery melody, gentle ukulele, glockenspiel and soft hand percussion at112BPM. Finish with the complete supplied SPOKEN goodbye in the same voice, then a gentle resolved musical ending and a little quiet breathing room. All words clear and unhurried, distinct number/shape/comparison words, warm inviting home playtime. Intro and closing are full dialogue, not just a sung question. Keep every supplied section and allow natural pauses.",
+  "lyrics": "[Intro - spoken word]\nToday we're learning about more and less! Let's find which group has more balls and which has fewer.\n\n[Verse 1]\nTwo balls here, four balls there.\nWhich group has more? Look and compare!\nFour has more, two has fewer.\nLook at the groups, now we are sure!\n\n[Verse 2]\nFour balls here, two balls there.\nWhich group has fewer? Look and compare!\nTwo has fewer, four has more.\nPoint to the group with four!\n\n[Verse 3]\nOne, two, three on this side.\nOne, two, three, four beside.\nFour has more, three has fewer.\nCount each ball to make us sure!\n\n[Verse 4]\nMatch one ball with one over there.\nMake a pair, make a pair.\nOne ball has no partner now.\nThat group has more, we found out how!\n\n[Bridge]\nSpread two balls out wide.\nKeep four on the other side.\nMoving them makes no more.\nTwo is still fewer than four!\n\n[Verse 5]\nTwo big balls, four little balls.\nWhich group has more?\nBig or small, we count them all.\nFour has more, two has fewer!\n\n[Final Chorus]\nMore and fewer, look and see!\nCompare two groups along with me.\nMatch or count to make us sure.\nWhich has fewer? Which has more?\n\n[Outro - spoken word]\nGreat job comparing! Keep looking for more and fewer. See you next time!",
+  "duration": 145,
+  "bpm": 112,
+  "keyscale": "C major",
+  "thinking": true,
+  "seed": 85,
+  "reference_audio": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-voice-reference.wav"
+}

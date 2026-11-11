@@ -1,0 +1,55 @@
+{
+  "landscape": {
+    "dimensions": [
+      1024,
+      576
+    ],
+    "duration": 131.541667,
+    "frames": 3157,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "minimum_10s_audio_correlation_to_full_ACE_source": 0.9963378395813787,
+    "audio_correlations": [
+      0.9987635982754243,
+      0.9990319282090232,
+      0.9986772552548012,
+      0.9983138489377115,
+      0.9969776352343332,
+      0.9971133818566675,
+      0.9973414444134872,
+      0.9978611390662071,
+      0.9976742116166539,
+      0.9974075232482378,
+      0.9968550300029805,
+      0.9963378395813787,
+      0.9982839017544849
+    ]
+  },
+  "portrait": {
+    "dimensions": [
+      576,
+      1024
+    ],
+    "duration": 131.541667,
+    "frames": 3157,
+    "codec": "h264",
+    "audio_codec": "aac",
+    "minimum_10s_audio_correlation_to_full_ACE_source": 0.9963378395813787,
+    "audio_correlations": [
+      0.9987635982754243,
+      0.9990319282090232,
+      0.9986772552548012,
+      0.9983138489377115,
+      0.9969776352343332,
+      0.9971133818566675,
+      0.9973414444134872,
+      0.9978611390662071,
+      0.9976742116166539,
+      0.9974075232482378,
+      0.9968550300029805,
+      0.9963378395813787,
+      0.9982839017544849
+    ]
+  },
+  "interpretation": "All source audio including complete intro and closing survives without tempo change or performance splice. Correlation verifies fidelity, not exact speech content; original ASR and focused checks remain separate."
+}

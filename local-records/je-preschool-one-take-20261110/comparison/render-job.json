@@ -1,0 +1,12 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/render",
+  "image": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-home-landscape.png",
+  "story_plan": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/visual-plan.json",
+  "audio": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/ace-take1/a5e40b83-5fe3-1374-b0c0-10754207be63.wav",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 3481,
+  "chunk_frames": 313,
+  "carry_frames": 25,
+  "seed": 72
+}

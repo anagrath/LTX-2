@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual inspection",
+  "scope": "Raw opening every second, full raw episode every ten seconds; final landscape/portrait at39s corrected two-ball passage; final120s onward every second; ordered numeric timeline.",
+  "findings": "No generated text visible in sampled raw footage. Two-ball passage displays2 correctly; later five-ball review, closing hold and fade fit both formats.",
+  "limitations": "Sampled visual inspection and automatic source/fidelity checks; no claim of human auditory approval."
+}

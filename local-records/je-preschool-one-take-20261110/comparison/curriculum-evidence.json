@@ -1,0 +1,1014 @@
+{
+  "read_at": "2026-11-10T23:32:37.130Z",
+  "database": "elfeet_dev",
+  "access": "Read-only curriculum queries; no student records requested.",
+  "poset": {
+    "_id": {
+      "$oid": "58d2ea696a7fe3c7276c19ba"
+    },
+    "name": "Beginning Comparison",
+    "description": "<p>Children compare quantities using different techniques. Even very young children can perceive when one region has more objects than another.</p><p>For example, if a region has twice as many objects as the other, they can recognize that the ratio is 2 to 1.</p><p>As they get older, they may be able to perceive ratios like 3 to 2, but maybe not 4 to 3 yet. At some point, they realize that they can count the objects to determine which region has more.</p><p>In this subject, we present problems that {{student.first_name}} can solve by counting the objects in each region. To make these questions more difficult, some questions ask {{pronoun(student)}} to compare the counts of objects that have different sizes.</p>",
+    "full": {
+      "58d2ea696a7fe3c7276c19bb": {
+        "predecessors": [],
+        "successors": [
+          "58d2ea696a7fe3c7276c19bc",
+          "58d2ea696a7fe3c7276c19bd"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19bc": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19bb"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19be"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19bd": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19bb"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19be"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19be": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19bc",
+          "58d2ea696a7fe3c7276c19bd"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19bf"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19bf": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19be"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c0",
+          "58d2ea696a7fe3c7276c19c2"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c0": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19bf"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c1",
+          "58d2ea696a7fe3c7276c19c3"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c1": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c0"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c4"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c2": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19bf"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c3"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c3": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c0",
+          "58d2ea696a7fe3c7276c19c2"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c4",
+          "58d2ea696a7fe3c7276c19c5"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c4": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c1",
+          "58d2ea696a7fe3c7276c19c3"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c6"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c5": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c3"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c6",
+          "58d2ea696a7fe3c7276c19c7"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c6": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c4",
+          "58d2ea696a7fe3c7276c19c5"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c8"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c7": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c5"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c8",
+          "58d2ea696a7fe3c7276c19ca"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c8": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c6",
+          "58d2ea696a7fe3c7276c19c7"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19c9",
+          "58d2ea696a7fe3c7276c19cb"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19c9": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c8"
+        ],
+        "successors": []
+      },
+      "58d2ea696a7fe3c7276c19ca": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c7"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19cb"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19cb": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19c8",
+          "58d2ea696a7fe3c7276c19ca"
+        ],
+        "successors": [
+          "58d2ea696a7fe3c7276c19cc"
+        ]
+      },
+      "58d2ea696a7fe3c7276c19cc": {
+        "predecessors": [
+          "58d2ea696a7fe3c7276c19cb"
+        ],
+        "successors": []
+      }
+    }
+  },
+  "milestones": [
+    {
+      "_id": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "name": "Count to Compare with Different Sizes",
+      "description": "<h1>Count to Compare with Different Sizes</h1><p>{{student.first_name}} is comparing the number of objects in two regions that contain a similar number of objects. The objects in the region with fewer objects are bigger, which causes a distraction.</p>",
+      "age": 5,
+      "parentActivityIds": [
+        {
+          "$oid": "58dec1eee3870a0004fb965a"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d30360b1037200044d38e9"
+      },
+      "name": "Perceptual Comparison",
+      "description": "<h1>Perceptual Comparison</h1><p>In these problems, {{student.first_name}} sees two regions. One of them has many more objects than the other, and {{student.first_name}} needs to say which region has fewer objects or more objects. This is done by perception.</p>",
+      "age": 3.5,
+      "parentActivityIds": [
+        {
+          "$oid": "58dec1eee3870a0004fb965a"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "name": "Count to Compare",
+      "description": "<h1>Count to Compare</h1><p>In these activities, {{student.first_name}} is comparing two regions that each contain a similar number of objects. Because of this, {{student(article)}} is counting the objects in each region to determine which one has more objects or fewer objects.</p>",
+      "age": 4,
+      "parentActivityIds": [
+        {
+          "$oid": "58dec1eee3870a0004fb965a"
+        }
+      ]
+    }
+  ],
+  "parentActivity": {
+    "_id": {
+      "$oid": "58dec1eee3870a0004fb965a"
+    },
+    "name": "Compare Small Quantities",
+    "description": "<p>Show {{student.first_name}} two groups of objects and ask {{pronoun(student)}} to tell which one has more objects or which one has fewer objects. It is important to use both types of questions to help {{student.first_name}} learn the language.</p><p>Children recognize which group has more or less objects using many techniques. Pay attention to see which one {{student.first_name}} uses. If the quantities are too different (say 3 versus 6) they can use perception. They can also match the objects until they see which one has more, or they can also count them. The last one is the more advanced.</p><p>When they are older, they will be able to notice not just which group has more objects but they will also notice the difference between the two groups.</p>"
+  },
+  "activity": {
+    "_id": {
+      "$oid": "5883ba3ffed4c3925db39bbd"
+    },
+    "name": "Beginning Comparison",
+    "description": "<p>This activity asks kids to identify the bigger or smaller quantities</p><p>Some questions can be answered by perception, as it is clear that one region has more elements than the other.</p><p>Others need to be counted.</p><p>And others need to be counted but they are harder because the size of the objects varies to confuse them a little bit.</p><p><br></p>"
+  },
+  "nodes": [
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19bb"
+      },
+      "name": "Perceptual Comparison, 2 to 1, small numbers",
+      "milestoneId": {
+        "$oid": "58d30360b1037200044d38e9"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 2,
+          "right": 4,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 2,
+          "right": 4,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 3,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 3,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19bc"
+      },
+      "name": "Perceptual Comparison, 2 to 1, large numbers",
+      "milestoneId": {
+        "$oid": "58d30360b1037200044d38e9"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 6,
+          "right": 12,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 6,
+          "right": 12,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 7,
+          "right": 14,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 7,
+          "right": 14,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19bd"
+      },
+      "name": "Perceptual Comparison, 3 to 2, small numbers",
+      "milestoneId": {
+        "$oid": "58d30360b1037200044d38e9"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 2,
+          "right": 3,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 2,
+          "right": 3,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 4,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 4,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19be"
+      },
+      "name": "Perceptual Comparison, 3 to 2, large numbers",
+      "milestoneId": {
+        "$oid": "58d30360b1037200044d38e9"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 8,
+          "right": 12,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 8,
+          "right": 12,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 10,
+          "right": 15,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 10,
+          "right": 15,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19bf"
+      },
+      "name": "Compare (3 and 5) or (4 and 6)",
+      "milestoneId": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 3,
+          "right": 5,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 3,
+          "right": 5,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 4,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 4,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c0"
+      },
+      "name": "Compare (5 and 7) or (6 and 8)",
+      "milestoneId": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 5,
+          "right": 7,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 5,
+          "right": 7,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 6,
+          "right": 8,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 6,
+          "right": 8,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c1"
+      },
+      "name": "Compare (7 and 9) or (8 and 10)",
+      "milestoneId": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 7,
+          "right": 9,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 7,
+          "right": 9,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 8,
+          "right": 10,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 8,
+          "right": 10,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c2"
+      },
+      "name": "Compare (3 and 4) or (4 and 5)",
+      "milestoneId": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 3,
+          "right": 4,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 3,
+          "right": 4,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 4,
+          "right": 5,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 4,
+          "right": 5,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c3"
+      },
+      "name": "Compare (5 and 6) or (6 and 7)",
+      "milestoneId": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 5,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 5,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 6,
+          "right": 7,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 6,
+          "right": 7,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c4"
+      },
+      "name": "Compare (7 and 8) or (8 and 9)",
+      "milestoneId": {
+        "$oid": "58d303b4b1037200044d38ea"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 7,
+          "right": 8,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 7,
+          "right": 8,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 8,
+          "right": 9,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 8,
+          "right": 9,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c5"
+      },
+      "name": "Compare (2 and 4) or (3 and 6) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 2,
+          "right": 4,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 2,
+          "right": 4,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 3,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 3,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c6"
+      },
+      "name": "Compare (4 and 8) or (5 and 10) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 4,
+          "right": 8,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 4,
+          "right": 8,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 5,
+          "right": 10,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 5,
+          "right": 10,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c7"
+      },
+      "name": "Compare (3 and 5) or (4 and 6) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 3,
+          "right": 5,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 3,
+          "right": 5,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 4,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 4,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c8"
+      },
+      "name": "Compare (5 and 7) or (6 and 8) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 5,
+          "right": 7,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 5,
+          "right": 7,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 6,
+          "right": 8,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 6,
+          "right": 8,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19c9"
+      },
+      "name": "Compare (7 and 9) or (8 and 10) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 7,
+          "right": 9,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 7,
+          "right": 9,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 8,
+          "right": 10,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 8,
+          "right": 10,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19ca"
+      },
+      "name": "Compare (3 and 4) or (4 and 5) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 3,
+          "right": 4,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 3,
+          "right": 4,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 4,
+          "right": 5,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 4,
+          "right": 5,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19cb"
+      },
+      "name": "Compare (5 and 6) or (6 and 7) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 5,
+          "right": 6,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 5,
+          "right": 6,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 6,
+          "right": 7,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 6,
+          "right": 7,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "58d2ea696a7fe3c7276c19cc"
+      },
+      "name": "Compare (7 and 8) or (8 and 9) with different sizes",
+      "milestoneId": {
+        "$oid": "58d3076bb1037200044d38eb"
+      },
+      "activityIds": [
+        {
+          "$oid": "5883ba3ffed4c3925db39bbd"
+        }
+      ],
+      "examples": [
+        {
+          "left": 7,
+          "right": 8,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 7,
+          "right": 8,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        },
+        {
+          "left": 8,
+          "right": 9,
+          "comp": "more",
+          "correct": "right",
+          "incorrect": "left"
+        },
+        {
+          "left": 8,
+          "right": 9,
+          "comp": "fewer",
+          "correct": "left",
+          "incorrect": "right"
+        }
+      ]
+    }
+  ]
+}

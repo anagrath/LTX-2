@@ -1,0 +1,17 @@
+{
+  "references": [
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-voice-reference.wav",
+      "bytes": 3840078,
+      "sha256": "43b9f228f3d6b2af938794ab9fda7c913db2b5fad1cc0622df7484d1e0ccef17"
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-home-landscape.png",
+      "bytes": 1953491,
+      "sha256": "d71dc4eee702c327edd371233b75d282208e6d87cfac932e756d832241f2bcd4"
+    }
+  ],
+  "provenance": "Approved baby JE home still and existing synthetic ACE song voice excerpt, copied before owner-authorized cleanup. No new character image or third-party voice used.",
+  "original_image": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-20261109-inputs/home-landscape.png",
+  "original_voice_excerpt": "/home/anagrath/ai/outputs/ltx/baby-je-audio-first-intro-20261110/song-voice-reference.wav"
+}

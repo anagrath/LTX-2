@@ -1,0 +1,11 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take1",
+  "caption": "One complete original preschool musical episode with ONE consistent sweet youthful female cartoon elephant voice throughout. Begin with the complete supplied SPOKEN explanatory introduction in clear natural English. Then the same vocalist sings all the song sections in order with an easy repeating C-major nursery melody, gentle ukulele, glockenspiel and soft hand percussion at112BPM. Finish with the complete supplied SPOKEN goodbye in the same voice, then a gentle resolved musical ending and a little quiet breathing room. All words clear and unhurried, distinct number/shape/comparison words, warm inviting home playtime. Intro and closing are full dialogue, not just a sung question. Keep every supplied section and allow natural pauses.",
+  "lyrics": "[Intro - spoken word]\nToday we are going to name numbers! Numbers answer the question, how many? Count the balls with me!\n\n[Verse 1]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne!\nOne little ball, roll it to me!\n\n[Verse 2]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two!\nTwo little balls, one for me, one for you!\n\n[Verse 3]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three!\nThree little balls, three!\nThree!\nThree!\n\n[Bridge]\nSpread them out across the floor, did we put out any more?\nOne, two, three!\nStill three balls for you and me!\n\n[Verse 4]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three, four!\nFour little balls upon the floor!\n\n[Verse 5]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three, four, five!\nFive little balls, give me a high five!\n\n[Final Chorus]\nOne, two, three, four, five!\nFive balls here, side by side!\nHow many altogether?\nFIVE!\n\n[Outro - spoken word]\nGreat counting! You can count things around you. See you next time!",
+  "duration": 130,
+  "bpm": 112,
+  "keyscale": "C major",
+  "thinking": true,
+  "seed": 83,
+  "reference_audio": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-voice-reference.wav"
+}

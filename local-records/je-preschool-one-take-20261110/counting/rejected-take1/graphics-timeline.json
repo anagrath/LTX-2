@@ -1,0 +1,183 @@
+{
+  "sections": [
+    {
+      "start": 8.0,
+      "total": 1,
+      "events": [
+        {
+          "value": 1,
+          "start": 20.619999999999997,
+          "end": 21.78
+        }
+      ],
+      "total_spoken_end": 21.78,
+      "all_count_words_aligned": true,
+      "end": 28.0
+    },
+    {
+      "start": 28.0,
+      "total": 2,
+      "events": [
+        {
+          "value": 1,
+          "start": 37.94,
+          "end": 38.5
+        },
+        {
+          "value": 2,
+          "start": 38.5,
+          "end": 39.1
+        }
+      ],
+      "total_spoken_end": 39.1,
+      "all_count_words_aligned": true,
+      "end": 46.120000000000005
+    },
+    {
+      "start": 46.120000000000005,
+      "total": 3,
+      "events": [
+        {
+          "value": 1,
+          "start": 54.64,
+          "end": 55.66
+        },
+        {
+          "value": 2,
+          "start": 55.66,
+          "end": 56.18
+        },
+        {
+          "value": 3,
+          "start": 56.18,
+          "end": 56.96
+        }
+      ],
+      "total_spoken_end": 56.96,
+      "all_count_words_aligned": true,
+      "end": 63.2
+    },
+    {
+      "start": 63.2,
+      "total": 3,
+      "events": [
+        {
+          "value": 1,
+          "start": 67.72,
+          "end": 68.5
+        },
+        {
+          "value": 2,
+          "start": 68.5,
+          "end": 68.62
+        },
+        {
+          "value": 3,
+          "start": 68.62,
+          "end": 69.28
+        }
+      ],
+      "total_spoken_end": 69.28,
+      "all_count_words_aligned": true,
+      "end": 73.4
+    },
+    {
+      "start": 73.4,
+      "total": 4,
+      "events": [
+        {
+          "value": 1,
+          "start": 82.48,
+          "end": 83.48
+        },
+        {
+          "value": 2,
+          "start": 83.48,
+          "end": 84.04
+        },
+        {
+          "value": 3,
+          "start": 84.04,
+          "end": 84.58
+        },
+        {
+          "value": 4,
+          "start": 84.58,
+          "end": 84.94
+        }
+      ],
+      "total_spoken_end": 84.94,
+      "all_count_words_aligned": true,
+      "end": 91.02
+    },
+    {
+      "start": 91.02,
+      "total": 5,
+      "events": [
+        {
+          "value": 1,
+          "start": 99.64,
+          "end": 100.64
+        },
+        {
+          "value": 2,
+          "start": 100.68,
+          "end": 100.78
+        },
+        {
+          "value": 3,
+          "start": 100.88,
+          "end": 101.7
+        },
+        {
+          "value": 4,
+          "start": 101.7,
+          "end": 102.96
+        },
+        {
+          "value": 5,
+          "start": 102.96,
+          "end": 102.96
+        }
+      ],
+      "total_spoken_end": 102.96,
+      "all_count_words_aligned": true,
+      "end": 108.28
+    },
+    {
+      "start": 108.28,
+      "total": 5,
+      "events": [
+        {
+          "value": 1,
+          "start": 108.28,
+          "end": 109.2
+        },
+        {
+          "value": 2,
+          "start": 109.2,
+          "end": 109.74
+        },
+        {
+          "value": 3,
+          "start": 109.74,
+          "end": 110.36
+        },
+        {
+          "value": 4,
+          "start": 110.36,
+          "end": 111.64
+        },
+        {
+          "value": 5,
+          "start": 111.64,
+          "end": 111.66
+        }
+      ],
+      "total_spoken_end": 111.66,
+      "all_count_words_aligned": true,
+      "end": 130.04166666666666
+    }
+  ],
+  "basis": "Ordered lyric alignment to approximate Whisper word timestamps; missing count words are not invented."
+}

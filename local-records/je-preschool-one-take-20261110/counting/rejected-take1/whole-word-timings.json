@@ -1,0 +1,1326 @@
+{
+  "text": " Today we are going to name numbers numbers answer the question how many count the balls with me, one Oh, one little balls Roll it to me How many balls Can you see How many balls Count with me One, two, through Two little balls Two little balls, one for me, one for you How many balls can you see? How many balls count with me? One, two, three, three little balls Three, three, three Spread them out across the floor Did we put out any more? One, two, three Still three balls for you and me How many balls can you see? How many balls count with me? One, two, three, four Four little balls upon the floor How many balls can you see? How many balls count with me? One, two, three How many balls count with me? One, two, three, four, five Five little balls, give me a high five One, two, three, four, five Five balls here, side by side How many I'll darken rain? Side by side, how many I'll flark away? Counting, you can count things around you. See you next time.",
+  "chunks": [
+    {
+      "text": " Today",
+      "timestamp": [
+        0.0,
+        1.26
+      ]
+    },
+    {
+      "text": " we",
+      "timestamp": [
+        1.26,
+        1.54
+      ]
+    },
+    {
+      "text": " are",
+      "timestamp": [
+        1.54,
+        1.7
+      ]
+    },
+    {
+      "text": " going",
+      "timestamp": [
+        1.7,
+        1.88
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        1.88,
+        2.12
+      ]
+    },
+    {
+      "text": " name",
+      "timestamp": [
+        2.12,
+        2.46
+      ]
+    },
+    {
+      "text": " numbers",
+      "timestamp": [
+        2.46,
+        3.04
+      ]
+    },
+    {
+      "text": " numbers",
+      "timestamp": [
+        3.04,
+        3.76
+      ]
+    },
+    {
+      "text": " answer",
+      "timestamp": [
+        3.76,
+        4.28
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        4.28,
+        4.56
+      ]
+    },
+    {
+      "text": " question",
+      "timestamp": [
+        4.56,
+        4.98
+      ]
+    },
+    {
+      "text": " how",
+      "timestamp": [
+        4.98,
+        5.46
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        5.46,
+        5.92
+      ]
+    },
+    {
+      "text": " count",
+      "timestamp": [
+        5.92,
+        6.6
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        6.6,
+        6.84
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        6.84,
+        7.14
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        19.0,
+        19.3
+      ]
+    },
+    {
+      "text": " me,",
+      "timestamp": [
+        19.3,
+        20.24
+      ]
+    },
+    {
+      "text": " one",
+      "timestamp": [
+        20.24,
+        20.86
+      ]
+    },
+    {
+      "text": " Oh,",
+      "timestamp": [
+        21.04,
+        24.62
+      ]
+    },
+    {
+      "text": " one",
+      "timestamp": [
+        24.62,
+        25.18
+      ]
+    },
+    {
+      "text": " little",
+      "timestamp": [
+        25.18,
+        25.86
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        25.86,
+        26.56
+      ]
+    },
+    {
+      "text": " Roll",
+      "timestamp": [
+        26.9,
+        27.32
+      ]
+    },
+    {
+      "text": " it",
+      "timestamp": [
+        27.32,
+        27.72
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        27.72,
+        28.04
+      ]
+    },
+    {
+      "text": " me",
+      "timestamp": [
+        28.04,
+        28.64
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        28.96,
+        29.5
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        29.5,
+        30.08
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        30.08,
+        30.8
+      ]
+    },
+    {
+      "text": " Can",
+      "timestamp": [
+        31.2,
+        31.64
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        31.64,
+        32.12
+      ]
+    },
+    {
+      "text": " see",
+      "timestamp": [
+        32.12,
+        32.86
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        33.26,
+        33.78
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        33.78,
+        34.34
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        34.34,
+        35.14
+      ]
+    },
+    {
+      "text": " Count",
+      "timestamp": [
+        35.48,
+        35.9
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        35.9,
+        36.42
+      ]
+    },
+    {
+      "text": " me",
+      "timestamp": [
+        36.42,
+        37.24
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        37.52,
+        38.46
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        38.46,
+        38.6
+      ]
+    },
+    {
+      "text": " through",
+      "timestamp": [
+        38.6,
+        39.52
+      ]
+    },
+    {
+      "text": " Two",
+      "timestamp": [
+        41.52,
+        42.3
+      ]
+    },
+    {
+      "text": " little",
+      "timestamp": [
+        42.3,
+        43.02
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        43.02,
+        43.64
+      ]
+    },
+    {
+      "text": " Two",
+      "timestamp": [
+        38.0,
+        38.6
+      ]
+    },
+    {
+      "text": " little",
+      "timestamp": [
+        38.6,
+        42.74
+      ]
+    },
+    {
+      "text": " balls,",
+      "timestamp": [
+        42.74,
+        44.16
+      ]
+    },
+    {
+      "text": " one",
+      "timestamp": [
+        44.16,
+        44.18
+      ]
+    },
+    {
+      "text": " for",
+      "timestamp": [
+        44.18,
+        44.64
+      ]
+    },
+    {
+      "text": " me,",
+      "timestamp": [
+        44.64,
+        45.24
+      ]
+    },
+    {
+      "text": " one",
+      "timestamp": [
+        45.24,
+        45.42
+      ]
+    },
+    {
+      "text": " for",
+      "timestamp": [
+        45.42,
+        45.74
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        45.74,
+        46.12
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        46.52,
+        46.62
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        46.62,
+        47.24
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        47.24,
+        47.92
+      ]
+    },
+    {
+      "text": " can",
+      "timestamp": [
+        47.92,
+        48.74
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        48.74,
+        49.3
+      ]
+    },
+    {
+      "text": " see?",
+      "timestamp": [
+        49.3,
+        50.44
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        50.58,
+        50.9
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        50.9,
+        51.52
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        51.52,
+        52.28
+      ]
+    },
+    {
+      "text": " count",
+      "timestamp": [
+        52.28,
+        52.98
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        52.98,
+        53.56
+      ]
+    },
+    {
+      "text": " me?",
+      "timestamp": [
+        53.56,
+        54.64
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        54.64,
+        55.66
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        55.66,
+        56.18
+      ]
+    },
+    {
+      "text": " three,",
+      "timestamp": [
+        56.18,
+        56.96
+      ]
+    },
+    {
+      "text": " three",
+      "timestamp": [
+        56.96,
+        57.28
+      ]
+    },
+    {
+      "text": " little",
+      "timestamp": [
+        57.28,
+        57.9
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        57.9,
+        58.44
+      ]
+    },
+    {
+      "text": " Three,",
+      "timestamp": [
+        58.76,
+        59.72
+      ]
+    },
+    {
+      "text": " three,",
+      "timestamp": [
+        59.84,
+        61.38
+      ]
+    },
+    {
+      "text": " three",
+      "timestamp": [
+        61.38,
+        62.96
+      ]
+    },
+    {
+      "text": " Spread",
+      "timestamp": [
+        63.2,
+        63.6
+      ]
+    },
+    {
+      "text": " them",
+      "timestamp": [
+        63.6,
+        63.96
+      ]
+    },
+    {
+      "text": " out",
+      "timestamp": [
+        63.96,
+        64.28
+      ]
+    },
+    {
+      "text": " across",
+      "timestamp": [
+        64.28,
+        64.68
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        64.68,
+        64.98
+      ]
+    },
+    {
+      "text": " floor",
+      "timestamp": [
+        64.98,
+        65.46
+      ]
+    },
+    {
+      "text": " Did",
+      "timestamp": [
+        65.46,
+        65.76
+      ]
+    },
+    {
+      "text": " we",
+      "timestamp": [
+        65.76,
+        66.08
+      ]
+    },
+    {
+      "text": " put",
+      "timestamp": [
+        66.08,
+        66.64
+      ]
+    },
+    {
+      "text": " out",
+      "timestamp": [
+        66.64,
+        66.94
+      ]
+    },
+    {
+      "text": " any",
+      "timestamp": [
+        66.94,
+        67.2
+      ]
+    },
+    {
+      "text": " more?",
+      "timestamp": [
+        67.2,
+        67.72
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        67.72,
+        68.5
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        68.5,
+        68.62
+      ]
+    },
+    {
+      "text": " three",
+      "timestamp": [
+        68.62,
+        69.28
+      ]
+    },
+    {
+      "text": " Still",
+      "timestamp": [
+        69.62,
+        70.02
+      ]
+    },
+    {
+      "text": " three",
+      "timestamp": [
+        70.02,
+        70.36
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        70.36,
+        70.6
+      ]
+    },
+    {
+      "text": " for",
+      "timestamp": [
+        70.6,
+        70.92
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        70.92,
+        71.2
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        71.2,
+        71.42
+      ]
+    },
+    {
+      "text": " me",
+      "timestamp": [
+        71.42,
+        71.84
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        73.4,
+        74.48
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        74.48,
+        75.12
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        75.12,
+        75.78
+      ]
+    },
+    {
+      "text": " can",
+      "timestamp": [
+        75.78,
+        76.6
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        76.6,
+        77.14
+      ]
+    },
+    {
+      "text": " see?",
+      "timestamp": [
+        77.14,
+        78.2
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        78.2,
+        78.78
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        78.78,
+        79.34
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        79.34,
+        80.12
+      ]
+    },
+    {
+      "text": " count",
+      "timestamp": [
+        80.06,
+        80.84
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        80.84,
+        81.42
+      ]
+    },
+    {
+      "text": " me?",
+      "timestamp": [
+        81.42,
+        82.48
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        82.48,
+        83.48
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        83.48,
+        84.04
+      ]
+    },
+    {
+      "text": " three,",
+      "timestamp": [
+        84.04,
+        84.58
+      ]
+    },
+    {
+      "text": " four",
+      "timestamp": [
+        84.58,
+        84.94
+      ]
+    },
+    {
+      "text": " Four",
+      "timestamp": [
+        86.68,
+        87.38
+      ]
+    },
+    {
+      "text": " little",
+      "timestamp": [
+        87.38,
+        87.98
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        87.98,
+        88.58
+      ]
+    },
+    {
+      "text": " upon",
+      "timestamp": [
+        88.58,
+        89.4
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        89.4,
+        90.0
+      ]
+    },
+    {
+      "text": " floor",
+      "timestamp": [
+        90.0,
+        90.68
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        91.02,
+        91.64
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        91.64,
+        92.22
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        92.22,
+        93.0
+      ]
+    },
+    {
+      "text": " can",
+      "timestamp": [
+        93.0,
+        93.76
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        93.76,
+        94.28
+      ]
+    },
+    {
+      "text": " see?",
+      "timestamp": [
+        94.28,
+        95.34
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        95.34,
+        95.94
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        95.94,
+        96.5
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        96.5,
+        97.32
+      ]
+    },
+    {
+      "text": " count",
+      "timestamp": [
+        97.32,
+        98.0
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        98.0,
+        98.56
+      ]
+    },
+    {
+      "text": " me?",
+      "timestamp": [
+        98.56,
+        99.6
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        99.6,
+        100.68
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        100.68,
+        100.78
+      ]
+    },
+    {
+      "text": " three",
+      "timestamp": [
+        100.78,
+        100.98
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        95.0,
+        95.88
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        95.88,
+        96.44
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        96.44,
+        97.2
+      ]
+    },
+    {
+      "text": " count",
+      "timestamp": [
+        97.2,
+        97.98
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        97.98,
+        98.56
+      ]
+    },
+    {
+      "text": " me?",
+      "timestamp": [
+        98.56,
+        99.64
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        99.64,
+        100.64
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        100.64,
+        100.88
+      ]
+    },
+    {
+      "text": " three,",
+      "timestamp": [
+        100.88,
+        101.7
+      ]
+    },
+    {
+      "text": " four,",
+      "timestamp": [
+        101.7,
+        102.96
+      ]
+    },
+    {
+      "text": " five",
+      "timestamp": [
+        102.96,
+        102.96
+      ]
+    },
+    {
+      "text": " Five",
+      "timestamp": [
+        103.32,
+        104.52
+      ]
+    },
+    {
+      "text": " little",
+      "timestamp": [
+        104.52,
+        105.14
+      ]
+    },
+    {
+      "text": " balls,",
+      "timestamp": [
+        105.14,
+        105.82
+      ]
+    },
+    {
+      "text": " give",
+      "timestamp": [
+        105.82,
+        105.96
+      ]
+    },
+    {
+      "text": " me",
+      "timestamp": [
+        105.96,
+        106.38
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        106.38,
+        106.78
+      ]
+    },
+    {
+      "text": " high",
+      "timestamp": [
+        106.78,
+        107.18
+      ]
+    },
+    {
+      "text": " five",
+      "timestamp": [
+        107.18,
+        107.9
+      ]
+    },
+    {
+      "text": " One,",
+      "timestamp": [
+        108.28,
+        109.2
+      ]
+    },
+    {
+      "text": " two,",
+      "timestamp": [
+        109.2,
+        109.74
+      ]
+    },
+    {
+      "text": " three,",
+      "timestamp": [
+        109.74,
+        110.36
+      ]
+    },
+    {
+      "text": " four,",
+      "timestamp": [
+        110.36,
+        111.64
+      ]
+    },
+    {
+      "text": " five",
+      "timestamp": [
+        111.64,
+        111.66
+      ]
+    },
+    {
+      "text": " Five",
+      "timestamp": [
+        112.42,
+        113.08
+      ]
+    },
+    {
+      "text": " balls",
+      "timestamp": [
+        113.08,
+        113.66
+      ]
+    },
+    {
+      "text": " here,",
+      "timestamp": [
+        113.66,
+        115.06
+      ]
+    },
+    {
+      "text": " side",
+      "timestamp": [
+        115.06,
+        115.22
+      ]
+    },
+    {
+      "text": " by",
+      "timestamp": [
+        115.22,
+        115.7
+      ]
+    },
+    {
+      "text": " side",
+      "timestamp": [
+        115.7,
+        116.78
+      ]
+    },
+    {
+      "text": " How",
+      "timestamp": [
+        117.02,
+        117.48
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        117.48,
+        117.84
+      ]
+    },
+    {
+      "text": " I'll",
+      "timestamp": [
+        117.84,
+        118.14
+      ]
+    },
+    {
+      "text": " darken",
+      "timestamp": [
+        118.14,
+        118.64
+      ]
+    },
+    {
+      "text": " rain?",
+      "timestamp": [
+        118.64,
+        119.98
+      ]
+    },
+    {
+      "text": " Side",
+      "timestamp": [
+        114.0,
+        115.2
+      ]
+    },
+    {
+      "text": " by",
+      "timestamp": [
+        115.2,
+        115.7
+      ]
+    },
+    {
+      "text": " side,",
+      "timestamp": [
+        115.7,
+        117.26
+      ]
+    },
+    {
+      "text": " how",
+      "timestamp": [
+        117.26,
+        117.48
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        117.48,
+        117.82
+      ]
+    },
+    {
+      "text": " I'll",
+      "timestamp": [
+        117.82,
+        118.14
+      ]
+    },
+    {
+      "text": " flark",
+      "timestamp": [
+        118.14,
+        118.38
+      ]
+    },
+    {
+      "text": " away?",
+      "timestamp": [
+        118.38,
+        120.0
+      ]
+    },
+    {
+      "text": " Counting,",
+      "timestamp": [
+        124.32,
+        125.7
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        125.7,
+        125.92
+      ]
+    },
+    {
+      "text": " can",
+      "timestamp": [
+        125.92,
+        126.08
+      ]
+    },
+    {
+      "text": " count",
+      "timestamp": [
+        126.08,
+        126.32
+      ]
+    },
+    {
+      "text": " things",
+      "timestamp": [
+        126.32,
+        126.54
+      ]
+    },
+    {
+      "text": " around",
+      "timestamp": [
+        126.54,
+        126.82
+      ]
+    },
+    {
+      "text": " you.",
+      "timestamp": [
+        126.82,
+        127.36
+      ]
+    },
+    {
+      "text": " See",
+      "timestamp": [
+        127.36,
+        127.64
+      ]
+    },
+    {
+      "text": " you",
+      "timestamp": [
+        127.64,
+        127.76
+      ]
+    },
+    {
+      "text": " next",
+      "timestamp": [
+        127.76,
+        127.98
+      ]
+    },
+    {
+      "text": " time.",
+      "timestamp": [
+        127.98,
+        129.92
+      ]
+    }
+  ],
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take1/dc3c58d4-16b2-ea00-b5f7-3e87c428b3c2.wav",
+  "model": "openai/whisper-small.en",
+  "revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "duration_seconds": 130.0,
+  "warning": "Approximate ASR; focused original-source checks are required before treating omissions as actual audio errors."
+}

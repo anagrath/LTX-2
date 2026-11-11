@@ -1,0 +1,711 @@
+{
+  "model": "openai/whisper-small.en",
+  "revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/ace-take1/a5e40b83-5fe3-1374-b0c0-10754207be63.wav",
+  "checks": {
+    "intro": {
+      "source_bounds": [
+        0,
+        30
+      ],
+      "text": " Today we're learning about more and less. Let's find which group has more balls, and which has fewer. Two balls here, four balls there. Which group has more? Look and compare. Four has more, two has fewer. Look at the groups. Now we are sure. Four balls here",
+      "chunks": [
+        {
+          "text": " Today",
+          "timestamp": [
+            0.0,
+            0.36
+          ]
+        },
+        {
+          "text": " we're",
+          "timestamp": [
+            0.36,
+            0.7
+          ]
+        },
+        {
+          "text": " learning",
+          "timestamp": [
+            0.7,
+            0.98
+          ]
+        },
+        {
+          "text": " about",
+          "timestamp": [
+            0.98,
+            1.34
+          ]
+        },
+        {
+          "text": " more",
+          "timestamp": [
+            1.34,
+            1.74
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            1.74,
+            2.0
+          ]
+        },
+        {
+          "text": " less.",
+          "timestamp": [
+            2.0,
+            2.74
+          ]
+        },
+        {
+          "text": " Let's",
+          "timestamp": [
+            2.74,
+            3.08
+          ]
+        },
+        {
+          "text": " find",
+          "timestamp": [
+            3.08,
+            3.28
+          ]
+        },
+        {
+          "text": " which",
+          "timestamp": [
+            3.28,
+            3.52
+          ]
+        },
+        {
+          "text": " group",
+          "timestamp": [
+            3.52,
+            3.8
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            3.8,
+            4.08
+          ]
+        },
+        {
+          "text": " more",
+          "timestamp": [
+            4.08,
+            4.38
+          ]
+        },
+        {
+          "text": " balls,",
+          "timestamp": [
+            4.38,
+            5.16
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            5.16,
+            5.56
+          ]
+        },
+        {
+          "text": " which",
+          "timestamp": [
+            5.56,
+            5.82
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            5.82,
+            6.08
+          ]
+        },
+        {
+          "text": " fewer.",
+          "timestamp": [
+            6.08,
+            10.04
+          ]
+        },
+        {
+          "text": " Two",
+          "timestamp": [
+            10.04,
+            11.4
+          ]
+        },
+        {
+          "text": " balls",
+          "timestamp": [
+            11.4,
+            11.88
+          ]
+        },
+        {
+          "text": " here,",
+          "timestamp": [
+            11.88,
+            13.02
+          ]
+        },
+        {
+          "text": " four",
+          "timestamp": [
+            13.02,
+            13.46
+          ]
+        },
+        {
+          "text": " balls",
+          "timestamp": [
+            13.46,
+            14.0
+          ]
+        },
+        {
+          "text": " there.",
+          "timestamp": [
+            14.0,
+            15.0
+          ]
+        },
+        {
+          "text": " Which",
+          "timestamp": [
+            15.04,
+            15.2
+          ]
+        },
+        {
+          "text": " group",
+          "timestamp": [
+            15.2,
+            15.58
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            15.58,
+            16.14
+          ]
+        },
+        {
+          "text": " more?",
+          "timestamp": [
+            16.14,
+            17.1
+          ]
+        },
+        {
+          "text": " Look",
+          "timestamp": [
+            17.28,
+            17.6
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            17.6,
+            18.16
+          ]
+        },
+        {
+          "text": " compare.",
+          "timestamp": [
+            18.16,
+            19.52
+          ]
+        },
+        {
+          "text": " Four",
+          "timestamp": [
+            19.52,
+            19.96
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            19.96,
+            20.42
+          ]
+        },
+        {
+          "text": " more,",
+          "timestamp": [
+            20.42,
+            21.52
+          ]
+        },
+        {
+          "text": " two",
+          "timestamp": [
+            21.52,
+            22.04
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            22.04,
+            22.56
+          ]
+        },
+        {
+          "text": " fewer.",
+          "timestamp": [
+            22.56,
+            23.72
+          ]
+        },
+        {
+          "text": " Look",
+          "timestamp": [
+            23.72,
+            24.1
+          ]
+        },
+        {
+          "text": " at",
+          "timestamp": [
+            24.1,
+            24.36
+          ]
+        },
+        {
+          "text": " the",
+          "timestamp": [
+            24.36,
+            24.56
+          ]
+        },
+        {
+          "text": " groups.",
+          "timestamp": [
+            24.56,
+            25.8
+          ]
+        },
+        {
+          "text": " Now",
+          "timestamp": [
+            25.8,
+            26.26
+          ]
+        },
+        {
+          "text": " we",
+          "timestamp": [
+            26.26,
+            26.62
+          ]
+        },
+        {
+          "text": " are",
+          "timestamp": [
+            26.62,
+            27.02
+          ]
+        },
+        {
+          "text": " sure.",
+          "timestamp": [
+            27.02,
+            28.08
+          ]
+        },
+        {
+          "text": " Four",
+          "timestamp": [
+            28.04,
+            28.54
+          ]
+        },
+        {
+          "text": " balls",
+          "timestamp": [
+            28.54,
+            29.0
+          ]
+        },
+        {
+          "text": " here",
+          "timestamp": [
+            29.0,
+            29.66
+          ]
+        }
+      ]
+    },
+    "closing": {
+      "source_bounds": [
+        110.0,
+        145.0
+      ],
+      "text": " Or small, we count them all Four has more Two has fewer More and fewer Look and see Compared to groups Long with me Match or count To make us sure Which has fewer? Which has more? Great job comparing Keep looking for more and fewer See you next time.",
+      "chunks": [
+        {
+          "text": " Or",
+          "timestamp": [
+            110.0,
+            110.36
+          ]
+        },
+        {
+          "text": " small,",
+          "timestamp": [
+            110.36,
+            111.5
+          ]
+        },
+        {
+          "text": " we",
+          "timestamp": [
+            111.5,
+            111.64
+          ]
+        },
+        {
+          "text": " count",
+          "timestamp": [
+            111.64,
+            112.02
+          ]
+        },
+        {
+          "text": " them",
+          "timestamp": [
+            112.02,
+            112.58
+          ]
+        },
+        {
+          "text": " all",
+          "timestamp": [
+            112.58,
+            113.32
+          ]
+        },
+        {
+          "text": " Four",
+          "timestamp": [
+            113.68,
+            114.24
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            114.24,
+            114.72
+          ]
+        },
+        {
+          "text": " more",
+          "timestamp": [
+            114.72,
+            115.34
+          ]
+        },
+        {
+          "text": " Two",
+          "timestamp": [
+            115.52,
+            116.32
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            116.32,
+            116.9
+          ]
+        },
+        {
+          "text": " fewer",
+          "timestamp": [
+            116.9,
+            117.6
+          ]
+        },
+        {
+          "text": " More",
+          "timestamp": [
+            118.04,
+            118.6
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            118.6,
+            119.02
+          ]
+        },
+        {
+          "text": " fewer",
+          "timestamp": [
+            119.02,
+            119.58
+          ]
+        },
+        {
+          "text": " Look",
+          "timestamp": [
+            120.06,
+            120.52
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            120.52,
+            121.12
+          ]
+        },
+        {
+          "text": " see",
+          "timestamp": [
+            121.12,
+            121.78
+          ]
+        },
+        {
+          "text": " Compared",
+          "timestamp": [
+            122.16,
+            122.66
+          ]
+        },
+        {
+          "text": " to",
+          "timestamp": [
+            122.66,
+            123.3
+          ]
+        },
+        {
+          "text": " groups",
+          "timestamp": [
+            123.3,
+            123.94
+          ]
+        },
+        {
+          "text": " Long",
+          "timestamp": [
+            124.46,
+            124.92
+          ]
+        },
+        {
+          "text": " with",
+          "timestamp": [
+            124.92,
+            125.38
+          ]
+        },
+        {
+          "text": " me",
+          "timestamp": [
+            125.38,
+            126.1
+          ]
+        },
+        {
+          "text": " Match",
+          "timestamp": [
+            126.44,
+            127.0
+          ]
+        },
+        {
+          "text": " or",
+          "timestamp": [
+            127.0,
+            127.54
+          ]
+        },
+        {
+          "text": " count",
+          "timestamp": [
+            127.54,
+            128.22
+          ]
+        },
+        {
+          "text": " To",
+          "timestamp": [
+            128.46,
+            128.78
+          ]
+        },
+        {
+          "text": " make",
+          "timestamp": [
+            128.78,
+            129.2
+          ]
+        },
+        {
+          "text": " us",
+          "timestamp": [
+            129.2,
+            129.68
+          ]
+        },
+        {
+          "text": " sure",
+          "timestamp": [
+            129.68,
+            130.42
+          ]
+        },
+        {
+          "text": " Which",
+          "timestamp": [
+            130.86,
+            131.24
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            131.24,
+            131.82
+          ]
+        },
+        {
+          "text": " fewer?",
+          "timestamp": [
+            131.82,
+            134.12
+          ]
+        },
+        {
+          "text": " Which",
+          "timestamp": [
+            134.12,
+            134.5
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            134.5,
+            135.0
+          ]
+        },
+        {
+          "text": " more?",
+          "timestamp": [
+            135.0,
+            135.8
+          ]
+        },
+        {
+          "text": " Great",
+          "timestamp": [
+            135.8,
+            136.26
+          ]
+        },
+        {
+          "text": " job",
+          "timestamp": [
+            136.26,
+            136.58
+          ]
+        },
+        {
+          "text": " comparing",
+          "timestamp": [
+            136.58,
+            137.26
+          ]
+        },
+        {
+          "text": " Keep",
+          "timestamp": [
+            137.56,
+            137.88
+          ]
+        },
+        {
+          "text": " looking",
+          "timestamp": [
+            137.88,
+            138.18
+          ]
+        },
+        {
+          "text": " for",
+          "timestamp": [
+            138.18,
+            138.5
+          ]
+        },
+        {
+          "text": " more",
+          "timestamp": [
+            138.5,
+            138.8
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            138.8,
+            139.12
+          ]
+        },
+        {
+          "text": " fewer",
+          "timestamp": [
+            139.12,
+            139.52
+          ]
+        },
+        {
+          "text": " See",
+          "timestamp": [
+            139.5,
+            140.5
+          ]
+        },
+        {
+          "text": " you",
+          "timestamp": [
+            140.5,
+            140.68
+          ]
+        },
+        {
+          "text": " next",
+          "timestamp": [
+            140.68,
+            141.0
+          ]
+        },
+        {
+          "text": " time.",
+          "timestamp": [
+            141.0,
+            144.98
+          ]
+        }
+      ]
+    }
+  }
+}

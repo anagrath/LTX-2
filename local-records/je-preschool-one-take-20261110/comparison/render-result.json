@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/ace-take1/a5e40b83-5fe3-1374-b0c0-10754207be63.wav",
+  "audio_sha256": "f1668d364f36ef242b8a8c66392069bb94d1ee95ba8d3900193b1d8ebf670d10",
+  "image": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-home-landscape.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 3481,
+  "fps": 24,
+  "seed": 72,
+  "glm_state": {
+    "draft_loaded": false,
+    "draft_switch_supported": true,
+    "draft_p_min": 0.8999999761581421,
+    "draft_n_max": 7,
+    "success": true,
+    "worker_running": false,
+    "worker_pid": null,
+    "coordinator_pid": 1542290,
+    "endpoint": "127.0.0.1:50053"
+  },
+  "wall_s": 712.6775294109248,
+  "peak_allocated_bytes": 18165390848,
+  "peak_reserved_bytes": 19895681024
+}

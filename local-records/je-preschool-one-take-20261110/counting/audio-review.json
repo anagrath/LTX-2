@@ -1,0 +1,9 @@
+{
+  "selected_take": "ace-take2",
+  "seed": 87,
+  "single_performance": true,
+  "bookends": "Complete supplied intro and goodbye recovered by focused Whisper bookend checks.",
+  "numeric_review": "Whisper reports One,two,we stop at two. Independent CPU Granite5 reports We stop at two with no additional three. All seven graphical stages have observed ascending counts and ordered boundaries.",
+  "rejected_take": "ace-take1: independent check reported One,two,three in two-ball verse; held before animation.",
+  "limitations": "Automatic recognizers of singing can omit/repeat/mishear words. Not a human listening approval; selected output remains for owner review."
+}

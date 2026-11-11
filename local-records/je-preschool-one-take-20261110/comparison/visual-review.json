@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "reviewer": "Codex visual inspection",
+  "scope": "Opening sampled every second, full raw episode sampled every ten seconds, final landscape/portrait at 51 seconds, final 135s onward sampled every second, deterministic board preview.",
+  "findings": "No generated lettering visible in inspected raw frames; exact post-production quantities and labels fit both aspect ratios; closing picture holds then fades.",
+  "limitations": "Sampled visual inspection and automated source/fidelity checks; no claim of full human auditory approval."
+}

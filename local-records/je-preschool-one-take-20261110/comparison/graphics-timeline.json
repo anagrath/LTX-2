@@ -1,0 +1,891 @@
+{
+  "sections": [
+    {
+      "index": 0,
+      "start": 11.32,
+      "events": [
+        {
+          "word": "balls",
+          "start": 11.32,
+          "end": 11.82
+        },
+        {
+          "word": "here",
+          "start": 11.82,
+          "end": 13.22
+        },
+        {
+          "word": "four",
+          "start": 13.22,
+          "end": 13.46
+        },
+        {
+          "word": "balls",
+          "start": 13.46,
+          "end": 14.0
+        },
+        {
+          "word": "there",
+          "start": 14.0,
+          "end": 15.04
+        },
+        {
+          "word": "which",
+          "start": 15.04,
+          "end": 15.2
+        },
+        {
+          "word": "group",
+          "start": 15.2,
+          "end": 15.58
+        },
+        {
+          "word": "has",
+          "start": 15.58,
+          "end": 16.12
+        },
+        {
+          "word": "more",
+          "start": 16.12,
+          "end": 17.44
+        },
+        {
+          "word": "look",
+          "start": 17.44,
+          "end": 17.6
+        },
+        {
+          "word": "and",
+          "start": 17.6,
+          "end": 18.18
+        },
+        {
+          "word": "compare",
+          "start": 18.18,
+          "end": 19.48
+        },
+        {
+          "word": "four",
+          "start": 19.48,
+          "end": 19.96
+        },
+        {
+          "word": "has",
+          "start": 19.96,
+          "end": 20.4
+        },
+        {
+          "word": "more",
+          "start": 20.4,
+          "end": 21.5
+        },
+        {
+          "word": "two",
+          "start": 21.5,
+          "end": 22.04
+        },
+        {
+          "word": "has",
+          "start": 22.04,
+          "end": 22.56
+        },
+        {
+          "word": "fewer",
+          "start": 22.6,
+          "end": 23.64
+        },
+        {
+          "word": "look",
+          "start": 23.64,
+          "end": 24.06
+        },
+        {
+          "word": "at",
+          "start": 24.06,
+          "end": 24.32
+        },
+        {
+          "word": "the",
+          "start": 24.32,
+          "end": 24.58
+        },
+        {
+          "word": "groups",
+          "start": 24.58,
+          "end": 25.96
+        },
+        {
+          "word": "now",
+          "start": 25.96,
+          "end": 26.22
+        },
+        {
+          "word": "we",
+          "start": 26.22,
+          "end": 26.62
+        },
+        {
+          "word": "are",
+          "start": 26.62,
+          "end": 27.0
+        },
+        {
+          "word": "sure",
+          "start": 27.0,
+          "end": 28.02
+        }
+      ],
+      "name": "Verse 1",
+      "end": 28.02
+    },
+    {
+      "index": 1,
+      "start": 28.02,
+      "events": [
+        {
+          "word": "four",
+          "start": 28.02,
+          "end": 28.58
+        },
+        {
+          "word": "balls",
+          "start": 28.58,
+          "end": 29.06
+        },
+        {
+          "word": "here",
+          "start": 29.06,
+          "end": 30.16
+        },
+        {
+          "word": "two",
+          "start": 30.16,
+          "end": 30.62
+        },
+        {
+          "word": "balls",
+          "start": 30.62,
+          "end": 31.14
+        },
+        {
+          "word": "there",
+          "start": 31.14,
+          "end": 32.22
+        },
+        {
+          "word": "which",
+          "start": 32.22,
+          "end": 32.4
+        },
+        {
+          "word": "group",
+          "start": 32.4,
+          "end": 32.74
+        },
+        {
+          "word": "has",
+          "start": 32.74,
+          "end": 33.26
+        },
+        {
+          "word": "fewer",
+          "start": 33.26,
+          "end": 34.68
+        },
+        {
+          "word": "look",
+          "start": 34.68,
+          "end": 34.78
+        },
+        {
+          "word": "and",
+          "start": 34.78,
+          "end": 35.32
+        },
+        {
+          "word": "compare",
+          "start": 35.32,
+          "end": 36.64
+        },
+        {
+          "word": "two",
+          "start": 36.64,
+          "end": 37.06
+        },
+        {
+          "word": "has",
+          "start": 37.06,
+          "end": 37.58
+        },
+        {
+          "word": "fewer",
+          "start": 37.58,
+          "end": 38.76
+        },
+        {
+          "word": "four",
+          "start": 38.76,
+          "end": 39.18
+        },
+        {
+          "word": "has",
+          "start": 39.18,
+          "end": 39.72
+        },
+        {
+          "word": "more",
+          "start": 39.72,
+          "end": 40.92
+        },
+        {
+          "word": "point",
+          "start": 40.92,
+          "end": 41.24
+        },
+        {
+          "word": "to",
+          "start": 41.24,
+          "end": 41.8
+        },
+        {
+          "word": "the",
+          "start": 41.8,
+          "end": 42.02
+        },
+        {
+          "word": "group",
+          "start": 42.02,
+          "end": 42.3
+        },
+        {
+          "word": "with",
+          "start": 42.3,
+          "end": 42.92
+        },
+        {
+          "word": "four",
+          "start": 42.92,
+          "end": 43.64
+        }
+      ],
+      "name": "Verse 2",
+      "end": 44.54
+    },
+    {
+      "index": 2,
+      "start": 44.54,
+      "events": [
+        {
+          "word": "one",
+          "start": 44.54,
+          "end": 46.08
+        },
+        {
+          "word": "two",
+          "start": 46.08,
+          "end": 46.32
+        },
+        {
+          "word": "three",
+          "start": 46.32,
+          "end": 47.22
+        },
+        {
+          "word": "on",
+          "start": 47.22,
+          "end": 47.78
+        },
+        {
+          "word": "this",
+          "start": 47.78,
+          "end": 48.24
+        },
+        {
+          "word": "side",
+          "start": 48.24,
+          "end": 48.98
+        },
+        {
+          "word": "one",
+          "start": 49.38,
+          "end": 50.36
+        },
+        {
+          "word": "two",
+          "start": 50.36,
+          "end": 50.9
+        },
+        {
+          "word": "three",
+          "start": 50.9,
+          "end": 51.54
+        },
+        {
+          "word": "four",
+          "start": 51.54,
+          "end": 52.1
+        },
+        {
+          "word": "beside",
+          "start": 52.1,
+          "end": 52.96
+        },
+        {
+          "word": "four",
+          "start": 53.54,
+          "end": 54.26
+        },
+        {
+          "word": "has",
+          "start": 54.26,
+          "end": 54.78
+        },
+        {
+          "word": "more",
+          "start": 54.78,
+          "end": 55.74
+        },
+        {
+          "word": "three",
+          "start": 55.74,
+          "end": 56.34
+        },
+        {
+          "word": "has",
+          "start": 56.34,
+          "end": 56.94
+        },
+        {
+          "word": "fewer",
+          "start": 56.94,
+          "end": 57.56
+        },
+        {
+          "word": "count",
+          "start": 57.98,
+          "end": 58.44
+        },
+        {
+          "word": "each",
+          "start": 58.44,
+          "end": 59.02
+        },
+        {
+          "word": "ball",
+          "start": 59.02,
+          "end": 59.7
+        },
+        {
+          "word": "to",
+          "start": 59.64,
+          "end": 60.2
+        },
+        {
+          "word": "make",
+          "start": 60.2,
+          "end": 60.64
+        },
+        {
+          "word": "us",
+          "start": 60.64,
+          "end": 61.14
+        },
+        {
+          "word": "sure",
+          "start": 61.14,
+          "end": 62.28
+        }
+      ],
+      "name": "Verse 3",
+      "end": 63.72
+    },
+    {
+      "index": 3,
+      "start": 63.72,
+      "events": [
+        {
+          "word": "match",
+          "start": 63.72,
+          "end": 64.9
+        },
+        {
+          "word": "one",
+          "start": 64.9,
+          "end": 65.46
+        },
+        {
+          "word": "ball",
+          "start": 65.46,
+          "end": 66.02
+        },
+        {
+          "word": "with",
+          "start": 66.02,
+          "end": 66.48
+        },
+        {
+          "word": "one",
+          "start": 66.48,
+          "end": 67.0
+        },
+        {
+          "word": "over",
+          "start": 67.0,
+          "end": 67.7
+        },
+        {
+          "word": "there",
+          "start": 67.7,
+          "end": 68.28
+        },
+        {
+          "word": "make",
+          "start": 68.78,
+          "end": 69.18
+        },
+        {
+          "word": "a",
+          "start": 69.18,
+          "end": 69.72
+        },
+        {
+          "word": "pair",
+          "start": 69.72,
+          "end": 71.08
+        },
+        {
+          "word": "make",
+          "start": 71.08,
+          "end": 71.28
+        },
+        {
+          "word": "a",
+          "start": 71.28,
+          "end": 71.84
+        },
+        {
+          "word": "pair",
+          "start": 71.84,
+          "end": 72.52
+        },
+        {
+          "word": "one",
+          "start": 72.94,
+          "end": 73.48
+        },
+        {
+          "word": "ball",
+          "start": 73.48,
+          "end": 74.0
+        },
+        {
+          "word": "has",
+          "start": 74.0,
+          "end": 74.58
+        },
+        {
+          "word": "no",
+          "start": 74.58,
+          "end": 75.1
+        },
+        {
+          "word": "partner",
+          "start": 75.1,
+          "end": 75.62
+        },
+        {
+          "word": "now",
+          "start": 75.62,
+          "end": 76.74
+        },
+        {
+          "word": "that",
+          "start": 76.96,
+          "end": 77.4
+        },
+        {
+          "word": "group",
+          "start": 77.4,
+          "end": 77.66
+        },
+        {
+          "word": "has",
+          "start": 77.66,
+          "end": 78.28
+        },
+        {
+          "word": "more",
+          "start": 78.28,
+          "end": 78.92
+        },
+        {
+          "word": "we",
+          "start": 79.1,
+          "end": 79.54
+        },
+        {
+          "word": "found",
+          "start": 79.54,
+          "end": 79.92
+        },
+        {
+          "word": "out",
+          "start": 79.92,
+          "end": 80.46
+        },
+        {
+          "word": "how",
+          "start": 80.46,
+          "end": 81.2
+        }
+      ],
+      "name": "Verse 4",
+      "end": 81.52
+    },
+    {
+      "index": 4,
+      "start": 81.52,
+      "events": [
+        {
+          "word": "spread",
+          "start": 81.52,
+          "end": 82.02
+        },
+        {
+          "word": "two",
+          "start": 82.02,
+          "end": 82.6
+        },
+        {
+          "word": "balls",
+          "start": 82.6,
+          "end": 83.22
+        },
+        {
+          "word": "out",
+          "start": 83.22,
+          "end": 83.68
+        },
+        {
+          "word": "wide",
+          "start": 83.68,
+          "end": 84.7
+        },
+        {
+          "word": "keep",
+          "start": 85.2,
+          "end": 85.74
+        },
+        {
+          "word": "four",
+          "start": 85.74,
+          "end": 86.38
+        },
+        {
+          "word": "on",
+          "start": 86.38,
+          "end": 86.8
+        },
+        {
+          "word": "the",
+          "start": 86.8,
+          "end": 87.12
+        },
+        {
+          "word": "other",
+          "start": 87.12,
+          "end": 87.72
+        },
+        {
+          "word": "side",
+          "start": 87.72,
+          "end": 88.86
+        },
+        {
+          "word": "moving",
+          "start": 90.06,
+          "end": 90.7
+        },
+        {
+          "word": "them",
+          "start": 90.7,
+          "end": 91.14
+        },
+        {
+          "word": "makes",
+          "start": 91.14,
+          "end": 91.66
+        },
+        {
+          "word": "no",
+          "start": 91.66,
+          "end": 92.26
+        },
+        {
+          "word": "more",
+          "start": 92.26,
+          "end": 93.56
+        },
+        {
+          "word": "two",
+          "start": 94.12,
+          "end": 94.8
+        },
+        {
+          "word": "is",
+          "start": 94.8,
+          "end": 95.02
+        },
+        {
+          "word": "still",
+          "start": 95.02,
+          "end": 95.44
+        },
+        {
+          "word": "fewer",
+          "start": 95.44,
+          "end": 95.86
+        },
+        {
+          "word": "than",
+          "start": 95.9,
+          "end": 96.46
+        },
+        {
+          "word": "four",
+          "start": 96.52,
+          "end": 97.26
+        }
+      ],
+      "name": "Bridge",
+      "end": 100.76
+    },
+    {
+      "index": 5,
+      "start": 100.76,
+      "events": [
+        {
+          "word": "two",
+          "start": 100.76,
+          "end": 101.38
+        },
+        {
+          "word": "big",
+          "start": 101.38,
+          "end": 101.86
+        },
+        {
+          "word": "balls",
+          "start": 101.86,
+          "end": 102.96
+        },
+        {
+          "word": "four",
+          "start": 102.96,
+          "end": 103.5
+        },
+        {
+          "word": "little",
+          "start": 103.5,
+          "end": 104.04
+        },
+        {
+          "word": "balls",
+          "start": 104.04,
+          "end": 104.82
+        },
+        {
+          "word": "which",
+          "start": 105.42,
+          "end": 106.06
+        },
+        {
+          "word": "group",
+          "start": 106.06,
+          "end": 106.58
+        },
+        {
+          "word": "has",
+          "start": 106.58,
+          "end": 107.22
+        },
+        {
+          "word": "more",
+          "start": 107.22,
+          "end": 109.28
+        },
+        {
+          "word": "big",
+          "start": 109.36,
+          "end": 109.88
+        },
+        {
+          "word": "or",
+          "start": 109.88,
+          "end": 110.36
+        },
+        {
+          "word": "small",
+          "start": 110.36,
+          "end": 111.24
+        },
+        {
+          "word": "we",
+          "start": 111.24,
+          "end": 111.64
+        },
+        {
+          "word": "count",
+          "start": 111.64,
+          "end": 112.0
+        },
+        {
+          "word": "them",
+          "start": 112.0,
+          "end": 112.6
+        },
+        {
+          "word": "all",
+          "start": 112.6,
+          "end": 113.34
+        },
+        {
+          "word": "four",
+          "start": 113.64,
+          "end": 114.26
+        },
+        {
+          "word": "has",
+          "start": 114.26,
+          "end": 114.72
+        },
+        {
+          "word": "more",
+          "start": 114.72,
+          "end": 115.78
+        },
+        {
+          "word": "two",
+          "start": 115.78,
+          "end": 116.34
+        },
+        {
+          "word": "has",
+          "start": 116.34,
+          "end": 116.86
+        },
+        {
+          "word": "fewer",
+          "start": 116.86,
+          "end": 117.62
+        }
+      ],
+      "name": "Verse 5",
+      "end": 118.02
+    },
+    {
+      "index": 6,
+      "start": 118.02,
+      "events": [
+        {
+          "word": "more",
+          "start": 118.02,
+          "end": 118.6
+        },
+        {
+          "word": "and",
+          "start": 118.6,
+          "end": 119.04
+        },
+        {
+          "word": "fewer",
+          "start": 119.04,
+          "end": 120.08
+        },
+        {
+          "word": "look",
+          "start": 120.08,
+          "end": 120.54
+        },
+        {
+          "word": "and",
+          "start": 120.54,
+          "end": 121.12
+        },
+        {
+          "word": "see",
+          "start": 121.12,
+          "end": 121.84
+        },
+        {
+          "word": "groups",
+          "start": 123.28,
+          "end": 124.46
+        },
+        {
+          "word": "with",
+          "start": 124.9,
+          "end": 125.4
+        },
+        {
+          "word": "me",
+          "start": 125.4,
+          "end": 126.1
+        },
+        {
+          "word": "match",
+          "start": 126.42,
+          "end": 127.0
+        },
+        {
+          "word": "or",
+          "start": 127.0,
+          "end": 127.54
+        },
+        {
+          "word": "count",
+          "start": 127.54,
+          "end": 128.14
+        },
+        {
+          "word": "to",
+          "start": 128.14,
+          "end": 128.78
+        },
+        {
+          "word": "make",
+          "start": 128.78,
+          "end": 129.18
+        },
+        {
+          "word": "sure",
+          "start": 129.68,
+          "end": 130.32
+        },
+        {
+          "word": "has",
+          "start": 131.3,
+          "end": 131.84
+        },
+        {
+          "word": "fewer",
+          "start": 131.84,
+          "end": 132.46
+        },
+        {
+          "word": "has",
+          "start": 134.54,
+          "end": 135.0
+        },
+        {
+          "word": "more",
+          "start": 138.5,
+          "end": 138.78
+        }
+      ],
+      "name": "Outro",
+      "end": 145.04166666666666
+    }
+  ],
+  "basis": "Ordered matching of supplied lyrics to observed CPU Whisper words; graphical geometry is deterministic."
+}

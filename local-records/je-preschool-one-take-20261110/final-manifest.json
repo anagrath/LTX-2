@@ -1,0 +1,49 @@
+{
+  "completed_utc": "2026-11-11T02:36:03.460792+00:00",
+  "status": "Complete; ready for owner review",
+  "episodes": [
+    {
+      "episode": "counting",
+      "title": "Counting to Five",
+      "duration_s": 131.541667,
+      "landscape": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Counting to Five - One Take - Landscape.mp4",
+      "portrait": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Counting to Five - One Take - Portrait.mp4",
+      "complete_ACE_master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - One Take.wav",
+      "source_sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a",
+      "script": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/script.json",
+      "audio_settings": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/audio-job.json",
+      "video_settings": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/render-job.json",
+      "validation": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/validation.json"
+    },
+    {
+      "episode": "shapes",
+      "title": "Name the Shapes",
+      "duration_s": 131.541667,
+      "landscape": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - One Take - Landscape.mp4",
+      "portrait": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - One Take - Portrait.mp4",
+      "complete_ACE_master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - One Take.wav",
+      "source_sha256": "e5aa63e998461ef7bd83126ab70c15ba809fab9fc592a63b40feb08d2362a91a",
+      "script": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/script.json",
+      "audio_settings": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/audio-job.json",
+      "video_settings": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/render-job.json",
+      "validation": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/validation.json"
+    },
+    {
+      "episode": "comparison",
+      "title": "More and Fewer",
+      "duration_s": 146.541667,
+      "landscape": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Fewer - One Take - Landscape.mp4",
+      "portrait": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Fewer - One Take - Portrait.mp4",
+      "complete_ACE_master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - One Take.wav",
+      "source_sha256": "f1668d364f36ef242b8a8c66392069bb94d1ee95ba8d3900193b1d8ebf670d10",
+      "script": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/script.json",
+      "audio_settings": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/audio-job.json",
+      "video_settings": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/render-job.json",
+      "validation": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/validation.json"
+    }
+  ],
+  "cleanup_files_removed": 78,
+  "cleanup_bytes_freed": 772209856,
+  "performance_rule": "One continuous complete ACE performance per episode; no separately generated dialogue or song segments; no tempo changes. LTX audio frozen and source waveform retained. All educational diagrams and labels are deterministic post-production overlays.",
+  "validation": "Bookend and focused source ASR; independent CPU Granite5 on disputed counting phrase; actual sampled raw/final visual inspection; H264/AAC geometry/framecounts; ten-second audio correlation against entire ACE source including bookends (>0.996 for both finished formats). Not human auditory approval."
+}

@@ -1,0 +1,11 @@
+{
+  "private_preview": "Six-hour LAN/VPN-only allowlisted HTTP Range server.",
+  "checks": {
+    "counting.mp4": 206,
+    "counting-portrait.mp4": 206,
+    "shapes.mp4": 206,
+    "shapes-portrait.mp4": 206,
+    "comparison.mp4": 206,
+    "comparison-portrait.mp4": 206
+  }
+}

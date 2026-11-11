@@ -1,0 +1,11 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/ace-take1",
+  "caption": "One complete original preschool musical episode with ONE consistent sweet youthful female cartoon elephant voice throughout. Begin with the complete supplied SPOKEN explanatory introduction in clear natural English. Then the same vocalist sings all the song sections in order with an easy repeating C-major nursery melody, gentle ukulele, glockenspiel and soft hand percussion at112BPM. Finish with the complete supplied SPOKEN goodbye in the same voice, then a gentle resolved musical ending and a little quiet breathing room. All words clear and unhurried, distinct number/shape/comparison words, warm inviting home playtime. Intro and closing are full dialogue, not just a sung question. Keep every supplied section and allow natural pauses.",
+  "lyrics": "[Intro - spoken word]\nToday we are going to name shapes! Look at their sides and corners. Find the shapes with me!\n\n[Verse 1]\nCircle, circle, round we go!\nA curved edge all around.\nNo corners on this circle.\nA circle we have found!\n\n[Verse 2]\nSquare, square, look and see!\nFour straight sides the same.\nFour corners on this square.\nSquare is its name!\n\n[Verse 3]\nTriangle, triangle, look and see!\nThree straight sides, one, two, three!\nThree corners on this triangle.\nTriangle, sing with me!\n\n[Verse 4]\nRectangle, rectangle, look and see!\nFour straight sides, four corners.\nThis one has two long sides,\nAnd two short sides!\n\n[Bridge]\nTurn a shape around and round.\nMake it big or small.\nIt still keeps its shape name.\nWe can name them all!\n\n[Chorus]\nCircle, square, triangle too!\nRectangle, we found you!\nLook at sides and corners.\nWhich shape can you see?\n\n[Final Chorus]\nCircle! Square! Triangle! Rectangle!\nFind a shape and tell me its name!\n\n[Outro - spoken word]\nGreat job finding shapes! Keep looking for shapes around you. See you next time!",
+  "duration": 130,
+  "bpm": 112,
+  "keyscale": "C major",
+  "thinking": true,
+  "seed": 84,
+  "reference_audio": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-voice-reference.wav"
+}

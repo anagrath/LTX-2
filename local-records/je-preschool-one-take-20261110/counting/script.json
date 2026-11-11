@@ -1,0 +1,36 @@
+{
+  "title": "Counting to Five",
+  "intro": "Today we are going to name numbers! Numbers answer the question, how many? Count the balls with me!",
+  "sections": [
+    {
+      "name": "Verse 1",
+      "lyrics": "How many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne!\nOne little ball, roll it to me!"
+    },
+    {
+      "name": "Verse 2",
+      "lyrics": "How many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne! Two!\nWe stop at two!\nTwo little balls, one for me, one for you!"
+    },
+    {
+      "name": "Verse 3",
+      "lyrics": "How many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three!\nThree little balls, three!\nThree!\nThree!"
+    },
+    {
+      "name": "Bridge",
+      "lyrics": "Spread them out across the floor, did we put out any more?\nOne, two, three!\nStill three balls for you and me!"
+    },
+    {
+      "name": "Verse 4",
+      "lyrics": "How many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three, four!\nFour little balls upon the floor!"
+    },
+    {
+      "name": "Verse 5",
+      "lyrics": "How many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three, four, five!\nFive little balls, give me a high five!"
+    },
+    {
+      "name": "Outro",
+      "lyrics": "One, two, three, four, five!\nFive balls here, side by side!\nHow many balls?\nFive balls!"
+    }
+  ],
+  "closing": "Great counting! You can count things around you. See you next time!",
+  "one_take_requirement": "One complete ACE output waveform including both spoken bookends and all singing. No dialogue/performance splices from separate generations."
+}

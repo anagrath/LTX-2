@@ -1,0 +1,326 @@
+{
+  "superseded_files_removed": 72,
+  "removed": [
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio-take3/efccede4-a011-4b76-d6da-3946d2c1f652.wav",
+      "bytes": 21120078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-closing-visual-v3-20261110-render/video.mp4",
+      "bytes": 1158399
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-intro/61627b45-248c-96d3-9dc6-edb0fa184c8d.wav",
+      "bytes": 2304078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-render-take2/video.mp4",
+      "bytes": 1643348
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-inputs/invitation-check.wav",
+      "bytes": 810062
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-inputs/rejected-short-intro/Baby JE - How Many Balls - With Introduction - Portrait v2.mp4",
+      "bytes": 13856355
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-inputs/rejected-short-intro/portrait-cropped-caption.mp4",
+      "bytes": 14480406
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-inputs/rejected-short-intro/Baby JE - How Many Balls - With Introduction - Landscape v2.mp4",
+      "bytes": 13918484
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-spoken-intro-v2-20261110-render/video.mp4",
+      "bytes": 1776076
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-closing-speech-v3-20261110-render/video.mp4",
+      "bytes": 1546090
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-square/6cd06486-4af5-36f5-45cf-894a345a0189.wav",
+      "bytes": 2880078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-invitation-20261110-render/video.mp4",
+      "bytes": 546449
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-render/video.mp4",
+      "bytes": 10765063
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-visual-only-smoke/video.mp4",
+      "bytes": 1464365
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-render-clean/video.mp4",
+      "bytes": 10158074
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-circle-take2/bde818f3-3dec-35c3-225b-82501c2e9ab4.wav",
+      "bytes": 3840078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-ace-20261109-render/video.mp4",
+      "bytes": 9511885
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-ending-v3-20261110-inputs/closing-speech.wav",
+      "bytes": 2498638
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio/f4c3d0c9-03f2-2395-e04c-b78a59db6be9.wav",
+      "bytes": 19200078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-song-only/3de320d7-01ea-cfd9-1005-6f1bf16396c7.wav",
+      "bytes": 16320078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-preamble-20261110-render/video.mp4",
+      "bytes": 1220077
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-counting-20261109-render/video.mp4",
+      "bytes": 11923945
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-intro-v2-20261110-inputs/final-intro-check.wav",
+      "bytes": 3080078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-intro-v2-20261110-inputs/spoken-introduction.wav",
+      "bytes": 3076174
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-audio-first-intro-20261110/ace-spoken-take1/688896e8-f86e-2572-506e-802575a3c7f5.wav",
+      "bytes": 2880078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-song/b970a3f1-fa76-5887-71b5-1a7d2cf7f4f2.wav",
+      "bytes": 17280078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-v2-20261110-render/video.mp4",
+      "bytes": 12554768
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-intro/88b1a535-78b5-c831-233d-230abda9b2e6.wav",
+      "bytes": 2880078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-square-take2/7d4329ee-1646-f873-11df-4729ad3b98a3.wav",
+      "bytes": 3840078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-render/video.mp4",
+      "bytes": 11703828
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-audio-take2/f1ef3333-8ded-3a35-845d-1265385bda81.wav",
+      "bytes": 23040078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-intro-take2/31ccb4b2-e354-3d64-9578-f709f1b45346.wav",
+      "bytes": 2304078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-render/video.mp4",
+      "bytes": 11426069
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-song/261024c4-9ab4-98b4-d6dd-122c9eef1f5f.wav",
+      "bytes": 20160078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-song-recreated/8f71a2f6-182c-c3aa-7218-c46e22e3dd86.wav",
+      "bytes": 16320078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-inputs/original-square-check.wav",
+      "bytes": 2880078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-inputs/original-circle-check.wav",
+      "bytes": 3456078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-inputs/raw-episode.wav",
+      "bytes": 20160078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/baby-je-shapes-20261110-circle/5e6f81c7-5c6c-97a6-2b67-968b7fcbc47d.wav",
+      "bytes": 2880078
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - How Many Balls - Counting to Five.mp4",
+      "bytes": 10805130
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - How Many Balls - Counting to Five.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - How Many Balls - Landscape ACE v1.mp4",
+      "bytes": 11488247
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - How Many Balls - Portrait ACE v1.mp4",
+      "bytes": 11296805
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - How Many Balls - Landscape ACE v1.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - How Many Balls - With Introduction - Landscape v2.mp4",
+      "bytes": 14239882
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - How Many Balls - With Introduction - Portrait v2.mp4",
+      "bytes": 13009792
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - How Many Balls - With Introduction - Landscape v2.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Complete Counting Episode - Landscape v3.mp4",
+      "bytes": 12401556
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Complete Counting Episode - Portrait v3.mp4",
+      "bytes": 12333720
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - Complete Counting Episode - Landscape v3.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - Landscape v1.mp4",
+      "bytes": 13456900
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - Portrait v1.mp4",
+      "bytes": 13262819
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - Name the Shapes - Landscape v1.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Landscape v1.mp4",
+      "bytes": 14444230
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Portrait v1.mp4",
+      "bytes": 14314305
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - More and Less - Landscape v1.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Spoken Intro - Landscape v2.mp4",
+      "bytes": 15701582
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Spoken Intro - Portrait v2.mp4",
+      "bytes": 15420264
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/._Baby JE - More and Less - Spoken Intro - Landscape v2.mp4",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - How Many Balls - ACE Song v1.wav",
+      "bytes": 16320078
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - How Many Balls - ACE Song v1.wav",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting Introduction - ACE Spoken Trial v1.wav",
+      "bytes": 2880078
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Complete Counting Episode - ACE v2.wav",
+      "bytes": 19200078
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Complete Counting Episode - ACE v3.wav",
+      "bytes": 18072078
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Complete Counting Episode - ACE v3.wav",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - ACE v1.wav",
+      "bytes": 18844878
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - Name the Shapes - ACE v1.wav",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - ACE v1.wav",
+      "bytes": 20574798
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - More and Less - ACE v1.wav",
+      "bytes": 4096
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - Spoken Intro v2.wav",
+      "bytes": 23240078
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Audio/Music/._Baby JE - More and Less - Spoken Intro v2.wav",
+      "bytes": 4096
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take1/dc3c58d4-16b2-ea00-b5f7-3e87c428b3c2.wav",
+      "bytes": 24960078
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+      "bytes": 24960078,
+      "replacement_symlink": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - One Take.wav"
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/ace-take1/6611d2f8-2e1f-13c5-8281-30ac53f8171d.wav",
+      "bytes": 24960078,
+      "replacement_symlink": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - One Take.wav"
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/ace-take1/a5e40b83-5fe3-1374-b0c0-10754207be63.wav",
+      "bytes": 27840078,
+      "replacement_symlink": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - One Take.wav"
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/composed.mp4",
+      "bytes": 17569196,
+      "reason": "Redundant pre-ending composition; raw animation, composer and final exports retained."
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/composed.mp4",
+      "bytes": 17697121,
+      "reason": "Redundant pre-ending composition; raw animation, composer and final exports retained."
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/composed.mp4",
+      "bytes": 20002740,
+      "reason": "Redundant pre-ending composition; raw animation, composer and final exports retained."
+    }
+  ],
+  "missing": [],
+  "bytes_freed": 772209856,
+  "policy": "Delete only after all three replacements validate. Keep references, scripts, settings, other characters/adult JE and model caches."
+}
