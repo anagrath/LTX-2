@@ -1,0 +1,20 @@
+{
+  "owner_direction": "Entirely new ACE song from original successful music prompt, with full intro/outro and explicit audience/word-boundary rationale. Counting ONLY.",
+  "base_prompt_source": "/home/anagrath/ai/outputs/ltx/baby-je-complete-song-20261110-inputs/audio-job-song-recreated.json",
+  "prior_audio_input": false,
+  "reference_audio": null,
+  "src_audio": null,
+  "audio_codes": null,
+  "post_generation_timing_edits_allowed": false,
+  "one_continuous_generation": true,
+  "research_context": {
+    "design_goal": "User-requested word-separated speech for three-year-olds. Research on child-directed speech and early segmentation motivates salient boundary cues; not a claim that a particular pause duration is experimentally optimal for all three-year-olds.",
+    "sources": [
+      "https://onlinelibrary.wiley.com/doi/10.1207/s15327078in0701_5",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3498894/",
+      "https://sites.socsci.uci.edu/~lpearl/courses/readings/Lew-WilliamsPelucchiSaffran2011_IsolatedWordsWordSeg.pdf"
+    ]
+  },
+  "owner_approved": false,
+  "video_authorized": false
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111",
+    "seed": 217,
+    "duration": 145,
+    "generation_s": 37.90966548502911,
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Whisper flags extra five in four-count verse; both Whisper and Granite identify cannot/cant in closing and garbled final goodbye.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "selected": false
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial2",
+    "seed": 61,
+    "duration": 150,
+    "generation_s": 39.78642189805396,
+    "status": {
+      "status": "held_internal_qa",
+      "reason": "Focused Whisper and Granite checks flag repeated Count in the introduction. Full-track Whisper initially missed the repeat.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "selected": false
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial3",
+    "seed": 218,
+    "duration": 150,
+    "generation_s": 39.79282461700495,
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Missing going and incomplete spoken closing. Identified actual DiT prompt truncation in the long caption; see trial4/prompt-budget-check.json.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "selected": false
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial4",
+    "seed": 219,
+    "duration": 150,
+    "generation_s": 39.022743419976905,
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Intro and sung counts recovered correctly; spoken closing incomplete/garbled. No output published.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "selected": false
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial5",
+    "seed": 219,
+    "duration": 165,
+    "generation_s": 43.87682332994882,
+    "status": {
+      "status": "selected_for_owner_listening",
+      "review": {
+        "episode": "counting",
+        "status": "awaiting_owner_listening",
+        "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Fresh ACE v6.wav",
+        "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Fresh ACE v6.m4a",
+        "sha256": "298c59e14e66b9ef988ba0d904192bc17d3fd96153a1df413bb34fdef1be0672",
+        "source": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial5/ace-take/7e7fd82f-2651-f744-b2fa-bb5a10e2e993.wav",
+        "native_master_byte_identical": true,
+        "duration_s": 165,
+        "generation_s": 43.87682332994882,
+        "seed": 219,
+        "complete_new_native_ace_performance": true,
+        "prior_audio_input": false,
+        "reference_audio": null,
+        "src_audio": null,
+        "supplied_audio_codes": false,
+        "post_generation_timing_edits": false,
+        "inserted_silence": false,
+        "time_stretching": false,
+        "style_prompt": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial5/prompt.txt",
+        "style_prompt_formatted_tokens": 223,
+        "style_prompt_limit": 256,
+        "qa": {
+          "intro": "Complete words recovered by full and focused Whisper Large v3. Granite differs on final me (meat/neat); blind acoustic CTC also reads WITH ME. Raw disagreement retained; not silently normalized.",
+          "counts": "All seven song sections present; complete1\u20135 progression in Whisper. Independent Granite confirms stop at two and4/5 sequences. Sung repetition varies slightly; no claim of exact syllabic/word timing from ASR.",
+          "outro": "Complete positive goodbye recovered in Whisper and Granite: Great counting! You can count things around you. See you next time!",
+          "model_names": [
+            "mlx-community/whisper-large-v3-mlx",
+            "ibm-granite/granite-speech-5.0-2b",
+            "torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H"
+          ],
+          "perceptual_listening_by_agent": false,
+          "limitation": "Recognition checks do not establish perceived naturalness, native word-gap quality or voice suitability. Owner listening approval is required before any video."
+        },
+        "evidence": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111",
+        "owner_approved": false,
+        "video_authorized": false
+      }
+    },
+    "selected": true
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial6",
+    "seed": 220,
+    "duration": 165,
+    "generation_s": 42.61478633491788,
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Spoken closing omits can and ends with altered/incomplete final goodbye.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "selected": false
+  }
+]

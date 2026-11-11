@@ -1,5 +1,33 @@
 # Local LTX work on Ripper3
 
+CURRENT SELECTED REVIEW: Fresh ACE v6,165s,selected trial5/seed219. Entirely NEW
+native song with full intro,7sections and full goodbye; no prior audio reference,
+cover/codes or post-generation timing edits. Native WAV byte identity verified.
+Shared/Audio/Music/Baby JE - Counting to Five - Fresh ACE v6.wav/.m4a; opened on Mac.
+223token complete formatted prompt fits256token DiT limit. Evidence:
+local-records/counting-fresh-ace-v6-20261111 and scratch fresh-research-prompt project.
+Whisper recovers full intro; Granite differs on final me; blind acoustic CTC also
+reads ME. Raw disagreements retained. Both recover complete outro and counts are
+checked. Do not claim subjective listening/naturalness verification. OWNER AUDIO
+APPROVAL STILL REQUIRED. Other episodes/video on hold; older v4/v5 REJECTED.
+
+LATEST OWNER DIRECTION November11: V5 IS ALSO REJECTED. Generate a COMPLETELY NEW
+ACE song from original successful music prompt, with full spoken intro/outro and
+explicit three-year-old audience / word-segmentation rationale. Normally spoken
+words, audible pauses: Today. We, are, going, to, name, numbers. No prior song,
+voice reference or planner codes supplied for this attempt; no reuse, cut-and-pause
+or time-stretch fallback. Inputs outputs/ltx/je-counting-fresh-research-prompt-20261111.
+Counting only; internal QA, then owner audio approval before other episodes/video.
+Older v4/v5 ready-for-review notes below are superseded by rejection.
+
+FOUND PROMPT TRUNCATION: ACE DiT limits the entire formatted instruction+caption+
+metadata to256tokens. Expanded research prompt was354tokens and lost outro/no-
+repeat directions and metadata. trial4 uses compact208token full conditioning;
+check actual tokenizer counts, not caption word counts. Separate lyrics limit2048.
+No model/context/runtime modification; native generation only. Evidence in
+current project trial4/prompt-budget-check.json. Do not claim this fixes every
+speech defect; still check complete generated wording and require owner listening.
+
 CURRENT COUNTING REVIEW: Shared/Audio/Music/Baby JE - Counting to Five - Word
 Pauses v5.wav/.m4a,142.38s. Pure silence insertion between normally spoken words;
 no time stretching/pitch shift. Entire song PCM unchanged. Intro matches both

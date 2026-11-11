@@ -1,0 +1,22 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/je-counting-fresh-research-prompt-20261111/trial5/ace-take/7e7fd82f-2651-f744-b2fa-bb5a10e2e993.wav",
+  "model": "torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H",
+  "decoding": "Blind greedy CTC; no language model, no supplied transcript",
+  "device": "cpu",
+  "checks": [
+    {
+      "bounds": [
+        0,
+        20.5
+      ],
+      "text": "TOTAN IN WI AR YOU GOING DO Y NAME LUMBERS NUMBERS ANSWER CONT YOU QUESTION HOW  MANY CONT  CONT YO AS WITH ME CO"
+    },
+    {
+      "bounds": [
+        14.7,
+        19.9
+      ],
+      "text": "COUNTING FAKING BOSS WITH ME"
+    }
+  ]
+}
