@@ -1,5 +1,5 @@
 {
-  "status": "review_ready",
+  "status": "owner_rejected_missing_spoken_intro",
   "request": "Same baby JE format for more/less, using existing company curriculum.",
   "inputs_directory": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs",
   "curriculum": {
@@ -109,5 +109,6 @@
       "portrait": "SHA256=bfd234f78dcac1258a4143bea38360ad4f374c4899028860c502029626c231d5"
     },
     "same_continuous_audio_in_all_exports": true
-  }
+  },
+  "owner_feedback": "It does not have the intro. Start over."
 }

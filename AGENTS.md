@@ -1,5 +1,13 @@
 # Local LTX work on Ripper3
 
+Owner rejected More and Less v1 because it lacked the requested explanatory
+intro. Start over with an actual spoken introduction, then the song; a short
+sung question does not fulfill this direction. Current revision inputs:
+`outputs/ltx/baby-je-more-less-intro-v2-20261110-inputs`. Generate/check the spoken
+dialogue first, then rebuild the fixed soundtrack and render fresh visual-only
+footage. Intermediate native LTX speech-test picture is discarded; only its
+audio may be used. All delivered text/graphics remain deterministic overlays.
+
 Latest owner request: same episode format for more/less, using the existing
 curriculum. Inputs: `outputs/ltx/baby-je-more-less-20261110-inputs`. Read-only
 elfeet_dev evidence is saved there for Beginning Comparison and Compare Small

@@ -1,0 +1,105 @@
+{
+  "status": "review_ready",
+  "owner_request": "Start over with the required explanatory spoken introduction, followed by the comparison song.",
+  "inputs_directory": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-intro-v2-20261110-inputs",
+  "audio": {
+    "spoken_intro_source": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-spoken-intro-v2-20261110-render/video.mp4",
+    "spoken_intro_model": "LTX-2.5 native joint generation; audio retained, picture discarded",
+    "spoken_intro_seconds": 16.041666666666668,
+    "spoken_intro_target": "Today we're learning about more and less! Let's find which group has more balls and which has fewer.",
+    "spoken_intro_asr": "Today we're learning about more and less. Let's find which group has more balls and which has fewer.",
+    "song_source": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-song/261024c4-9ab4-98b4-d6dd-122c9eef1f5f.wav",
+    "song_model": "ACE-Step1.5",
+    "song_source_bounds": [
+      0,
+      105
+    ],
+    "song_start_seconds": 16.041666666666668,
+    "old_sung_question_intro_used": false,
+    "audio_output": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - Spoken Intro v2.wav",
+    "duration_seconds": 121.04166666666667,
+    "edit": "Full native dialogue, padded only to its video frame boundary; entire original comparison song at normal speed, no voice overlap.",
+    "curriculum_evidence": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-20261110-inputs/curriculum-evidence.json"
+  },
+  "audio_verification": {
+    "complete_intro_asr": "Today we're learning about more and less. Let's find which group has more balls and which has fewer.",
+    "intro_seconds_before_song": 16.041666666666668,
+    "song_pcm_unchanged": true,
+    "song_pcm_sha256": "efcbc735ca3112ada8f3f7019b926020dd82e1608e604089edbb05276a3215a0"
+  },
+  "job": {
+    "output_dir": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-v2-20261110-render",
+    "image": "/home/anagrath/ai/outputs/ltx/baby-je-landscape-20261109-inputs/home-landscape.png",
+    "story_plan": "/home/anagrath/ai/outputs/ltx/baby-je-more-less-intro-v2-20261110-inputs/visual-plan.json",
+    "audio": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - Spoken Intro v2.wav",
+    "width": 1024,
+    "height": 576,
+    "num_frames": 2905,
+    "chunk_frames": 313,
+    "carry_frames": 25,
+    "seed": 72
+  },
+  "native_speech_render_seconds": 80.222,
+  "footage_method": "Fresh fixed-audio LTX visual-only render. Intermediate native speech picture is excluded. All delivered lettering and exact quantities are deterministic post-production graphics.",
+  "delivery": {
+    "status": "review_ready",
+    "version": 2,
+    "spoken_intro_seconds": 16.041666666666668,
+    "spoken_intro_verified_in_actual_final_export": "Today we're learning about more and less. Let's find which group has more balls and which has fewer.",
+    "song_starts_at_seconds": 16.041666666666668,
+    "video_duration_seconds": 121.04166666666667,
+    "render_wall_seconds": 573.0827368029859,
+    "audio_source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Less - Spoken Intro v2.wav",
+    "review": "All16seconds of intro sampled at half-second intervals; full episode overview inspected. No generated lettering seen. Exact comparison graphics added in post-production and final contact sheet reviewed. Actual delivered video opening separately transcribed to confirm both spoken sentences. Owner approval and perfect voice matching/lip synchronization are not asserted.",
+    "outputs": {
+      "landscape": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Spoken Intro - Landscape v2.mp4",
+        "url": "http://192.168.0.3:8770/r9wiPRwc4GTCyEuHaOouUTEB/landscape.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1024,
+            "height": 576,
+            "duration": "121.041667",
+            "nb_frames": "2905"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "121.041000",
+            "nb_frames": "5675"
+          }
+        ]
+      },
+      "portrait": {
+        "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Less - Spoken Intro - Portrait v2.mp4",
+        "url": "http://192.168.0.3:8770/r9wiPRwc4GTCyEuHaOouUTEB/portrait.mp4",
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 576,
+            "height": 1024,
+            "duration": "121.041667",
+            "nb_frames": "2905"
+          },
+          {
+            "codec_name": "aac",
+            "sample_rate": "48000",
+            "duration": "121.041000",
+            "nb_frames": "5675"
+          }
+        ]
+      }
+    },
+    "audio_hashes": {
+      "raw": "SHA256=a9734deeb03e0ac39f8faae578d4c5ddec2ff248867817850bfb8eace4e65bec",
+      "landscape": "SHA256=a9734deeb03e0ac39f8faae578d4c5ddec2ff248867817850bfb8eace4e65bec",
+      "portrait": "SHA256=a9734deeb03e0ac39f8faae578d4c5ddec2ff248867817850bfb8eace4e65bec"
+    },
+    "same_complete_audio_in_both_exports": true
+  }
+}
