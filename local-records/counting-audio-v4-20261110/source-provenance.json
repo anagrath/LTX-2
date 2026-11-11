@@ -1,0 +1,7 @@
+{
+  "operation": "Rebuild narration timing from complete single ACE performance, preserving the song at original speed; no new speech source, word substitution or independently generated speech splice.",
+  "source_project": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting",
+  "reason": "Owner found song okay but spoken English cadence incorrect. Fresh whole-take experiments introduced changed/omitted words; use original complete performance for controlled timing reconstruction.",
+  "owner_approved": false,
+  "video_authorized": false
+}

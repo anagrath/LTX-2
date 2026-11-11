@@ -1,0 +1,88 @@
+[
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision4",
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Whole-track Whisper flags missing/changed/repeated song wording and incomplete outro; cannot publish. Intro is recovered by both recognizers.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "seed": 211,
+    "duration": 175,
+    "thinking": false,
+    "generation_s": 3.7813743780134246,
+    "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision4/ace-take/f596247b-1ca7-0081-1ba7-79896784f97a.wav"
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision5",
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Whisper Large, Small and focused Granite agree on one missing repeated three in verse3; narration phrases remain too fast. No delivery.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "seed": 212,
+    "duration": 175,
+    "thinking": true,
+    "generation_s": 45.67528759106062,
+    "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision5/ace-take/f9ba1ebd-f79d-ebf5-030d-e57725234a53.wav"
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision6",
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Blind large-v3 ASR flags changed bridge, extra/missing words and incomplete outro; do not deliver.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "seed": 87,
+    "duration": 175,
+    "thinking": true,
+    "generation_s": 45.962252143071964,
+    "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision6/ace-take/961e4195-6c4e-8d16-aa63-3fe13a251743.wav"
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision7",
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Changed/missing intro words, repeated numbers and changed final question in blind Large-v3 ASR.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "seed": 213,
+    "duration": 175,
+    "thinking": false,
+    "generation_s": 3.6320865160087124,
+    "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision7/ace-take/da912f01-fcd9-48a8-0866-3b131e04215a.wav"
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision8",
+    "status": {
+      "status": "rejected_internal_qa",
+      "reason": "Changed first verse/counts and duplicated second-verse lyrics in blind large-v3 ASR.",
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    "seed": 214,
+    "duration": 175,
+    "thinking": true,
+    "generation_s": 45.430063595063984,
+    "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision8/ace-take/41bf4b53-bebe-c5ee-1d48-ca61906426cc.wav"
+  },
+  {
+    "folder": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision9",
+    "status": {
+      "status": "internal_generation_and_qa",
+      "owner_approved": false,
+      "video_authorized": false,
+      "experiment": "Recreate coherent130s single ACE performance; if wording passes, slow actual spoken phrases with pitch-preserving time stretching and deliberate sentence/word spacing. Never splice separately generated voices or alter song."
+    },
+    "seed": 87,
+    "duration": 130,
+    "thinking": true,
+    "generation_s": 34.24325825693086,
+    "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/revision9/ace-take/c5a0955f-bc9d-3d13-fb0a-a1ad4c60ff6a.wav",
+    "selected": false,
+    "note": "Not delivered. Return to the original complete source for controlled narration timing and song preservation."
+  }
+]

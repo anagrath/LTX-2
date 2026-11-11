@@ -1,0 +1,164 @@
+{
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "snapshot": "49e6aa286ad60c14352c404340ded53710378a11",
+  "duration_s": 16.3098125,
+  "decode_s": 1.6643723339999998,
+  "settings": {
+    "language": "en",
+    "word_timestamps": true,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "initial_prompt": null
+  },
+  "result": {
+    "text": " Great counting! You can count things around you. See you next time.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 1.08,
+        "end": 2.64,
+        "text": " Great counting!",
+        "tokens": [
+          50365,
+          3769,
+          13251,
+          0,
+          50507
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5298930081454191,
+        "compression_ratio": 1.0307692307692307,
+        "no_speech_prob": 0.022740697488188744,
+        "words": [
+          {
+            "word": " Great",
+            "start": 1.08,
+            "end": 2.12,
+            "probability": 0.62744140625
+          },
+          {
+            "word": " counting!",
+            "start": 2.12,
+            "end": 2.64,
+            "probability": 0.8896484375
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 5.1000000000000005,
+        "end": 8.4,
+        "text": " You can count things around you.",
+        "tokens": [
+          50620,
+          509,
+          393,
+          1207,
+          721,
+          926,
+          291,
+          13,
+          50805
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5298930081454191,
+        "compression_ratio": 1.0307692307692307,
+        "no_speech_prob": 0.022740697488188744,
+        "words": [
+          {
+            "word": " You",
+            "start": 5.02,
+            "end": 5.54,
+            "probability": 0.9541015625
+          },
+          {
+            "word": " can",
+            "start": 5.54,
+            "end": 5.98,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " count",
+            "start": 5.98,
+            "end": 6.6,
+            "probability": 0.99072265625
+          },
+          {
+            "word": " things",
+            "start": 6.6,
+            "end": 7.06,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " around",
+            "start": 7.06,
+            "end": 7.68,
+            "probability": 0.994140625
+          },
+          {
+            "word": " you.",
+            "start": 7.68,
+            "end": 8.4,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 0,
+        "start": 10.88,
+        "end": 12.68,
+        "text": " See you next time.",
+        "tokens": [
+          50909,
+          3008,
+          291,
+          958,
+          565,
+          13,
+          51017
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5298930081454191,
+        "compression_ratio": 1.0307692307692307,
+        "no_speech_prob": 0.022740697488188744,
+        "words": [
+          {
+            "word": " See",
+            "start": 10.82,
+            "end": 11.34,
+            "probability": 0.984375
+          },
+          {
+            "word": " you",
+            "start": 11.34,
+            "end": 11.64,
+            "probability": 0.9287109375
+          },
+          {
+            "word": " next",
+            "start": 11.64,
+            "end": 12.06,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " time.",
+            "start": 12.06,
+            "end": 12.68,
+            "probability": 0.99951171875
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "source_bounds": [
+    130.0,
+    146.30983333333333
+  ],
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/cadence-v4/counting-paced.wav"
+}

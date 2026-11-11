@@ -1,0 +1,22 @@
+{
+  "episode": "counting",
+  "status": "internal_wording_and_timing_checks_complete_awaiting_owner_listening",
+  "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v4.wav",
+  "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v4.m4a",
+  "duration_s": 146.30983333333333,
+  "sha256": "8f2a1455cc4cb26816714f64c781682108387cb4d00b97eb301651ac2d66494f",
+  "m4a_sha256": "c4772ffd7726c243e8b165fd3b2d57cf45ad19500bd619892b8353b781eaf4e6",
+  "source_performance": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+  "processing": "Pitch/formant-preserving whole-sentence narration retiming, two-second sentence pauses. Original song PCM unchanged; no separately generated speech.",
+  "wording_checks": {
+    "intro": "exact script recovered independently by cached Mac Whisper Large v3 and CPU Granite5.0",
+    "outro": "exact script recovered independently by same models",
+    "song": "Complete original-source Large v3 transcript checked against all lyrics and counts; sole extra-five ASR warning resolved by focused source102\u2013107.4s transcription. Selected song PCM retained bit-for-bit.",
+    "listened_by_agent": false,
+    "limitations": "Recognition and timing checks cannot certify perceived voice quality or natural cadence. Owner listening and explicit approval required."
+  },
+  "evidence": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/cadence-v4",
+  "owner_approved": false,
+  "video_authorized": false,
+  "one_episode_at_a_time": true
+}

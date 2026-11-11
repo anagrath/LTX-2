@@ -1,0 +1,100 @@
+{
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "snapshot": "49e6aa286ad60c14352c404340ded53710378a11",
+  "duration_s": 5.4,
+  "decode_s": 1.542205917,
+  "settings": {
+    "language": "en",
+    "word_timestamps": true,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "initial_prompt": null
+  },
+  "result": {
+    "text": " Five little balls, give me a high five",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 4.32,
+        "text": " Five little balls, give me a high five",
+        "tokens": [
+          50365,
+          9436,
+          707,
+          9803,
+          11,
+          976,
+          385,
+          257,
+          1090,
+          1732,
+          50603
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24402737617492676,
+        "compression_ratio": 0.9047619047619048,
+        "no_speech_prob": 0.023434113711118698,
+        "words": [
+          {
+            "word": " Five",
+            "start": 0.0,
+            "end": 0.78,
+            "probability": 0.90234375
+          },
+          {
+            "word": " little",
+            "start": 0.78,
+            "end": 1.32,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " balls,",
+            "start": 1.32,
+            "end": 1.84,
+            "probability": 0.53271484375
+          },
+          {
+            "word": " give",
+            "start": 2.3,
+            "end": 2.72,
+            "probability": 0.97412109375
+          },
+          {
+            "word": " me",
+            "start": 2.72,
+            "end": 3.02,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " a",
+            "start": 3.02,
+            "end": 3.28,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " high",
+            "start": 3.28,
+            "end": 3.64,
+            "probability": 0.978515625
+          },
+          {
+            "word": " five",
+            "start": 3.64,
+            "end": 4.32,
+            "probability": 0.916015625
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "source_bounds": [
+    102.0,
+    107.4
+  ],
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav"
+}

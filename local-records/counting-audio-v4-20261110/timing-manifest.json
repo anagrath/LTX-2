@@ -1,0 +1,373 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+  "source_sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a",
+  "operation": "Single ACE source performance; pitch/formant-preserving whole-utterance narration pace and sentence pauses, with natural articulation retained. Entire song retained without tempo change. No word replacement or separately generated speech.",
+  "output": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/cadence-v4/counting-paced.wav",
+  "sha256": "8f2a1455cc4cb26816714f64c781682108387cb4d00b97eb301651ac2d66494f",
+  "duration_s": 146.30983333333333,
+  "sample_rate": 48000,
+  "channels": 2,
+  "peak": 0.891265869140625,
+  "segments": [
+    {
+      "text": "Today we are going to name numbers",
+      "source_bounds": [
+        0,
+        2.6
+      ],
+      "words": [
+        {
+          "word": " Today",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7626953125
+        },
+        {
+          "word": " we",
+          "start": 0.22,
+          "end": 0.54,
+          "probability": 0.810546875
+        },
+        {
+          "word": " are",
+          "start": 0.54,
+          "end": 0.7,
+          "probability": 0.9287109375
+        },
+        {
+          "word": " going",
+          "start": 0.7,
+          "end": 0.94,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " to",
+          "start": 0.94,
+          "end": 1.16,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " name",
+          "start": 1.16,
+          "end": 1.42,
+          "probability": 0.9814453125
+        },
+        {
+          "word": " numbers",
+          "start": 1.42,
+          "end": 2.38,
+          "probability": 0.9775390625
+        }
+      ],
+      "tempo": 0.5666666666666667,
+      "pitch": 1,
+      "formants": "preserved",
+      "word_spacing": "Natural articulation preserved and slowed as a whole utterance; no cuts within words",
+      "output_duration_s": 4.588229166666666,
+      "gain": 1.0,
+      "kind": "spoken_sentence",
+      "output_bounds": [
+        0.0,
+        4.588229166666666
+      ]
+    },
+    {
+      "kind": "sentence_pause",
+      "duration_s": 2,
+      "output_bounds": [
+        4.588229166666666,
+        6.588229166666666
+      ]
+    },
+    {
+      "text": "Numbers answer the question How many?",
+      "source_bounds": [
+        2.6,
+        5.208333333333333
+      ],
+      "words": [
+        {
+          "word": " Numbers",
+          "start": 2.74,
+          "end": 3.18,
+          "probability": 0.66064453125
+        },
+        {
+          "word": " answer",
+          "start": 3.18,
+          "end": 3.52,
+          "probability": 0.96875
+        },
+        {
+          "word": " the",
+          "start": 3.52,
+          "end": 3.72,
+          "probability": 0.99365234375
+        },
+        {
+          "word": " question",
+          "start": 3.72,
+          "end": 4.14,
+          "probability": 0.9638671875
+        },
+        {
+          "word": " How",
+          "start": 4.14,
+          "end": 4.6,
+          "probability": 0.383544921875
+        },
+        {
+          "word": " many?",
+          "start": 4.6,
+          "end": 5.14,
+          "probability": 0.9873046875
+        }
+      ],
+      "tempo": 0.6666666666666665,
+      "pitch": 1,
+      "formants": "preserved",
+      "word_spacing": "Natural articulation preserved and slowed as a whole utterance; no cuts within words",
+      "output_duration_s": 3.9125,
+      "gain": 1.0,
+      "kind": "spoken_sentence",
+      "output_bounds": [
+        6.588229166666666,
+        10.500729166666666
+      ]
+    },
+    {
+      "kind": "sentence_pause",
+      "duration_s": 2,
+      "output_bounds": [
+        10.500729166666666,
+        12.500729166666666
+      ]
+    },
+    {
+      "text": "Count the balls with me",
+      "source_bounds": [
+        5.208333333333333,
+        6.68
+      ],
+      "words": [
+        {
+          "word": " Count",
+          "start": 5.26,
+          "end": 5.38,
+          "probability": 0.931640625
+        },
+        {
+          "word": " the",
+          "start": 5.38,
+          "end": 5.6,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " balls",
+          "start": 5.6,
+          "end": 5.9,
+          "probability": 0.98486328125
+        },
+        {
+          "word": " with",
+          "start": 5.9,
+          "end": 6.2,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " me",
+          "start": 6.2,
+          "end": 6.64,
+          "probability": 0.9990234375
+        }
+      ],
+      "tempo": 0.45999999999999996,
+      "pitch": 1,
+      "formants": "preserved",
+      "word_spacing": "Natural articulation preserved and slowed as a whole utterance; no cuts within words",
+      "output_duration_s": 3.1992708333333333,
+      "gain": 1.0,
+      "kind": "spoken_sentence",
+      "output_bounds": [
+        12.500729166666666,
+        15.7
+      ]
+    },
+    {
+      "kind": "unchanged_song",
+      "source_bounds": [
+        6.68,
+        122.32
+      ],
+      "tempo": 1,
+      "pcm_sha256": "d249f77d5dfbe6f924fd0900db28f4110cd26a69c12e12d626aba0edc7772f58",
+      "output_bounds": [
+        15.7,
+        131.34
+      ],
+      "song_pcm_identical_verified": true
+    },
+    {
+      "text": "Great counting!",
+      "source_bounds": [
+        122.32,
+        124.1
+      ],
+      "words": [
+        {
+          "word": " Great",
+          "start": 122.61999999999999,
+          "end": 123.02,
+          "probability": 0.7080078125
+        },
+        {
+          "word": " counting!",
+          "start": 123.02,
+          "end": 124.08,
+          "probability": 0.9658203125
+        }
+      ],
+      "tempo": 1.0,
+      "pitch": 1,
+      "formants": "preserved",
+      "word_spacing": "Natural articulation preserved and slowed as a whole utterance; no cuts within words",
+      "output_duration_s": 1.78,
+      "gain": 1.0,
+      "kind": "spoken_sentence",
+      "output_bounds": [
+        131.34,
+        133.12
+      ]
+    },
+    {
+      "kind": "sentence_pause",
+      "duration_s": 2,
+      "output_bounds": [
+        133.12,
+        135.12
+      ]
+    },
+    {
+      "text": "You can count things around you",
+      "source_bounds": [
+        124.1,
+        125.94
+      ],
+      "words": [
+        {
+          "word": " You",
+          "start": 124.12,
+          "end": 124.32,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " can",
+          "start": 124.32,
+          "end": 124.52,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " count",
+          "start": 124.52,
+          "end": 124.82,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " things",
+          "start": 124.82,
+          "end": 125.04,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " around",
+          "start": 125.04,
+          "end": 125.36,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " you",
+          "start": 125.36,
+          "end": 125.88,
+          "probability": 0.9990234375
+        }
+      ],
+      "tempo": 0.4888888888888864,
+      "pitch": 1,
+      "formants": "preserved",
+      "word_spacing": "Natural articulation preserved and slowed as a whole utterance; no cuts within words",
+      "output_duration_s": 3.7636458333333334,
+      "gain": 1.0,
+      "kind": "spoken_sentence",
+      "output_bounds": [
+        135.12,
+        138.88364583333333
+      ]
+    },
+    {
+      "kind": "sentence_pause",
+      "duration_s": 2,
+      "output_bounds": [
+        138.88364583333333,
+        140.88364583333333
+      ]
+    },
+    {
+      "text": "See you next time",
+      "source_bounds": [
+        125.94,
+        127.45
+      ],
+      "words": [
+        {
+          "word": " See",
+          "start": 125.94,
+          "end": 126.2,
+          "probability": 0.349365234375
+        },
+        {
+          "word": " you",
+          "start": 126.2,
+          "end": 126.36,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " next",
+          "start": 126.36,
+          "end": 126.58,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " time",
+          "start": 126.58,
+          "end": 127.2,
+          "probability": 0.99951171875
+        }
+      ],
+      "tempo": 0.5250000000000021,
+      "pitch": 1,
+      "formants": "preserved",
+      "word_spacing": "Natural articulation preserved and slowed as a whole utterance; no cuts within words",
+      "output_duration_s": 2.8761875,
+      "gain": 1.0,
+      "kind": "spoken_sentence",
+      "output_bounds": [
+        140.88364583333333,
+        143.75983333333335
+      ]
+    },
+    {
+      "kind": "original_musical_ending",
+      "source_bounds": [
+        127.45,
+        130.0
+      ],
+      "tempo": 1,
+      "output_bounds": [
+        143.75983333333335,
+        146.30983333333333
+      ]
+    }
+  ],
+  "owner_approved": false,
+  "video_authorized": false
+}

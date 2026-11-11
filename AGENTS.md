@@ -1,5 +1,24 @@
 # Local LTX work on Ripper3
 
+Counting audio v4 is ready for OWNER LISTENING, not approved for video:
+Shared/Audio/Music/Baby JE - Counting to Five - Audio Review v4.wav/.m4a.
+146.309833s. Fresh ACE trials failed wording checks; selected output rebuilds the
+original complete ACE performance with pitch/formant-preserving whole-utterance
+narration timing and two-second sentence pauses. Song PCM is unchanged. Both
+bookends match the script in independent Whisper Large v3 and Granite5.0 checks.
+Do not insert word gaps at raw ASR word timestamps: they can split syllables.
+Check sentence boundaries against source energy and preserve natural articulation.
+Full evidence local-records/counting-audio-v4-20261110 and scratch cadence-v4.
+No subjective listening/owner approval is implied; other audio/video stays on hold.
+
+LATEST OWNER QA RULE: counting ONLY until corrected; one episode audio at a time,
+no batch generation/review. Internal full-script QA BEFORE owner QA: intro, all
+song verses/counts, complete outro. Resolve missing/changed/extra words using
+focused source checks and independent ASR. Known or unresolved substantive errors
+block presenting audio as finished. Request clear gaps between narration words,
+longer sentence pauses; the song may be faster. Never claim listening/cadence
+verification from ASR alone. Owner audio approval remains mandatory before video.
+
 LATEST OWNER CORRECTION: ALL three preschool audios need recreation because
 English narration cadence is rushed and runs sentences together. The counting
 pause patch was rejected. Generate whole ACE performances with slower clear
