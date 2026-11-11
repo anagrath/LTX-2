@@ -1,0 +1,47 @@
+{
+  "title": "Name the Shapes",
+  "intro": "Today, we are going to name shapes. Look at their sides and corners. Find the shapes with me!",
+  "sections": [
+    {
+      "name": "Verse 1",
+      "lyrics": "Circle, circle, round we go!\nA curved edge all around.\nNo corners on this circle.\nA circle we have found!"
+    },
+    {
+      "name": "Verse 2",
+      "lyrics": "Square, square, look and see!\nFour straight sides the same.\nFour corners on this square.\nSquare is its name!"
+    },
+    {
+      "name": "Verse 3",
+      "lyrics": "Triangle, triangle, look and see!\nThree straight sides, one, two, three!\nThree corners on this triangle.\nTriangle, sing with me!"
+    },
+    {
+      "name": "Verse 4",
+      "lyrics": "Rectangle, rectangle, look and see!\nFour straight sides, four corners.\nThis one has two long sides,\nAnd two short sides!"
+    },
+    {
+      "name": "Bridge",
+      "lyrics": "Turn a shape around and round.\nMake it big or small.\nIt still keeps its shape name.\nWe can name them all!"
+    },
+    {
+      "name": "Chorus",
+      "lyrics": "Circle, square, triangle too!\nRectangle, we found you!\nLook at sides and corners.\nWhich shape can you see?"
+    },
+    {
+      "name": "Outro",
+      "lyrics": "Circle! Square! Triangle! Rectangle!\nFind a shape and tell me its name!"
+    }
+  ],
+  "closing": "Great job finding shapes! Keep looking for shapes around you. See you next time!",
+  "one_take_requirement": "One complete ACE output waveform including both spoken bookends and all singing. No dialogue/performance splices from separate generations.",
+  "intro_sentences": [
+    "Today, we are going to name shapes.",
+    "Look at their sides and corners.",
+    "Find the shapes with me!"
+  ],
+  "closing_sentences": [
+    "Great job finding shapes!",
+    "Keep looking for shapes around you.",
+    "See you next time!"
+  ],
+  "approval": "AUDIO ONLY: owner must hear and approve the entire delivered audio before any video generation."
+}

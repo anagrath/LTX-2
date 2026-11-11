@@ -1,0 +1,435 @@
+{
+  "model": "openai/whisper-small.en",
+  "revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/shapes/ace-take1/cce4a5c4-1888-b03f-d5c6-d8a6433bc7ff.wav",
+  "duration_s": 155.0,
+  "checks": {
+    "intro": {
+      "source_bounds": [
+        0,
+        40
+      ],
+      "text": " Find at their sides and corners. Find the shapes with me. Find the shapes with me. We go, a curved edge all around, no corners on this side.",
+      "chunks": [
+        {
+          "text": " Find",
+          "timestamp": [
+            0.0,
+            0.44
+          ]
+        },
+        {
+          "text": " at",
+          "timestamp": [
+            0.44,
+            0.66
+          ]
+        },
+        {
+          "text": " their",
+          "timestamp": [
+            0.66,
+            0.88
+          ]
+        },
+        {
+          "text": " sides",
+          "timestamp": [
+            0.88,
+            1.52
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            1.52,
+            1.92
+          ]
+        },
+        {
+          "text": " corners.",
+          "timestamp": [
+            1.92,
+            2.58
+          ]
+        },
+        {
+          "text": " Find",
+          "timestamp": [
+            6.16,
+            7.62
+          ]
+        },
+        {
+          "text": " the",
+          "timestamp": [
+            7.62,
+            7.84
+          ]
+        },
+        {
+          "text": " shapes",
+          "timestamp": [
+            7.84,
+            8.16
+          ]
+        },
+        {
+          "text": " with",
+          "timestamp": [
+            8.16,
+            8.58
+          ]
+        },
+        {
+          "text": " me.",
+          "timestamp": [
+            8.58,
+            14.22
+          ]
+        },
+        {
+          "text": " Find",
+          "timestamp": [
+            14.36,
+            16.52
+          ]
+        },
+        {
+          "text": " the",
+          "timestamp": [
+            16.52,
+            16.86
+          ]
+        },
+        {
+          "text": " shapes",
+          "timestamp": [
+            16.86,
+            17.24
+          ]
+        },
+        {
+          "text": " with",
+          "timestamp": [
+            17.24,
+            17.68
+          ]
+        },
+        {
+          "text": " me.",
+          "timestamp": [
+            17.68,
+            22.78
+          ]
+        },
+        {
+          "text": " We",
+          "timestamp": [
+            19.0,
+            31.46
+          ]
+        },
+        {
+          "text": " go,",
+          "timestamp": [
+            31.46,
+            33.08
+          ]
+        },
+        {
+          "text": " a",
+          "timestamp": [
+            33.08,
+            33.22
+          ]
+        },
+        {
+          "text": " curved",
+          "timestamp": [
+            33.22,
+            33.76
+          ]
+        },
+        {
+          "text": " edge",
+          "timestamp": [
+            33.76,
+            34.26
+          ]
+        },
+        {
+          "text": " all",
+          "timestamp": [
+            34.26,
+            34.84
+          ]
+        },
+        {
+          "text": " around,",
+          "timestamp": [
+            34.84,
+            36.76
+          ]
+        },
+        {
+          "text": " no",
+          "timestamp": [
+            36.76,
+            37.94
+          ]
+        },
+        {
+          "text": " corners",
+          "timestamp": [
+            37.94,
+            38.84
+          ]
+        },
+        {
+          "text": " on",
+          "timestamp": [
+            38.84,
+            39.58
+          ]
+        },
+        {
+          "text": " this",
+          "timestamp": [
+            39.58,
+            39.98
+          ]
+        },
+        {
+          "text": " side.",
+          "timestamp": [
+            39.98,
+            39.98
+          ]
+        }
+      ]
+    },
+    "outro": {
+      "source_bounds": [
+        120.0,
+        155.0
+      ],
+      "text": " We found you. Look at sides and corners. Which shape can you see? Circle, square, triangle, rectangle. Find, find a shape and tell me it's nay! Great job finding snaaaayaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "chunks": [
+        {
+          "text": " We",
+          "timestamp": [
+            120.0,
+            120.64
+          ]
+        },
+        {
+          "text": " found",
+          "timestamp": [
+            120.64,
+            121.24
+          ]
+        },
+        {
+          "text": " you.",
+          "timestamp": [
+            121.24,
+            122.62
+          ]
+        },
+        {
+          "text": " Look",
+          "timestamp": [
+            122.62,
+            122.78
+          ]
+        },
+        {
+          "text": " at",
+          "timestamp": [
+            122.78,
+            123.32
+          ]
+        },
+        {
+          "text": " sides",
+          "timestamp": [
+            123.32,
+            123.9
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            123.9,
+            124.5
+          ]
+        },
+        {
+          "text": " corners.",
+          "timestamp": [
+            124.5,
+            126.82
+          ]
+        },
+        {
+          "text": " Which",
+          "timestamp": [
+            126.82,
+            127.0
+          ]
+        },
+        {
+          "text": " shape",
+          "timestamp": [
+            127.0,
+            127.54
+          ]
+        },
+        {
+          "text": " can",
+          "timestamp": [
+            127.54,
+            128.14
+          ]
+        },
+        {
+          "text": " you",
+          "timestamp": [
+            128.14,
+            128.64
+          ]
+        },
+        {
+          "text": " see?",
+          "timestamp": [
+            128.64,
+            131.06
+          ]
+        },
+        {
+          "text": " Circle,",
+          "timestamp": [
+            131.06,
+            132.0
+          ]
+        },
+        {
+          "text": " square,",
+          "timestamp": [
+            132.0,
+            133.32
+          ]
+        },
+        {
+          "text": " triangle,",
+          "timestamp": [
+            133.32,
+            134.32
+          ]
+        },
+        {
+          "text": " rectangle.",
+          "timestamp": [
+            134.32,
+            135.36
+          ]
+        },
+        {
+          "text": " Find,",
+          "timestamp": [
+            135.36,
+            135.7
+          ]
+        },
+        {
+          "text": " find",
+          "timestamp": [
+            135.7,
+            135.98
+          ]
+        },
+        {
+          "text": " a",
+          "timestamp": [
+            135.98,
+            136.22
+          ]
+        },
+        {
+          "text": " shape",
+          "timestamp": [
+            136.22,
+            136.54
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            136.54,
+            137.12
+          ]
+        },
+        {
+          "text": " tell",
+          "timestamp": [
+            137.12,
+            137.68
+          ]
+        },
+        {
+          "text": " me",
+          "timestamp": [
+            137.68,
+            138.2
+          ]
+        },
+        {
+          "text": " it's",
+          "timestamp": [
+            138.2,
+            138.46
+          ]
+        },
+        {
+          "text": " nay!",
+          "timestamp": [
+            138.46,
+            138.98
+          ]
+        },
+        {
+          "text": " Great",
+          "timestamp": [
+            138.98,
+            139.22
+          ]
+        },
+        {
+          "text": " job",
+          "timestamp": [
+            139.22,
+            139.64
+          ]
+        },
+        {
+          "text": " finding",
+          "timestamp": [
+            139.64,
+            140.06
+          ]
+        },
+        {
+          "text": " snaaaayaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "timestamp": [
+            140.06,
+            154.7
+          ]
+        }
+      ]
+    }
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "warning": "Automatic recognition of music/speech can omit or mishear words; owner must assess cadence and approve complete audio."
+}

@@ -1,0 +1,11 @@
+{
+  "episode": "shapes",
+  "title": "Name the Shapes",
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/shapes/ace-take1/cce4a5c4-1888-b03f-d5c6-d8a6433bc7ff.wav",
+  "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.wav",
+  "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.m4a",
+  "sha256": "5f239d77ebda7f1abd88cf72366398bee942c052de52fad607638016a5eaa188",
+  "duration_s": 155.0,
+  "owner_approved": false,
+  "video_authorized": false
+}

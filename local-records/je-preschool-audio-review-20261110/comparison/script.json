@@ -1,0 +1,47 @@
+{
+  "title": "More and Fewer",
+  "intro": "Today, we are learning about more and less. Let us find which group has more balls. And which group has fewer.",
+  "sections": [
+    {
+      "name": "Verse 1",
+      "lyrics": "Two balls here, four balls there.\nWhich group has more? Look and compare!\nFour has more, two has fewer.\nLook at the groups, now we are sure!"
+    },
+    {
+      "name": "Verse 2",
+      "lyrics": "Four balls here, two balls there.\nWhich group has fewer? Look and compare!\nTwo has fewer, four has more.\nPoint to the group with four!"
+    },
+    {
+      "name": "Verse 3",
+      "lyrics": "One, two, three on this side.\nOne, two, three, four beside.\nFour has more, three has fewer.\nCount each ball to make us sure!"
+    },
+    {
+      "name": "Verse 4",
+      "lyrics": "Match one ball with one over there.\nMake a pair, make a pair.\nOne ball has no partner now.\nThat group has more, we found out how!"
+    },
+    {
+      "name": "Bridge",
+      "lyrics": "Spread two balls out wide.\nKeep four on the other side.\nMoving them makes no more.\nTwo is still fewer than four!"
+    },
+    {
+      "name": "Verse 5",
+      "lyrics": "Two big balls, four little balls.\nWhich group has more?\nBig or small, we count them all.\nFour has more, two has fewer!"
+    },
+    {
+      "name": "Outro",
+      "lyrics": "More and fewer, look and see!\nCompare two groups along with me.\nMatch or count to make us sure.\nWhich has fewer? Which has more?"
+    }
+  ],
+  "closing": "Great job comparing! Keep looking for more and fewer. See you next time!",
+  "one_take_requirement": "One complete ACE output waveform including both spoken bookends and all singing. No dialogue/performance splices from separate generations.",
+  "intro_sentences": [
+    "Today, we are learning about more and less.",
+    "Let us find which group has more balls.",
+    "And which group has fewer."
+  ],
+  "closing_sentences": [
+    "Great job comparing!",
+    "Keep looking for more and fewer.",
+    "See you next time!"
+  ],
+  "approval": "AUDIO ONLY: owner must hear and approve the entire delivered audio before any video generation."
+}

@@ -1,0 +1,237 @@
+{
+  "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - Audio Review v3.wav",
+  "model": "openai/whisper-small.en",
+  "checks": [
+    {
+      "bounds": [
+        0,
+        18
+      ],
+      "text": " But today, we are learning about more and less. Let us find which group has more balls.",
+      "chunks": [
+        {
+          "text": " But",
+          "timestamp": [
+            0.0,
+            0.1
+          ]
+        },
+        {
+          "text": " today,",
+          "timestamp": [
+            0.1,
+            1.32
+          ]
+        },
+        {
+          "text": " we",
+          "timestamp": [
+            1.32,
+            1.6
+          ]
+        },
+        {
+          "text": " are",
+          "timestamp": [
+            1.6,
+            1.78
+          ]
+        },
+        {
+          "text": " learning",
+          "timestamp": [
+            1.78,
+            2.06
+          ]
+        },
+        {
+          "text": " about",
+          "timestamp": [
+            2.06,
+            2.44
+          ]
+        },
+        {
+          "text": " more",
+          "timestamp": [
+            2.44,
+            2.74
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            2.74,
+            3.0
+          ]
+        },
+        {
+          "text": " less.",
+          "timestamp": [
+            3.0,
+            8.64
+          ]
+        },
+        {
+          "text": " Let",
+          "timestamp": [
+            8.64,
+            10.86
+          ]
+        },
+        {
+          "text": " us",
+          "timestamp": [
+            10.86,
+            11.02
+          ]
+        },
+        {
+          "text": " find",
+          "timestamp": [
+            11.02,
+            11.26
+          ]
+        },
+        {
+          "text": " which",
+          "timestamp": [
+            11.26,
+            11.54
+          ]
+        },
+        {
+          "text": " group",
+          "timestamp": [
+            11.54,
+            11.82
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            11.82,
+            12.08
+          ]
+        },
+        {
+          "text": " more",
+          "timestamp": [
+            12.08,
+            12.34
+          ]
+        },
+        {
+          "text": " balls.",
+          "timestamp": [
+            12.34,
+            17.98
+          ]
+        }
+      ]
+    },
+    {
+      "bounds": [
+        18,
+        36
+      ],
+      "text": " And which group has fewer?",
+      "chunks": [
+        {
+          "text": " And",
+          "timestamp": [
+            18.0,
+            19.46
+          ]
+        },
+        {
+          "text": " which",
+          "timestamp": [
+            19.46,
+            19.7
+          ]
+        },
+        {
+          "text": " group",
+          "timestamp": [
+            19.7,
+            19.94
+          ]
+        },
+        {
+          "text": " has",
+          "timestamp": [
+            19.94,
+            20.22
+          ]
+        },
+        {
+          "text": " fewer?",
+          "timestamp": [
+            20.22,
+            35.980000000000004
+          ]
+        }
+      ]
+    },
+    {
+      "bounds": [
+        152.0,
+        170.0
+      ],
+      "text": " Stop comparing! Keep looking for more, Insewer.",
+      "chunks": [
+        {
+          "text": " Stop",
+          "timestamp": [
+            152.0,
+            152.2
+          ]
+        },
+        {
+          "text": " comparing!",
+          "timestamp": [
+            152.2,
+            159.04
+          ]
+        },
+        {
+          "text": " Keep",
+          "timestamp": [
+            159.04,
+            161.04
+          ]
+        },
+        {
+          "text": " looking",
+          "timestamp": [
+            161.04,
+            161.36
+          ]
+        },
+        {
+          "text": " for",
+          "timestamp": [
+            161.36,
+            161.72
+          ]
+        },
+        {
+          "text": " more,",
+          "timestamp": [
+            161.72,
+            162.14
+          ]
+        },
+        {
+          "text": " Insewer.",
+          "timestamp": [
+            162.14,
+            164.74
+          ]
+        }
+      ]
+    }
+  ],
+  "owner_approved": false
+}

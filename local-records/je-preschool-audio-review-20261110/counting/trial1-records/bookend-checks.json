@@ -1,0 +1,113 @@
+{
+  "model": "openai/whisper-small.en",
+  "revision": "e8727524f962ee844a7319d92be39ac1bd25655a",
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/ace-take1/6a190c41-4875-81f8-f80b-ea94fffd2d10.wav",
+  "duration_s": 155.0,
+  "checks": {
+    "intro": {
+      "source_bounds": [
+        0,
+        40
+      ],
+      "text": " Today, we are going two, two little balls",
+      "chunks": [
+        {
+          "text": " Today,",
+          "timestamp": [
+            0.0,
+            0.98
+          ]
+        },
+        {
+          "text": " we",
+          "timestamp": [
+            0.98,
+            1.06
+          ]
+        },
+        {
+          "text": " are",
+          "timestamp": [
+            1.06,
+            1.22
+          ]
+        },
+        {
+          "text": " going",
+          "timestamp": [
+            1.22,
+            1.46
+          ]
+        },
+        {
+          "text": " two,",
+          "timestamp": [
+            37.24,
+            38.14
+          ]
+        },
+        {
+          "text": " two",
+          "timestamp": [
+            38.14,
+            39.1
+          ]
+        },
+        {
+          "text": " little",
+          "timestamp": [
+            39.1,
+            39.38
+          ]
+        },
+        {
+          "text": " balls",
+          "timestamp": [
+            39.38,
+            39.94
+          ]
+        }
+      ]
+    },
+    "outro": {
+      "source_bounds": [
+        120.0,
+        155.0
+      ],
+      "text": " See you next time.",
+      "chunks": [
+        {
+          "text": " See",
+          "timestamp": [
+            120.0,
+            135.7
+          ]
+        },
+        {
+          "text": " you",
+          "timestamp": [
+            135.7,
+            138.8
+          ]
+        },
+        {
+          "text": " next",
+          "timestamp": [
+            154.98,
+            154.98
+          ]
+        },
+        {
+          "text": " time.",
+          "timestamp": [
+            154.98,
+            154.98
+          ]
+        }
+      ]
+    }
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "warning": "Automatic recognition of music/speech can omit or mishear words; owner must assess cadence and approve complete audio."
+}

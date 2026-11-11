@@ -1,0 +1,209 @@
+{
+  "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.wav",
+  "model": "openai/whisper-small.en",
+  "checks": [
+    {
+      "bounds": [
+        0,
+        18
+      ],
+      "text": " Today, we are going to name numbers. Waaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "chunks": [
+        {
+          "text": " Today,",
+          "timestamp": [
+            0.0,
+            0.98
+          ]
+        },
+        {
+          "text": " we",
+          "timestamp": [
+            0.98,
+            1.06
+          ]
+        },
+        {
+          "text": " are",
+          "timestamp": [
+            1.06,
+            1.22
+          ]
+        },
+        {
+          "text": " going",
+          "timestamp": [
+            1.22,
+            1.46
+          ]
+        },
+        {
+          "text": " to",
+          "timestamp": [
+            1.46,
+            1.68
+          ]
+        },
+        {
+          "text": " name",
+          "timestamp": [
+            1.68,
+            1.94
+          ]
+        },
+        {
+          "text": " numbers.",
+          "timestamp": [
+            1.94,
+            3.08
+          ]
+        },
+        {
+          "text": " Waaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "timestamp": [
+            2.72,
+            17.98
+          ]
+        }
+      ]
+    },
+    {
+      "bounds": [
+        18,
+        36
+      ],
+      "text": " How many balls? Can you see? How many balls? Count with me! One!",
+      "chunks": [
+        {
+          "text": " How",
+          "timestamp": [
+            18.0,
+            24.64
+          ]
+        },
+        {
+          "text": " many",
+          "timestamp": [
+            24.64,
+            26.54
+          ]
+        },
+        {
+          "text": " balls?",
+          "timestamp": [
+            26.54,
+            28.32
+          ]
+        },
+        {
+          "text": " Can",
+          "timestamp": [
+            28.32,
+            28.4
+          ]
+        },
+        {
+          "text": " you",
+          "timestamp": [
+            28.4,
+            28.64
+          ]
+        },
+        {
+          "text": " see?",
+          "timestamp": [
+            28.64,
+            30.259999999999998
+          ]
+        },
+        {
+          "text": " How",
+          "timestamp": [
+            30.259999999999998,
+            30.560000000000002
+          ]
+        },
+        {
+          "text": " many",
+          "timestamp": [
+            30.560000000000002,
+            30.82
+          ]
+        },
+        {
+          "text": " balls?",
+          "timestamp": [
+            30.82,
+            32.62
+          ]
+        },
+        {
+          "text": " Count",
+          "timestamp": [
+            32.62,
+            32.68
+          ]
+        },
+        {
+          "text": " with",
+          "timestamp": [
+            32.68,
+            32.980000000000004
+          ]
+        },
+        {
+          "text": " me!",
+          "timestamp": [
+            32.980000000000004,
+            34.46
+          ]
+        },
+        {
+          "text": " One!",
+          "timestamp": [
+            34.46,
+            35.980000000000004
+          ]
+        }
+      ]
+    },
+    {
+      "bounds": [
+        137.0,
+        155.0
+      ],
+      "text": " See you next time!",
+      "chunks": [
+        {
+          "text": " See",
+          "timestamp": [
+            137.0,
+            138.66
+          ]
+        },
+        {
+          "text": " you",
+          "timestamp": [
+            138.66,
+            138.8
+          ]
+        },
+        {
+          "text": " next",
+          "timestamp": [
+            138.8,
+            139.1
+          ]
+        },
+        {
+          "text": " time!",
+          "timestamp": [
+            139.1,
+            154.98
+          ]
+        }
+      ]
+    }
+  ],
+  "owner_approved": false
+}

@@ -1,0 +1,223 @@
+{
+  "source": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.wav",
+  "model": "openai/whisper-small.en",
+  "checks": [
+    {
+      "bounds": [
+        0,
+        18
+      ],
+      "text": " Find their sides and corners. Find the shapes with me. Find the shapes with me.",
+      "chunks": [
+        {
+          "text": " Find",
+          "timestamp": [
+            0.0,
+            0.44
+          ]
+        },
+        {
+          "text": " their",
+          "timestamp": [
+            0.44,
+            0.82
+          ]
+        },
+        {
+          "text": " sides",
+          "timestamp": [
+            0.82,
+            1.32
+          ]
+        },
+        {
+          "text": " and",
+          "timestamp": [
+            1.32,
+            1.9
+          ]
+        },
+        {
+          "text": " corners.",
+          "timestamp": [
+            1.9,
+            2.56
+          ]
+        },
+        {
+          "text": " Find",
+          "timestamp": [
+            5.9,
+            7.62
+          ]
+        },
+        {
+          "text": " the",
+          "timestamp": [
+            7.62,
+            7.9
+          ]
+        },
+        {
+          "text": " shapes",
+          "timestamp": [
+            7.9,
+            8.18
+          ]
+        },
+        {
+          "text": " with",
+          "timestamp": [
+            8.18,
+            8.6
+          ]
+        },
+        {
+          "text": " me.",
+          "timestamp": [
+            8.6,
+            13.74
+          ]
+        },
+        {
+          "text": " Find",
+          "timestamp": [
+            13.74,
+            16.52
+          ]
+        },
+        {
+          "text": " the",
+          "timestamp": [
+            16.52,
+            16.86
+          ]
+        },
+        {
+          "text": " shapes",
+          "timestamp": [
+            16.86,
+            17.22
+          ]
+        },
+        {
+          "text": " with",
+          "timestamp": [
+            17.22,
+            17.68
+          ]
+        },
+        {
+          "text": " me.",
+          "timestamp": [
+            17.68,
+            17.98
+          ]
+        }
+      ]
+    },
+    {
+      "bounds": [
+        18,
+        36
+      ],
+      "text": " Weeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "chunks": [
+        {
+          "text": " Weeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "timestamp": [
+            18.0,
+            35.980000000000004
+          ]
+        }
+      ]
+    },
+    {
+      "bounds": [
+        137.0,
+        155.0
+      ],
+      "text": " And tell me, Snake Great job, Finding Snake Finding Snake Ha!",
+      "chunks": [
+        {
+          "text": " And",
+          "timestamp": [
+            137.0,
+            137.16
+          ]
+        },
+        {
+          "text": " tell",
+          "timestamp": [
+            137.16,
+            137.68
+          ]
+        },
+        {
+          "text": " me,",
+          "timestamp": [
+            137.68,
+            138.66
+          ]
+        },
+        {
+          "text": " Snake",
+          "timestamp": [
+            138.66,
+            138.66
+          ]
+        },
+        {
+          "text": " Great",
+          "timestamp": [
+            139.0,
+            139.24
+          ]
+        },
+        {
+          "text": " job,",
+          "timestamp": [
+            139.24,
+            139.98
+          ]
+        },
+        {
+          "text": " Finding",
+          "timestamp": [
+            139.98,
+            140.04
+          ]
+        },
+        {
+          "text": " Snake",
+          "timestamp": [
+            140.04,
+            140.86
+          ]
+        },
+        {
+          "text": " Finding",
+          "timestamp": [
+            143.08,
+            144.2
+          ]
+        },
+        {
+          "text": " Snake",
+          "timestamp": [
+            144.2,
+            145.46
+          ]
+        },
+        {
+          "text": " Ha!",
+          "timestamp": [
+            148.38,
+            154.98
+          ]
+        }
+      ]
+    }
+  ],
+  "owner_approved": false
+}

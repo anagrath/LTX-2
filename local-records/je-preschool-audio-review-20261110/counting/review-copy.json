@@ -1,0 +1,11 @@
+{
+  "episode": "counting",
+  "title": "Counting to Five",
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/ace-take2/64e13814-99d5-cb89-3e33-f494ed1619a9.wav",
+  "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.wav",
+  "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.m4a",
+  "sha256": "fcf2b64875c58b9acafe8a356a3016111f59bf3478db4c5f274db491a61387ce",
+  "duration_s": 155.0,
+  "owner_approved": false,
+  "video_authorized": false
+}

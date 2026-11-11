@@ -1,5 +1,17 @@
 # Local LTX work on Ripper3
 
+LATEST OWNER CORRECTION: ALL three preschool audios need recreation because
+English narration cadence is rushed and runs sentences together. The counting
+pause patch was rejected. Generate whole ACE performances with slower clear
+spoken narration, distinct word boundaries and full sentence pauses. Keep the
+full explanatory INTRO and full OUTRO, plus song, in every performance.
+AUDIO-ONLY project: outputs/ltx/je-preschool-audio-review-20261110.
+MANDATORY: present complete audio to owner and wait for explicit audio approval
+before ANY video generation. ASR/automatic checks do not authorize LTX. Do not
+queue video or auto-chain a video run. Owner authorizes deleting rejected videos;
+preserve references, scripts/settings and unrelated adult JE/FuLu work.
+
+
 Latest owner review: counting needs a pause immediately after How many?, before
 Count the balls with me. Owner confirmed that exact boundary. A deterministic
 one-second post-production pause at5.208333s preserves the same ACE performance;

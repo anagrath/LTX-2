@@ -1,0 +1,51 @@
+{
+  "owner_authorization": "User explicitly permits deleting bad preschool videos after rejecting cadence; no replacement video is authorized until audio approval.",
+  "removed": [
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Counting to Five - One Take - Landscape.mp4",
+      "bytes": 18101077
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Counting to Five - One Take - Portrait.mp4",
+      "bytes": 18677547
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/render/video.mp4",
+      "bytes": 14148691
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - One Take - Landscape.mp4",
+      "bytes": 18220212
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Name the Shapes - One Take - Portrait.mp4",
+      "bytes": 18765034
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/shapes/render/video.mp4",
+      "bytes": 14001493
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Fewer - One Take - Landscape.mp4",
+      "bytes": 20593574
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - More and Fewer - One Take - Portrait.mp4",
+      "bytes": 21111773
+    },
+    {
+      "path": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/comparison/render/video.mp4",
+      "bytes": 16113586
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Counting to Five - One Take - Pause v2 - Landscape.mp4",
+      "bytes": 18483954
+    },
+    {
+      "path": "/mnt/mongo-raid/shared/Videos/JE/Baby JE - Counting to Five - One Take - Pause v2 - Portrait.mp4",
+      "bytes": 19134505
+    }
+  ],
+  "bytes_removed": 197351446,
+  "preserved": "All source audio, references, settings, scripts and unrelated JE/FuLu media."
+}

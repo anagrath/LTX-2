@@ -1,0 +1,39 @@
+{
+  "status": "Awaiting owner listening and explicit approval for each episode. No video generation is authorized.",
+  "episodes": [
+    {
+      "episode": "counting",
+      "title": "Counting to Five",
+      "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/counting/ace-take2/64e13814-99d5-cb89-3e33-f494ed1619a9.wav",
+      "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.wav",
+      "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Audio Review v3.m4a",
+      "sha256": "fcf2b64875c58b9acafe8a356a3016111f59bf3478db4c5f274db491a61387ce",
+      "duration_s": 155.0,
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    {
+      "episode": "shapes",
+      "title": "Name the Shapes",
+      "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/shapes/ace-take2/de1a912c-999d-2f5f-3507-516c65d2d9c8.wav",
+      "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.wav",
+      "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Name the Shapes - Audio Review v3.m4a",
+      "sha256": "ada85ecc632f0e51ad6ad7eead7bb79c22c8045027146aadd1f841109b4e831b",
+      "duration_s": 155.0,
+      "owner_approved": false,
+      "video_authorized": false
+    },
+    {
+      "episode": "comparison",
+      "title": "More and Fewer",
+      "source": "/home/anagrath/ai/outputs/ltx/je-preschool-audio-review-20261110/comparison/ace-take2/685eeb75-cfe1-fe46-a971-475972ccbff7.wav",
+      "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - Audio Review v3.wav",
+      "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - More and Fewer - Audio Review v3.m4a",
+      "sha256": "45e8228b52ce8b680db5ae133a2bd39e43534956fba1d6f1b5063c88a8947e08",
+      "duration_s": 170.0,
+      "owner_approved": false,
+      "video_authorized": false
+    }
+  ],
+  "video_generation_allowed": false
+}
