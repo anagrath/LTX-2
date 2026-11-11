@@ -1,5 +1,13 @@
 # Local LTX work on Ripper3
 
+LATEST COUNTING REVIEW November11: Shorter Pauses v7 generated on owner request.
+Shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Shorter Pauses v7.wav
+and .m4a. Fresh native155s/seed220,41.1s render; no timing edits/prior audio.
+Prompt216tokens, asks shorter0.2s word gaps; exact timing is not guaranteed.
+Full Whisper and focused Granite recover complete intro/outro and final counts.
+Raw ASR disagreements preserved in local-records/counting-shorter-pauses-v7-20261111.
+Await owner listening approval; do not start LTX or other episodes. v6 rejected.
+
 LATEST OWNER FEEDBACK/CLEANUP November11: Fresh ACE v6 pauses are TOO LONG;
 not approved. Next native counting take needs shorter word-boundary pauses,
 normal pronunciation, no time stretching. Do not generate during cleanup.

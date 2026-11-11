@@ -1,0 +1,257 @@
+{
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "snapshot": "49e6aa286ad60c14352c404340ded53710378a11",
+  "duration_s": 33.0,
+  "decode_s": 2.196667625,
+  "settings": {
+    "language": "en",
+    "word_timestamps": true,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "initial_prompt": null
+  },
+  "result": {
+    "text": " Eight balls Five balls Great counting! You can count things around you See you next time! Thank you.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 0.28,
+        "text": " Eight balls",
+        "tokens": [
+          50365,
+          17708,
+          9803,
+          50390
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.4452471239813443,
+        "compression_ratio": 1.1265822784810127,
+        "no_speech_prob": 0.09350817650556564,
+        "words": [
+          {
+            "word": " Eight",
+            "start": 0.0,
+            "end": 0.08,
+            "probability": 0.1944580078125
+          },
+          {
+            "word": " balls",
+            "start": 0.08,
+            "end": 0.28,
+            "probability": 0.89111328125
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 0.28,
+        "end": 1.44,
+        "text": " Five balls",
+        "tokens": [
+          50390,
+          9436,
+          9803,
+          50465
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.4452471239813443,
+        "compression_ratio": 1.1265822784810127,
+        "no_speech_prob": 0.09350817650556564,
+        "words": [
+          {
+            "word": " Five",
+            "start": 0.28,
+            "end": 0.72,
+            "probability": 0.384033203125
+          },
+          {
+            "word": " balls",
+            "start": 0.72,
+            "end": 1.44,
+            "probability": 0.9912109375
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 0,
+        "start": 2.5,
+        "end": 3.18,
+        "text": " Great counting!",
+        "tokens": [
+          50490,
+          3769,
+          13251,
+          0,
+          50565
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.4452471239813443,
+        "compression_ratio": 1.1265822784810127,
+        "no_speech_prob": 0.09350817650556564,
+        "words": [
+          {
+            "word": " Great",
+            "start": 2.1300000000000003,
+            "end": 2.56,
+            "probability": 0.72900390625
+          },
+          {
+            "word": " counting!",
+            "start": 2.56,
+            "end": 3.18,
+            "probability": 0.970703125
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 0,
+        "start": 3.6,
+        "end": 6.02,
+        "text": " You can count things around you",
+        "tokens": [
+          50590,
+          509,
+          393,
+          1207,
+          721,
+          926,
+          291,
+          50690
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.4452471239813443,
+        "compression_ratio": 1.1265822784810127,
+        "no_speech_prob": 0.09350817650556564,
+        "words": [
+          {
+            "word": " You",
+            "start": 3.6,
+            "end": 4.46,
+            "probability": 0.97509765625
+          },
+          {
+            "word": " can",
+            "start": 4.46,
+            "end": 4.6,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " count",
+            "start": 4.6,
+            "end": 4.92,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " things",
+            "start": 4.92,
+            "end": 5.2,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " around",
+            "start": 5.2,
+            "end": 5.58,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " you",
+            "start": 5.58,
+            "end": 6.02,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "seek": 0,
+        "start": 6.02,
+        "end": 8.22,
+        "text": " See you next time!",
+        "tokens": [
+          50690,
+          3008,
+          291,
+          958,
+          565,
+          0,
+          50790
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.4452471239813443,
+        "compression_ratio": 1.1265822784810127,
+        "no_speech_prob": 0.09350817650556564,
+        "words": [
+          {
+            "word": " See",
+            "start": 6.02,
+            "end": 6.8,
+            "probability": 0.501953125
+          },
+          {
+            "word": " you",
+            "start": 6.8,
+            "end": 7.04,
+            "probability": 0.99609375
+          },
+          {
+            "word": " next",
+            "start": 7.04,
+            "end": 7.46,
+            "probability": 0.994140625
+          },
+          {
+            "word": " time!",
+            "start": 7.46,
+            "end": 8.22,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "seek": 3000,
+        "start": 30.02,
+        "end": 30.5,
+        "text": " Thank you.",
+        "tokens": [
+          50365,
+          1044,
+          291,
+          13,
+          51864
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.6908609867095947,
+        "compression_ratio": 0.5555555555555556,
+        "no_speech_prob": 0.8077752590179443,
+        "words": [
+          {
+            "word": " Thank",
+            "start": 30.02,
+            "end": 30.34,
+            "probability": 0.1065673828125
+          },
+          {
+            "word": " you.",
+            "start": 30.34,
+            "end": 30.5,
+            "probability": 0.9990234375
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "source_bounds": [
+    122.0,
+    155.0
+  ],
+  "source": "/home/anagrath/ai/outputs/ltx/je-counting-shorter-pauses-v7-20261111/ace-take/f273e5c0-b5ab-3194-bfb3-6abf321fb36e.wav"
+}

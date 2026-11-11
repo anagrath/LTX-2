@@ -1,0 +1,349 @@
+{
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "snapshot": "49e6aa286ad60c14352c404340ded53710378a11",
+  "duration_s": 18.0,
+  "decode_s": 1.8760164170000002,
+  "settings": {
+    "language": "en",
+    "word_timestamps": true,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "initial_prompt": null
+  },
+  "result": {
+    "text": " 1, 2, 3, 4, 5 5 balls here, side by side How many balls? 5 balls Great counting! You can count things around you See you next time!",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 1.3600000000000003,
+        "end": 3.56,
+        "text": " 1, 2, 3, 4, 5",
+        "tokens": [
+          50365,
+          502,
+          11,
+          568,
+          11,
+          805,
+          11,
+          1017,
+          11,
+          1025,
+          50554
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " 1,",
+            "start": 1.3600000000000003,
+            "end": 2.04,
+            "probability": 0.3984375
+          },
+          {
+            "word": " 2,",
+            "start": 2.04,
+            "end": 2.42,
+            "probability": 0.85693359375
+          },
+          {
+            "word": " 3,",
+            "start": 2.56,
+            "end": 2.88,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " 4,",
+            "start": 2.98,
+            "end": 3.18,
+            "probability": 0.998046875
+          },
+          {
+            "word": " 5",
+            "start": 3.22,
+            "end": 3.56,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 3.56,
+        "end": 5.64,
+        "text": " 5 balls here, side by side",
+        "tokens": [
+          50554,
+          1025,
+          9803,
+          510,
+          11,
+          1252,
+          538,
+          1252,
+          50661
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " 5",
+            "start": 3.56,
+            "end": 3.96,
+            "probability": 0.23583984375
+          },
+          {
+            "word": " balls",
+            "start": 3.96,
+            "end": 4.3,
+            "probability": 0.93017578125
+          },
+          {
+            "word": " here,",
+            "start": 4.3,
+            "end": 4.6,
+            "probability": 0.9853515625
+          },
+          {
+            "word": " side",
+            "start": 4.7,
+            "end": 5.04,
+            "probability": 0.97412109375
+          },
+          {
+            "word": " by",
+            "start": 5.04,
+            "end": 5.34,
+            "probability": 0.951171875
+          },
+          {
+            "word": " side",
+            "start": 5.34,
+            "end": 5.64,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 0,
+        "start": 5.64,
+        "end": 7.2,
+        "text": " How many balls?",
+        "tokens": [
+          50661,
+          1012,
+          867,
+          9803,
+          30,
+          50743
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " How",
+            "start": 5.64,
+            "end": 6.08,
+            "probability": 0.90771484375
+          },
+          {
+            "word": " many",
+            "start": 6.08,
+            "end": 6.7,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " balls?",
+            "start": 6.7,
+            "end": 7.2,
+            "probability": 0.97119140625
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 0,
+        "start": 7.42,
+        "end": 8.5,
+        "text": " 5 balls",
+        "tokens": [
+          50748,
+          1025,
+          9803,
+          50805
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " 5",
+            "start": 7.42,
+            "end": 7.76,
+            "probability": 0.8876953125
+          },
+          {
+            "word": " balls",
+            "start": 7.76,
+            "end": 8.5,
+            "probability": 0.9931640625
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "seek": 0,
+        "start": 8.5,
+        "end": 10.18,
+        "text": " Great counting!",
+        "tokens": [
+          50805,
+          3769,
+          13251,
+          0,
+          50883
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " Great",
+            "start": 8.5,
+            "end": 9.56,
+            "probability": 0.64208984375
+          },
+          {
+            "word": " counting!",
+            "start": 9.56,
+            "end": 10.18,
+            "probability": 0.984375
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "seek": 0,
+        "start": 10.78,
+        "end": 13.02,
+        "text": " You can count things around you",
+        "tokens": [
+          50912,
+          509,
+          393,
+          1207,
+          721,
+          926,
+          291,
+          51028
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " You",
+            "start": 10.78,
+            "end": 11.46,
+            "probability": 0.990234375
+          },
+          {
+            "word": " can",
+            "start": 11.46,
+            "end": 11.62,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " count",
+            "start": 11.62,
+            "end": 11.92,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " things",
+            "start": 11.92,
+            "end": 12.2,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " around",
+            "start": 12.2,
+            "end": 12.58,
+            "probability": 0.998046875
+          },
+          {
+            "word": " you",
+            "start": 12.58,
+            "end": 13.02,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "seek": 0,
+        "start": 13.02,
+        "end": 15.06,
+        "text": " See you next time!",
+        "tokens": [
+          51028,
+          3008,
+          291,
+          958,
+          565,
+          0,
+          51138
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2495911542107077,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.06296538561582565,
+        "words": [
+          {
+            "word": " See",
+            "start": 13.02,
+            "end": 13.78,
+            "probability": 0.7802734375
+          },
+          {
+            "word": " you",
+            "start": 13.78,
+            "end": 14.04,
+            "probability": 0.998046875
+          },
+          {
+            "word": " next",
+            "start": 14.04,
+            "end": 14.44,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " time!",
+            "start": 14.44,
+            "end": 15.06,
+            "probability": 0.99951171875
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "source_bounds": [
+    115.0,
+    133.0
+  ],
+  "source": "/home/anagrath/ai/outputs/ltx/je-counting-shorter-pauses-v7-20261111/ace-take/f273e5c0-b5ab-3194-bfb3-6abf321fb36e.wav"
+}

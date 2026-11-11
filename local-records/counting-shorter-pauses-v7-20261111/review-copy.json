@@ -1,0 +1,31 @@
+{
+  "status": "awaiting_owner_audio_review",
+  "owner_approved": false,
+  "video_authorized": false,
+  "master": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Shorter Pauses v7.wav",
+  "listen": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Shorter Pauses v7.m4a",
+  "source": "/home/anagrath/ai/outputs/ltx/je-counting-shorter-pauses-v7-20261111/ace-take/f273e5c0-b5ab-3194-bfb3-6abf321fb36e.wav",
+  "native_master_byte_identical": true,
+  "sha256": "debc53e47f62d5c8419307eb47f2608209f6c181bf6eb2ea1abf70c2f41e9082",
+  "duration_s": 155,
+  "generation_s": 41.11509149800986,
+  "seed": 220,
+  "new_native_ace_performance": true,
+  "prior_audio_supplied": false,
+  "post_generation_timing_edits": false,
+  "requested_pause_s": 0.2,
+  "requested_sentence_pause_s": 0.5,
+  "exact_pause_control_verified": false,
+  "prompt_tokens": 216,
+  "qa": {
+    "full_whisper": "All intro words, seven musical sections, correct1-5 count progression and full positive closing recovered.",
+    "granite_intro": "Matches complete introduction.",
+    "granite_outro": "Matches complete closing in123-133s focused clip; leading count misrecognized as Life balls.",
+    "raw_disagreements": "Granite135-155s after the detected outro produced unsupported repeated I do not know if you can hear me. Whisper122-155s differed at the clipped first word and added Thank you, absent in full and115-133s passes. Raw outputs retained; recognizer disagreements cannot establish audible content.",
+    "agent_perceptual_listening": false,
+    "owner_listening_required": true,
+    "focused_whisper_outro": "115-133s matches final1-5 sequence and all closing words with no extra speech."
+  },
+  "asr_intro_end_s": 9.14,
+  "previous_v6_asr_intro_end_s": 19.42
+}

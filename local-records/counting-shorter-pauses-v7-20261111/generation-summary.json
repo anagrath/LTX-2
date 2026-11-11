@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "wall_s": 41.33846722601447,
+  "generation_s": 41.11509149800986,
+  "seed": 220,
+  "duration_s": 155,
+  "model": "ACE-Step1.5turbo +1.7B planner",
+  "precision": "BF16",
+  "inference_steps": 8,
+  "guidance_scale": 1,
+  "prior_audio_supplied": false,
+  "output_paths": [
+    "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Shorter Pauses v7.wav",
+    "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Baby JE - Counting to Five - Shorter Pauses v7.m4a"
+  ]
+}

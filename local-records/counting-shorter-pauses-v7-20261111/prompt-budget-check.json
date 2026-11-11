@@ -1,0 +1,7 @@
+{
+  "entire_formatted_prompt_tokens": 216,
+  "lyrics_tokens": 302,
+  "max_length": 256,
+  "within_limit": true,
+  "formatted_prompt": "# Instruction\nFill the audio semantic mask based on the given conditions:\n\n# Caption\nA fresh preschool counting programme for THREE-YEAR-OLDS, one sweet youthful female baby-elephant voice throughout. SPOKEN intro and outro: normal pronunciation with SHORT gentle word-boundary gaps, about a fifth of a second, and natural half-second sentence pauses. Clear connected English, warm and confident; no drawn-out syllables, robotic stop-start delivery or long silences. Child-directed speech with clear word boundaries. Every supplied word once. SONG: cheerful original major-key nursery melody, warm ukulele, glockenspiel, soft hand percussion, steady112BPM. Same memorable tune in every verse; sing all seven sections in order, count1\u20135 correctly. Full spoken introduction, then song; complete the spoken goodbye before a short gently resolved musical ending.\n\n# Metas\n- bpm: 112\n- timesignature: 4\n- keyscale: C major\n- duration: 155 seconds<|endoftext|>\n"
+}
