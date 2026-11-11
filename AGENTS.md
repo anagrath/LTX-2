@@ -1,5 +1,16 @@
 # Local LTX work on Ripper3
 
+Current owner brief, November10: rebuild all three preschool episodes (counting,
+shapes, more/fewer) as ONE continuous ACE performance per episode, including the
+complete explanatory introduction, song and closing. This supersedes native/TTS
+bookend fallbacks and the appended More/Less closing experiment below. New inputs
+are `outputs/ltx/je-preschool-one-take-20261110`, with protected voice/image refs.
+Keep fixed audio throughout fresh visual-only LTX animation; deterministic
+educational graphics follow. Owner authorizes deleting superseded generated
+media after replacements validate; use the exact saved cleanup manifest, preserve
+references/scripts/settings/evidence and all unrelated JE/FuLu/model files.
+
+
 Owner rejected More and Less v1 because it lacked the requested explanatory
 intro. Start over with an actual spoken introduction, then the song; a short
 sung question does not fulfill this direction. Current revision inputs:
