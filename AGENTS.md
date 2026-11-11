@@ -1,5 +1,13 @@
 # Local LTX work on Ripper3
 
+Latest owner review: counting needs a pause immediately after How many?, before
+Count the balls with me. Owner confirmed that exact boundary. A deterministic
+one-second post-production pause at5.208333s preserves the same ACE performance;
+shift all later picture/graphics with it. New Shared/Videos/JE files include
+`One Take - Pause v2`, landscape and portrait; previous versions retained for
+review. Inputs/evidence: outputs/ltx/je-counting-pause-20261110. No model rerender
+or changes to shapes/comparison. This version is for review, not owner approval.
+
 Current owner brief, November10: rebuild all three preschool episodes (counting,
 shapes, more/fewer) as ONE continuous ACE performance per episode, including the
 complete explanatory introduction, song and closing. This supersedes native/TTS

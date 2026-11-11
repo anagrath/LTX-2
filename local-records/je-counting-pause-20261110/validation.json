@@ -1,0 +1,20 @@
+{
+  "source_samples_preserved_outside_3ms_boundary_fades": true,
+  "no_words_removed_or_regenerated": true,
+  "outputs": {
+    "landscape": {
+      "prefix_audio_correlation": 0.9991874792460586,
+      "shifted_remainder_correlation": 0.9991108561653677,
+      "inserted_pause_rms": 0.0,
+      "video_frames": 3181,
+      "duration": "132.541667"
+    },
+    "portrait": {
+      "prefix_audio_correlation": 0.9991874792460586,
+      "shifted_remainder_correlation": 0.9991108561653677,
+      "inserted_pause_rms": 0.0,
+      "video_frames": 3181,
+      "duration": "132.541667"
+    }
+  }
+}
