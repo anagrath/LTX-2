@@ -1,0 +1,225 @@
+{
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "snapshot": "49e6aa286ad60c14352c404340ded53710378a11",
+  "duration_s": 15.0,
+  "decode_s": 1.744800208,
+  "settings": {
+    "language": "en",
+    "word_timestamps": true,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "initial_prompt": null
+  },
+  "result": {
+    "text": " Today we are going to name numbers. Numbers answer the question, How many? Count the balls with me.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 3.26,
+        "text": " Today we are going to name numbers.",
+        "tokens": [
+          50365,
+          2692,
+          321,
+          366,
+          516,
+          281,
+          1315,
+          3547,
+          13,
+          50553
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5400748252868652,
+        "compression_ratio": 1.0879120879120878,
+        "no_speech_prob": 0.06692870706319809,
+        "words": [
+          {
+            "word": " Today",
+            "start": 0.0,
+            "end": 0.38,
+            "probability": 0.86572265625
+          },
+          {
+            "word": " we",
+            "start": 0.38,
+            "end": 0.78,
+            "probability": 0.5703125
+          },
+          {
+            "word": " are",
+            "start": 0.78,
+            "end": 1.04,
+            "probability": 0.875
+          },
+          {
+            "word": " going",
+            "start": 1.04,
+            "end": 1.6,
+            "probability": 0.994140625
+          },
+          {
+            "word": " to",
+            "start": 1.6,
+            "end": 2.02,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " name",
+            "start": 2.02,
+            "end": 2.5,
+            "probability": 0.97412109375
+          },
+          {
+            "word": " numbers.",
+            "start": 2.5,
+            "end": 3.26,
+            "probability": 0.96142578125
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 5.08,
+        "end": 7.5,
+        "text": " Numbers answer the question,",
+        "tokens": [
+          50641,
+          22592,
+          1616,
+          1867,
+          264,
+          1168,
+          11,
+          50765
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5400748252868652,
+        "compression_ratio": 1.0879120879120878,
+        "no_speech_prob": 0.06692870706319809,
+        "words": [
+          {
+            "word": " Numbers",
+            "start": 5.08,
+            "end": 6.02,
+            "probability": 0.966796875
+          },
+          {
+            "word": " answer",
+            "start": 6.02,
+            "end": 6.58,
+            "probability": 0.95703125
+          },
+          {
+            "word": " the",
+            "start": 6.58,
+            "end": 6.76,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " question,",
+            "start": 6.76,
+            "end": 7.5,
+            "probability": 0.98486328125
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 0,
+        "start": 7.84,
+        "end": 8.8,
+        "text": " How many?",
+        "tokens": [
+          50777,
+          1012,
+          867,
+          30,
+          50821
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5400748252868652,
+        "compression_ratio": 1.0879120879120878,
+        "no_speech_prob": 0.06692870706319809,
+        "words": [
+          {
+            "word": " How",
+            "start": 7.84,
+            "end": 8.3,
+            "probability": 0.0782470703125
+          },
+          {
+            "word": " many?",
+            "start": 8.3,
+            "end": 8.8,
+            "probability": 0.94873046875
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "seek": 0,
+        "start": 10.92,
+        "end": 13.04,
+        "text": " Count the balls with me.",
+        "tokens": [
+          50911,
+          5247,
+          264,
+          9803,
+          365,
+          385,
+          13,
+          51033
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5400748252868652,
+        "compression_ratio": 1.0879120879120878,
+        "no_speech_prob": 0.06692870706319809,
+        "words": [
+          {
+            "word": " Count",
+            "start": 10.649999999999999,
+            "end": 11.12,
+            "probability": 0.98583984375
+          },
+          {
+            "word": " the",
+            "start": 11.12,
+            "end": 11.52,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " balls",
+            "start": 11.52,
+            "end": 12.06,
+            "probability": 0.9765625
+          },
+          {
+            "word": " with",
+            "start": 12.06,
+            "end": 12.56,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " me.",
+            "start": 12.56,
+            "end": 13.04,
+            "probability": 0.9990234375
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "source_bounds": [
+    0.0,
+    15.0
+  ],
+  "source": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111/counting-clean-pauses.wav"
+}

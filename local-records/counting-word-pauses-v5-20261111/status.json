@@ -1,0 +1,27 @@
+{
+  "episode": "counting",
+  "status": "awaiting_owner_audio_review",
+  "master": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Word Pauses v5.wav",
+  "listen": "/mnt/mongo-raid/shared/Audio/Music/Baby JE - Counting to Five - Word Pauses v5.m4a",
+  "duration_s": 142.38,
+  "sha256": "01b05b6af5a8181f616df9145c7d0fcca53b087028bde940cf8f00a5a899059c",
+  "m4a_sha256": "074084dfce75bebe18a60ea492bcbe2c6e48f2bb57a1d55289d7ec1ae05e83dd",
+  "speech_speed": 1,
+  "time_stretching": false,
+  "pitch_shift": false,
+  "normal_word_gap_s": 0.22,
+  "song_pcm_identical_verified": true,
+  "speech_source_samples_preserved_except_2ms_declick_edge_gains": true,
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+  "source_sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a",
+  "evidence": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111",
+  "qa": {
+    "intro": "Expected complete script recovered by independent Whisper Large v3 and Granite5.0 on final gap-inserted waveform.",
+    "outro": "Whisper Large v3 matches complete script. Granite expands function words in the middle sentence; raw flags retained. Blind acoustic CTC is noisy but recognizes the core count things around phrase without those extras. No words were synthesized, repeated, removed or time-stretched by the edit.",
+    "perceptual_listening_by_agent": false,
+    "limits": "ASR checks do not establish perceived naturalness; owner must listen before approval."
+  },
+  "owner_approved": false,
+  "video_authorized": false,
+  "native_take_status": "Held for repeated words; not used in delivered audio."
+}

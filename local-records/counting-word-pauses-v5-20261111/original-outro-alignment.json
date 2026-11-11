@@ -1,0 +1,623 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+  "source_sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a",
+  "bounds": [
+    121.8,
+    128.2
+  ],
+  "model": "torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H",
+  "weights": "wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+  "labels": [
+    "-",
+    "|",
+    "E",
+    "T",
+    "A",
+    "O",
+    "N",
+    "I",
+    "H",
+    "S",
+    "R",
+    "D",
+    "L",
+    "U",
+    "M",
+    "W",
+    "C",
+    "F",
+    "G",
+    "Y",
+    "P",
+    "B",
+    "V",
+    "K",
+    "'",
+    "X",
+    "J",
+    "Q",
+    "Z"
+  ],
+  "device": "cpu",
+  "torch": "2.11.0+cu130",
+  "torchaudio": "2.11.0+cu130",
+  "transcript": "GREAT|COUNTING|YOU|CAN|COUNT|THINGS|AROUND|YOU|SEE|YOU|NEXT|TIME",
+  "blind_greedy_transcript": "OGREAT COUNTING YOU CAN COUNT THINGS AROUND YOU SEE YOU NEXT TIME ",
+  "frame_s": 0.02006269592476489,
+  "chars": [
+    {
+      "char": "G",
+      "start": 123.02382445141066,
+      "end": 123.04388714733543,
+      "average_log_probability": -0.2128247618675232
+    },
+    {
+      "char": "R",
+      "start": 123.06394984326019,
+      "end": 123.08401253918495,
+      "average_log_probability": -0.09819026291370392
+    },
+    {
+      "char": "E",
+      "start": 123.12413793103448,
+      "end": 123.14420062695925,
+      "average_log_probability": -0.44844526052474976
+    },
+    {
+      "char": "A",
+      "start": 123.14420062695925,
+      "end": 123.16426332288401,
+      "average_log_probability": -0.1894950568675995
+    },
+    {
+      "char": "T",
+      "start": 123.20438871473354,
+      "end": 123.2244514106583,
+      "average_log_probability": -0.25222069025039673
+    },
+    {
+      "char": "|",
+      "start": 123.26457680250783,
+      "end": 123.30470219435736,
+      "average_log_probability": -0.14865075051784515
+    },
+    {
+      "char": "C",
+      "start": 123.34482758620689,
+      "end": 123.36489028213165,
+      "average_log_probability": -0.003035107161849737
+    },
+    {
+      "char": "O",
+      "start": 123.44514106583071,
+      "end": 123.46520376175549,
+      "average_log_probability": -0.009044983424246311
+    },
+    {
+      "char": "U",
+      "start": 123.46520376175549,
+      "end": 123.48526645768025,
+      "average_log_probability": -0.004045042674988508
+    },
+    {
+      "char": "N",
+      "start": 123.50532915360502,
+      "end": 123.52539184952978,
+      "average_log_probability": -0.005234583746641874
+    },
+    {
+      "char": "T",
+      "start": 123.58557993730408,
+      "end": 123.60564263322884,
+      "average_log_probability": -0.0012469858629629016
+    },
+    {
+      "char": "I",
+      "start": 123.72601880877743,
+      "end": 123.74608150470219,
+      "average_log_probability": -0.14337055385112762
+    },
+    {
+      "char": "N",
+      "start": 123.76614420062695,
+      "end": 123.78620689655172,
+      "average_log_probability": -0.2689017057418823
+    },
+    {
+      "char": "G",
+      "start": 123.80626959247648,
+      "end": 123.82633228840125,
+      "average_log_probability": -0.4699402451515198
+    },
+    {
+      "char": "|",
+      "start": 123.86645768025078,
+      "end": 124.00689655172414,
+      "average_log_probability": -0.1163831278681755
+    },
+    {
+      "char": "Y",
+      "start": 124.32789968652037,
+      "end": 124.34796238244513,
+      "average_log_probability": -0.17689868807792664
+    },
+    {
+      "char": "O",
+      "start": 124.38808777429466,
+      "end": 124.40815047021944,
+      "average_log_probability": -0.1301947981119156
+    },
+    {
+      "char": "U",
+      "start": 124.40815047021944,
+      "end": 124.4282131661442,
+      "average_log_probability": -0.24693605303764343
+    },
+    {
+      "char": "|",
+      "start": 124.46833855799373,
+      "end": 124.50846394984326,
+      "average_log_probability": -0.17543110251426697
+    },
+    {
+      "char": "C",
+      "start": 124.50846394984326,
+      "end": 124.52852664576803,
+      "average_log_probability": -0.04222721979022026
+    },
+    {
+      "char": "A",
+      "start": 124.56865203761755,
+      "end": 124.58871473354232,
+      "average_log_probability": -0.020321501418948174
+    },
+    {
+      "char": "N",
+      "start": 124.58871473354232,
+      "end": 124.62884012539185,
+      "average_log_probability": -0.11360248923301697
+    },
+    {
+      "char": "|",
+      "start": 124.64890282131661,
+      "end": 124.68902821316614,
+      "average_log_probability": -0.017778486013412476
+    },
+    {
+      "char": "C",
+      "start": 124.7090909090909,
+      "end": 124.72915360501567,
+      "average_log_probability": -0.00012766500003635883
+    },
+    {
+      "char": "O",
+      "start": 124.7692789968652,
+      "end": 124.78934169278996,
+      "average_log_probability": -0.0015330478781834245
+    },
+    {
+      "char": "U",
+      "start": 124.78934169278996,
+      "end": 124.82946708463949,
+      "average_log_probability": -0.10968487709760666
+    },
+    {
+      "char": "N",
+      "start": 124.82946708463949,
+      "end": 124.86959247648903,
+      "average_log_probability": -0.028876932337880135
+    },
+    {
+      "char": "T",
+      "start": 124.8896551724138,
+      "end": 124.90971786833856,
+      "average_log_probability": -0.00027211778797209263
+    },
+    {
+      "char": "|",
+      "start": 124.92978056426333,
+      "end": 124.96990595611285,
+      "average_log_probability": -0.09407499432563782
+    },
+    {
+      "char": "T",
+      "start": 124.98996865203762,
+      "end": 125.01003134796238,
+      "average_log_probability": -0.0014085381990298629
+    },
+    {
+      "char": "H",
+      "start": 125.01003134796238,
+      "end": 125.03009404388715,
+      "average_log_probability": -0.003708629636093974
+    },
+    {
+      "char": "I",
+      "start": 125.05015673981191,
+      "end": 125.07021943573667,
+      "average_log_probability": -0.0004673104267567396
+    },
+    {
+      "char": "N",
+      "start": 125.07021943573667,
+      "end": 125.1103448275862,
+      "average_log_probability": -0.02770046330988407
+    },
+    {
+      "char": "G",
+      "start": 125.1103448275862,
+      "end": 125.13040752351097,
+      "average_log_probability": -0.0018904210301116109
+    },
+    {
+      "char": "S",
+      "start": 125.1705329153605,
+      "end": 125.19059561128526,
+      "average_log_probability": -0.00707620196044445
+    },
+    {
+      "char": "|",
+      "start": 125.21065830721002,
+      "end": 125.27084639498432,
+      "average_log_probability": -0.18443220853805542
+    },
+    {
+      "char": "A",
+      "start": 125.33103448275862,
+      "end": 125.35109717868339,
+      "average_log_probability": -0.1120375245809555
+    },
+    {
+      "char": "R",
+      "start": 125.39122257053292,
+      "end": 125.41128526645768,
+      "average_log_probability": -0.0046306755393743515
+    },
+    {
+      "char": "O",
+      "start": 125.49153605015674,
+      "end": 125.5115987460815,
+      "average_log_probability": -0.0009579836623743176
+    },
+    {
+      "char": "U",
+      "start": 125.5115987460815,
+      "end": 125.53166144200627,
+      "average_log_probability": -0.0009663202799856663
+    },
+    {
+      "char": "N",
+      "start": 125.55172413793103,
+      "end": 125.5717868338558,
+      "average_log_probability": -0.003983302507549524
+    },
+    {
+      "char": "D",
+      "start": 125.59184952978056,
+      "end": 125.61191222570532,
+      "average_log_probability": -0.008803130127489567
+    },
+    {
+      "char": "|",
+      "start": 125.65203761755485,
+      "end": 125.69216300940438,
+      "average_log_probability": -0.0172604750841856
+    },
+    {
+      "char": "Y",
+      "start": 125.71222570532915,
+      "end": 125.73228840125391,
+      "average_log_probability": -0.0006567466771230102
+    },
+    {
+      "char": "O",
+      "start": 125.77241379310344,
+      "end": 125.79247648902822,
+      "average_log_probability": -0.003272061934694648
+    },
+    {
+      "char": "U",
+      "start": 125.79247648902822,
+      "end": 125.81253918495298,
+      "average_log_probability": -0.004542033653706312
+    },
+    {
+      "char": "|",
+      "start": 125.83260188087775,
+      "end": 125.9128526645768,
+      "average_log_probability": -0.013044392690062523
+    },
+    {
+      "char": "S",
+      "start": 126.17366771159874,
+      "end": 126.1937304075235,
+      "average_log_probability": -0.0001658063702052459
+    },
+    {
+      "char": "E",
+      "start": 126.21379310344827,
+      "end": 126.23385579937303,
+      "average_log_probability": -0.00142020417843014
+    },
+    {
+      "char": "E",
+      "start": 126.27398119122256,
+      "end": 126.29404388714734,
+      "average_log_probability": -0.0014138950500637293
+    },
+    {
+      "char": "|",
+      "start": 126.3141065830721,
+      "end": 126.35423197492163,
+      "average_log_probability": -0.021236537024378777
+    },
+    {
+      "char": "Y",
+      "start": 126.35423197492163,
+      "end": 126.3742946708464,
+      "average_log_probability": -0.013583256863057613
+    },
+    {
+      "char": "O",
+      "start": 126.39435736677116,
+      "end": 126.41442006269592,
+      "average_log_probability": -0.027124058455228806
+    },
+    {
+      "char": "U",
+      "start": 126.41442006269592,
+      "end": 126.43448275862069,
+      "average_log_probability": -0.06702936440706253
+    },
+    {
+      "char": "|",
+      "start": 126.45454545454545,
+      "end": 126.51473354231975,
+      "average_log_probability": -0.1286579817533493
+    },
+    {
+      "char": "N",
+      "start": 126.51473354231975,
+      "end": 126.53479623824451,
+      "average_log_probability": -0.0003252692404203117
+    },
+    {
+      "char": "E",
+      "start": 126.5949843260188,
+      "end": 126.61504702194357,
+      "average_log_probability": -0.0026020498480647802
+    },
+    {
+      "char": "X",
+      "start": 126.61504702194357,
+      "end": 126.63510971786833,
+      "average_log_probability": -0.0008303055074065924
+    },
+    {
+      "char": "T",
+      "start": 126.67523510971786,
+      "end": 126.71536050156739,
+      "average_log_probability": -0.305072546005249
+    },
+    {
+      "char": "|",
+      "start": 126.71536050156739,
+      "end": 126.75548589341693,
+      "average_log_probability": -0.017817556858062744
+    },
+    {
+      "char": "T",
+      "start": 126.79561128526646,
+      "end": 126.81567398119122,
+      "average_log_probability": -0.0022226886358112097
+    },
+    {
+      "char": "I",
+      "start": 126.95611285266457,
+      "end": 126.97617554858934,
+      "average_log_probability": -0.00039617318543605506
+    },
+    {
+      "char": "M",
+      "start": 126.97617554858934,
+      "end": 127.01630094043887,
+      "average_log_probability": -0.1401039958000183
+    },
+    {
+      "char": "E",
+      "start": 127.01630094043887,
+      "end": 127.11661442006269,
+      "average_log_probability": -6.3052544593811035
+    }
+  ],
+  "word_boundaries": [
+    {
+      "after_word": "GREAT",
+      "start": 123.26457680250783,
+      "end": 123.30470219435736,
+      "left_char": {
+        "char": "T",
+        "start": 123.20438871473354,
+        "end": 123.2244514106583,
+        "average_log_probability": -0.25222069025039673
+      },
+      "right_char": {
+        "char": "C",
+        "start": 123.34482758620689,
+        "end": 123.36489028213165,
+        "average_log_probability": -0.003035107161849737
+      }
+    },
+    {
+      "after_word": "COUNTING",
+      "start": 123.86645768025078,
+      "end": 124.00689655172414,
+      "left_char": {
+        "char": "G",
+        "start": 123.80626959247648,
+        "end": 123.82633228840125,
+        "average_log_probability": -0.4699402451515198
+      },
+      "right_char": {
+        "char": "Y",
+        "start": 124.32789968652037,
+        "end": 124.34796238244513,
+        "average_log_probability": -0.17689868807792664
+      }
+    },
+    {
+      "after_word": "YOU",
+      "start": 124.46833855799373,
+      "end": 124.50846394984326,
+      "left_char": {
+        "char": "U",
+        "start": 124.40815047021944,
+        "end": 124.4282131661442,
+        "average_log_probability": -0.24693605303764343
+      },
+      "right_char": {
+        "char": "C",
+        "start": 124.50846394984326,
+        "end": 124.52852664576803,
+        "average_log_probability": -0.04222721979022026
+      }
+    },
+    {
+      "after_word": "CAN",
+      "start": 124.64890282131661,
+      "end": 124.68902821316614,
+      "left_char": {
+        "char": "N",
+        "start": 124.58871473354232,
+        "end": 124.62884012539185,
+        "average_log_probability": -0.11360248923301697
+      },
+      "right_char": {
+        "char": "C",
+        "start": 124.7090909090909,
+        "end": 124.72915360501567,
+        "average_log_probability": -0.00012766500003635883
+      }
+    },
+    {
+      "after_word": "COUNT",
+      "start": 124.92978056426333,
+      "end": 124.96990595611285,
+      "left_char": {
+        "char": "T",
+        "start": 124.8896551724138,
+        "end": 124.90971786833856,
+        "average_log_probability": -0.00027211778797209263
+      },
+      "right_char": {
+        "char": "T",
+        "start": 124.98996865203762,
+        "end": 125.01003134796238,
+        "average_log_probability": -0.0014085381990298629
+      }
+    },
+    {
+      "after_word": "THINGS",
+      "start": 125.21065830721002,
+      "end": 125.27084639498432,
+      "left_char": {
+        "char": "S",
+        "start": 125.1705329153605,
+        "end": 125.19059561128526,
+        "average_log_probability": -0.00707620196044445
+      },
+      "right_char": {
+        "char": "A",
+        "start": 125.33103448275862,
+        "end": 125.35109717868339,
+        "average_log_probability": -0.1120375245809555
+      }
+    },
+    {
+      "after_word": "AROUND",
+      "start": 125.65203761755485,
+      "end": 125.69216300940438,
+      "left_char": {
+        "char": "D",
+        "start": 125.59184952978056,
+        "end": 125.61191222570532,
+        "average_log_probability": -0.008803130127489567
+      },
+      "right_char": {
+        "char": "Y",
+        "start": 125.71222570532915,
+        "end": 125.73228840125391,
+        "average_log_probability": -0.0006567466771230102
+      }
+    },
+    {
+      "after_word": "YOU",
+      "start": 125.83260188087775,
+      "end": 125.9128526645768,
+      "left_char": {
+        "char": "U",
+        "start": 125.79247648902822,
+        "end": 125.81253918495298,
+        "average_log_probability": -0.004542033653706312
+      },
+      "right_char": {
+        "char": "S",
+        "start": 126.17366771159874,
+        "end": 126.1937304075235,
+        "average_log_probability": -0.0001658063702052459
+      }
+    },
+    {
+      "after_word": "SEE",
+      "start": 126.3141065830721,
+      "end": 126.35423197492163,
+      "left_char": {
+        "char": "E",
+        "start": 126.27398119122256,
+        "end": 126.29404388714734,
+        "average_log_probability": -0.0014138950500637293
+      },
+      "right_char": {
+        "char": "Y",
+        "start": 126.35423197492163,
+        "end": 126.3742946708464,
+        "average_log_probability": -0.013583256863057613
+      }
+    },
+    {
+      "after_word": "YOU",
+      "start": 126.45454545454545,
+      "end": 126.51473354231975,
+      "left_char": {
+        "char": "U",
+        "start": 126.41442006269592,
+        "end": 126.43448275862069,
+        "average_log_probability": -0.06702936440706253
+      },
+      "right_char": {
+        "char": "N",
+        "start": 126.51473354231975,
+        "end": 126.53479623824451,
+        "average_log_probability": -0.0003252692404203117
+      }
+    },
+    {
+      "after_word": "NEXT",
+      "start": 126.71536050156739,
+      "end": 126.75548589341693,
+      "left_char": {
+        "char": "T",
+        "start": 126.67523510971786,
+        "end": 126.71536050156739,
+        "average_log_probability": -0.305072546005249
+      },
+      "right_char": {
+        "char": "T",
+        "start": 126.79561128526646,
+        "end": 126.81567398119122,
+        "average_log_probability": -0.0022226886358112097
+      }
+    }
+  ],
+  "note": "Forced character alignment aids cuts, does not establish that expected words were actually spoken. Independent blind QA required."
+}

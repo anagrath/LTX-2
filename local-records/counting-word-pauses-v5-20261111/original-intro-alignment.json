@@ -1,0 +1,911 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+  "source_sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a",
+  "bounds": [
+    0,
+    6.68
+  ],
+  "model": "torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H",
+  "weights": "wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+  "labels": [
+    "-",
+    "|",
+    "E",
+    "T",
+    "A",
+    "O",
+    "N",
+    "I",
+    "H",
+    "S",
+    "R",
+    "D",
+    "L",
+    "U",
+    "M",
+    "W",
+    "C",
+    "F",
+    "G",
+    "Y",
+    "P",
+    "B",
+    "V",
+    "K",
+    "'",
+    "X",
+    "J",
+    "Q",
+    "Z"
+  ],
+  "device": "cpu",
+  "torch": "2.11.0+cu130",
+  "torchaudio": "2.11.0+cu130",
+  "transcript": "TODAY|WE|ARE|GOING|TO|NAME|NUMBERS|NUMBERS|ANSWER|THE|QUESTION|HOW|MANY|COUNT|THE|BALLS|WITH|ME",
+  "blind_greedy_transcript": "TO DAY WE ARE GOING TO NAME NUMBERS NUMBERS ANSWER THE QUESTION HOW MANY COUNT THE BALLS WITH ME ",
+  "frame_s": 0.02006006006006006,
+  "chars": [
+    {
+      "char": "T",
+      "start": 0.08024024024024023,
+      "end": 0.1003003003003003,
+      "average_log_probability": -0.0005731132114306092
+    },
+    {
+      "char": "O",
+      "start": 0.18054054054054053,
+      "end": 0.2006006006006006,
+      "average_log_probability": -0.0006173135479912162
+    },
+    {
+      "char": "D",
+      "start": 0.2407207207207207,
+      "end": 0.26078078078078076,
+      "average_log_probability": -0.00013839241000823677
+    },
+    {
+      "char": "A",
+      "start": 0.3811411411411411,
+      "end": 0.4012012012012012,
+      "average_log_probability": -0.0002299282787134871
+    },
+    {
+      "char": "Y",
+      "start": 0.4012012012012012,
+      "end": 0.4413213213213213,
+      "average_log_probability": -0.00594488438218832
+    },
+    {
+      "char": "|",
+      "start": 0.46138138138138135,
+      "end": 0.5416216216216216,
+      "average_log_probability": -0.006934440694749355
+    },
+    {
+      "char": "W",
+      "start": 0.5616816816816816,
+      "end": 0.5817417417417416,
+      "average_log_probability": -4.970903682988137e-05
+    },
+    {
+      "char": "E",
+      "start": 0.6218618618618619,
+      "end": 0.6419219219219219,
+      "average_log_probability": -0.00013386306818574667
+    },
+    {
+      "char": "|",
+      "start": 0.682042042042042,
+      "end": 0.7021021021021021,
+      "average_log_probability": -0.002894618781283498
+    },
+    {
+      "char": "A",
+      "start": 0.7221621621621621,
+      "end": 0.7422222222222221,
+      "average_log_probability": -0.001388420001603663
+    },
+    {
+      "char": "R",
+      "start": 0.7622822822822822,
+      "end": 0.7823423423423423,
+      "average_log_probability": -0.00012146688823122531
+    },
+    {
+      "char": "E",
+      "start": 0.7823423423423423,
+      "end": 0.8024024024024023,
+      "average_log_probability": -0.00034505134681239724
+    },
+    {
+      "char": "|",
+      "start": 0.8024024024024023,
+      "end": 0.8625825825825826,
+      "average_log_probability": -0.027161268517374992
+    },
+    {
+      "char": "G",
+      "start": 0.8826426426426426,
+      "end": 0.9027027027027026,
+      "average_log_probability": -2.52720492426306e-05
+    },
+    {
+      "char": "O",
+      "start": 0.9428228228228228,
+      "end": 0.9628828828828828,
+      "average_log_probability": -0.0004966217675246298
+    },
+    {
+      "char": "I",
+      "start": 1.023063063063063,
+      "end": 1.043123123123123,
+      "average_log_probability": -0.0007433511782437563
+    },
+    {
+      "char": "N",
+      "start": 1.043123123123123,
+      "end": 1.063183183183183,
+      "average_log_probability": -9.703165414975956e-05
+    },
+    {
+      "char": "G",
+      "start": 1.0832432432432433,
+      "end": 1.1033033033033033,
+      "average_log_probability": -0.003147174371406436
+    },
+    {
+      "char": "|",
+      "start": 1.1233633633633633,
+      "end": 1.1634834834834833,
+      "average_log_probability": -0.0013015930308029056
+    },
+    {
+      "char": "T",
+      "start": 1.1634834834834833,
+      "end": 1.2036036036036035,
+      "average_log_probability": -0.0251108780503273
+    },
+    {
+      "char": "O",
+      "start": 1.2236636636636635,
+      "end": 1.2437237237237238,
+      "average_log_probability": -0.00017391123401466757
+    },
+    {
+      "char": "|",
+      "start": 1.2637837837837838,
+      "end": 1.2838438438438438,
+      "average_log_probability": -0.0005691815749742091
+    },
+    {
+      "char": "N",
+      "start": 1.3239639639639638,
+      "end": 1.344024024024024,
+      "average_log_probability": -0.0001262346631847322
+    },
+    {
+      "char": "A",
+      "start": 1.4242642642642642,
+      "end": 1.4443243243243242,
+      "average_log_probability": -8.49926145747304e-05
+    },
+    {
+      "char": "M",
+      "start": 1.4844444444444442,
+      "end": 1.5045045045045045,
+      "average_log_probability": -0.00022599527437705547
+    },
+    {
+      "char": "E",
+      "start": 1.5245645645645645,
+      "end": 1.5446246246246245,
+      "average_log_probability": -8.010543388081715e-05
+    },
+    {
+      "char": "|",
+      "start": 1.5646846846846847,
+      "end": 1.6248648648648647,
+      "average_log_probability": -0.18951743841171265
+    },
+    {
+      "char": "N",
+      "start": 1.664984984984985,
+      "end": 1.705105105105105,
+      "average_log_probability": -0.0038159445393830538
+    },
+    {
+      "char": "U",
+      "start": 1.7853453453453452,
+      "end": 1.8254654654654654,
+      "average_log_probability": -0.00010811666288645938
+    },
+    {
+      "char": "M",
+      "start": 1.8254654654654654,
+      "end": 1.8455255255255254,
+      "average_log_probability": -9.548207890475169e-05
+    },
+    {
+      "char": "B",
+      "start": 1.9257657657657656,
+      "end": 1.9458258258258256,
+      "average_log_probability": -0.00019369633810129017
+    },
+    {
+      "char": "E",
+      "start": 2.046126126126126,
+      "end": 2.066186186186186,
+      "average_log_probability": -0.0003921216703020036
+    },
+    {
+      "char": "R",
+      "start": 2.086246246246246,
+      "end": 2.106306306306306,
+      "average_log_probability": -0.00013386306818574667
+    },
+    {
+      "char": "S",
+      "start": 2.2266666666666666,
+      "end": 2.2667867867867866,
+      "average_log_probability": -0.10267011821269989
+    },
+    {
+      "char": "|",
+      "start": 2.2868468468468466,
+      "end": 2.347027027027027,
+      "average_log_probability": -0.0002728656108956784
+    },
+    {
+      "char": "N",
+      "start": 2.8485285285285284,
+      "end": 2.8685885885885885,
+      "average_log_probability": -1.4305012882687151e-05
+    },
+    {
+      "char": "U",
+      "start": 2.9488288288288285,
+      "end": 2.9688888888888885,
+      "average_log_probability": -0.0001070442158379592
+    },
+    {
+      "char": "M",
+      "start": 2.988948948948949,
+      "end": 3.029069069069069,
+      "average_log_probability": -0.2597684860229492
+    },
+    {
+      "char": "B",
+      "start": 3.069189189189189,
+      "end": 3.089249249249249,
+      "average_log_probability": -0.00016926287207752466
+    },
+    {
+      "char": "E",
+      "start": 3.1494294294294294,
+      "end": 3.1694894894894894,
+      "average_log_probability": -0.00021145492792129517
+    },
+    {
+      "char": "R",
+      "start": 3.1694894894894894,
+      "end": 3.2096096096096094,
+      "average_log_probability": -0.03875498101115227
+    },
+    {
+      "char": "S",
+      "start": 3.2697897897897894,
+      "end": 3.2898498498498494,
+      "average_log_probability": -5.030505417380482e-05
+    },
+    {
+      "char": "|",
+      "start": 3.30990990990991,
+      "end": 3.37009009009009,
+      "average_log_probability": -4.068900307174772e-05
+    },
+    {
+      "char": "A",
+      "start": 3.4503303303303303,
+      "end": 3.4703903903903903,
+      "average_log_probability": -4.768360213347478e-06
+    },
+    {
+      "char": "N",
+      "start": 3.4703903903903903,
+      "end": 3.5105105105105103,
+      "average_log_probability": -0.13041502237319946
+    },
+    {
+      "char": "S",
+      "start": 3.5506306306306303,
+      "end": 3.5706906906906903,
+      "average_log_probability": -5.245195097813848e-06
+    },
+    {
+      "char": "W",
+      "start": 3.5706906906906903,
+      "end": 3.6108108108108103,
+      "average_log_probability": -0.0006715820636600256
+    },
+    {
+      "char": "E",
+      "start": 3.630870870870871,
+      "end": 3.650930930930931,
+      "average_log_probability": -1.645074735279195e-05
+    },
+    {
+      "char": "R",
+      "start": 3.650930930930931,
+      "end": 3.670990990990991,
+      "average_log_probability": -3.0636318115284666e-05
+    },
+    {
+      "char": "|",
+      "start": 3.711111111111111,
+      "end": 3.751231231231231,
+      "average_log_probability": -0.000895846402272582
+    },
+    {
+      "char": "T",
+      "start": 3.751231231231231,
+      "end": 3.7712912912912913,
+      "average_log_probability": -0.0005615564878098667
+    },
+    {
+      "char": "H",
+      "start": 3.7712912912912913,
+      "end": 3.7913513513513513,
+      "average_log_probability": -0.0003120412293355912
+    },
+    {
+      "char": "E",
+      "start": 3.8114114114114113,
+      "end": 3.8314714714714713,
+      "average_log_probability": -0.0018164102220907807
+    },
+    {
+      "char": "|",
+      "start": 3.8314714714714713,
+      "end": 3.8715915915915913,
+      "average_log_probability": -0.001671617734245956
+    },
+    {
+      "char": "Q",
+      "start": 3.8715915915915913,
+      "end": 3.9117117117117113,
+      "average_log_probability": -0.18691028654575348
+    },
+    {
+      "char": "U",
+      "start": 3.9117117117117113,
+      "end": 3.9317717717717713,
+      "average_log_probability": -9.536738616588991e-07
+    },
+    {
+      "char": "E",
+      "start": 3.9919519519519517,
+      "end": 4.032072072072072,
+      "average_log_probability": -0.07927163690328598
+    },
+    {
+      "char": "S",
+      "start": 4.032072072072072,
+      "end": 4.072192192192192,
+      "average_log_probability": -0.0007895707385614514
+    },
+    {
+      "char": "T",
+      "start": 4.172492492492492,
+      "end": 4.192552552552552,
+      "average_log_probability": -8.4638240878121e-06
+    },
+    {
+      "char": "I",
+      "start": 4.212612612612612,
+      "end": 4.232672672672672,
+      "average_log_probability": -1.2397689715726301e-05
+    },
+    {
+      "char": "O",
+      "start": 4.272792792792792,
+      "end": 4.292852852852852,
+      "average_log_probability": -3.9934315282152966e-05
+    },
+    {
+      "char": "N",
+      "start": 4.292852852852852,
+      "end": 4.312912912912912,
+      "average_log_probability": -4.565611743601039e-05
+    },
+    {
+      "char": "|",
+      "start": 4.353033033033033,
+      "end": 4.433273273273273,
+      "average_log_probability": -0.0014247430954128504
+    },
+    {
+      "char": "H",
+      "start": 4.613813813813813,
+      "end": 4.633873873873873,
+      "average_log_probability": -0.0002540027489885688
+    },
+    {
+      "char": "O",
+      "start": 4.694054054054054,
+      "end": 4.714114114114114,
+      "average_log_probability": -9.476689592702314e-05
+    },
+    {
+      "char": "W",
+      "start": 4.714114114114114,
+      "end": 4.734174174174174,
+      "average_log_probability": -0.00019441144831944257
+    },
+    {
+      "char": "|",
+      "start": 4.774294294294294,
+      "end": 4.794354354354354,
+      "average_log_probability": -0.0008297099848277867
+    },
+    {
+      "char": "M",
+      "start": 4.814414414414414,
+      "end": 4.854534534534534,
+      "average_log_probability": -0.13941070437431335
+    },
+    {
+      "char": "A",
+      "start": 4.894654654654654,
+      "end": 4.914714714714714,
+      "average_log_probability": -0.00045694399159401655
+    },
+    {
+      "char": "N",
+      "start": 4.934774774774774,
+      "end": 4.974894894894895,
+      "average_log_probability": -0.007013892754912376
+    },
+    {
+      "char": "Y",
+      "start": 5.035075075075075,
+      "end": 5.055135135135135,
+      "average_log_probability": -0.00017105070583056659
+    },
+    {
+      "char": "|",
+      "start": 5.075195195195195,
+      "end": 5.155435435435435,
+      "average_log_probability": -0.0001576683425810188
+    },
+    {
+      "char": "C",
+      "start": 5.295855855855855,
+      "end": 5.315915915915916,
+      "average_log_probability": -0.00010132275929208845
+    },
+    {
+      "char": "O",
+      "start": 5.376096096096096,
+      "end": 5.396156156156156,
+      "average_log_probability": -0.002718208124861121
+    },
+    {
+      "char": "U",
+      "start": 5.396156156156156,
+      "end": 5.436276276276276,
+      "average_log_probability": -0.04073473438620567
+    },
+    {
+      "char": "N",
+      "start": 5.436276276276276,
+      "end": 5.476396396396396,
+      "average_log_probability": -0.31464245915412903
+    },
+    {
+      "char": "T",
+      "start": 5.496456456456456,
+      "end": 5.516516516516516,
+      "average_log_probability": -0.0001419681793777272
+    },
+    {
+      "char": "|",
+      "start": 5.556636636636636,
+      "end": 5.596756756756756,
+      "average_log_probability": -0.003391578560695052
+    },
+    {
+      "char": "T",
+      "start": 5.616816816816817,
+      "end": 5.636876876876877,
+      "average_log_probability": -0.0045633940026164055
+    },
+    {
+      "char": "H",
+      "start": 5.636876876876877,
+      "end": 5.656936936936937,
+      "average_log_probability": -0.009808558970689774
+    },
+    {
+      "char": "E",
+      "start": 5.676996996996997,
+      "end": 5.697057057057057,
+      "average_log_probability": -0.004875319544225931
+    },
+    {
+      "char": "|",
+      "start": 5.717117117117117,
+      "end": 5.757237237237237,
+      "average_log_probability": -0.06002968177199364
+    },
+    {
+      "char": "B",
+      "start": 5.757237237237237,
+      "end": 5.777297297297297,
+      "average_log_probability": -0.0002728328399825841
+    },
+    {
+      "char": "A",
+      "start": 5.877597597597597,
+      "end": 5.897657657657657,
+      "average_log_probability": -0.0011993603548035026
+    },
+    {
+      "char": "L",
+      "start": 5.897657657657657,
+      "end": 5.917717717717717,
+      "average_log_probability": -0.0008521024719811976
+    },
+    {
+      "char": "L",
+      "start": 5.977897897897898,
+      "end": 6.018018018018018,
+      "average_log_probability": -0.1777162104845047
+    },
+    {
+      "char": "S",
+      "start": 6.038078078078078,
+      "end": 6.078198198198198,
+      "average_log_probability": -0.23274490237236023
+    },
+    {
+      "char": "|",
+      "start": 6.098258258258258,
+      "end": 6.138378378378378,
+      "average_log_probability": -1.573550071043428e-05
+    },
+    {
+      "char": "W",
+      "start": 6.178498498498498,
+      "end": 6.198558558558558,
+      "average_log_probability": -3.325883881188929e-05
+    },
+    {
+      "char": "I",
+      "start": 6.238678678678678,
+      "end": 6.258738738738739,
+      "average_log_probability": -4.4225667807040736e-05
+    },
+    {
+      "char": "T",
+      "start": 6.258738738738739,
+      "end": 6.298858858858859,
+      "average_log_probability": -0.039138589054346085
+    },
+    {
+      "char": "H",
+      "start": 6.298858858858859,
+      "end": 6.338978978978979,
+      "average_log_probability": -0.17446033656597137
+    },
+    {
+      "char": "|",
+      "start": 6.338978978978979,
+      "end": 6.379099099099099,
+      "average_log_probability": -0.08485371619462967
+    },
+    {
+      "char": "M",
+      "start": 6.419219219219219,
+      "end": 6.439279279279279,
+      "average_log_probability": -9.333651541965082e-05
+    },
+    {
+      "char": "E",
+      "start": 6.499459459459459,
+      "end": 6.519519519519519,
+      "average_log_probability": -0.00020311199477873743
+    }
+  ],
+  "word_boundaries": [
+    {
+      "after_word": "TODAY",
+      "start": 0.46138138138138135,
+      "end": 0.5416216216216216,
+      "left_char": {
+        "char": "Y",
+        "start": 0.4012012012012012,
+        "end": 0.4413213213213213,
+        "average_log_probability": -0.00594488438218832
+      },
+      "right_char": {
+        "char": "W",
+        "start": 0.5616816816816816,
+        "end": 0.5817417417417416,
+        "average_log_probability": -4.970903682988137e-05
+      }
+    },
+    {
+      "after_word": "WE",
+      "start": 0.682042042042042,
+      "end": 0.7021021021021021,
+      "left_char": {
+        "char": "E",
+        "start": 0.6218618618618619,
+        "end": 0.6419219219219219,
+        "average_log_probability": -0.00013386306818574667
+      },
+      "right_char": {
+        "char": "A",
+        "start": 0.7221621621621621,
+        "end": 0.7422222222222221,
+        "average_log_probability": -0.001388420001603663
+      }
+    },
+    {
+      "after_word": "ARE",
+      "start": 0.8024024024024023,
+      "end": 0.8625825825825826,
+      "left_char": {
+        "char": "E",
+        "start": 0.7823423423423423,
+        "end": 0.8024024024024023,
+        "average_log_probability": -0.00034505134681239724
+      },
+      "right_char": {
+        "char": "G",
+        "start": 0.8826426426426426,
+        "end": 0.9027027027027026,
+        "average_log_probability": -2.52720492426306e-05
+      }
+    },
+    {
+      "after_word": "GOING",
+      "start": 1.1233633633633633,
+      "end": 1.1634834834834833,
+      "left_char": {
+        "char": "G",
+        "start": 1.0832432432432433,
+        "end": 1.1033033033033033,
+        "average_log_probability": -0.003147174371406436
+      },
+      "right_char": {
+        "char": "T",
+        "start": 1.1634834834834833,
+        "end": 1.2036036036036035,
+        "average_log_probability": -0.0251108780503273
+      }
+    },
+    {
+      "after_word": "TO",
+      "start": 1.2637837837837838,
+      "end": 1.2838438438438438,
+      "left_char": {
+        "char": "O",
+        "start": 1.2236636636636635,
+        "end": 1.2437237237237238,
+        "average_log_probability": -0.00017391123401466757
+      },
+      "right_char": {
+        "char": "N",
+        "start": 1.3239639639639638,
+        "end": 1.344024024024024,
+        "average_log_probability": -0.0001262346631847322
+      }
+    },
+    {
+      "after_word": "NAME",
+      "start": 1.5646846846846847,
+      "end": 1.6248648648648647,
+      "left_char": {
+        "char": "E",
+        "start": 1.5245645645645645,
+        "end": 1.5446246246246245,
+        "average_log_probability": -8.010543388081715e-05
+      },
+      "right_char": {
+        "char": "N",
+        "start": 1.664984984984985,
+        "end": 1.705105105105105,
+        "average_log_probability": -0.0038159445393830538
+      }
+    },
+    {
+      "after_word": "NUMBERS",
+      "start": 2.2868468468468466,
+      "end": 2.347027027027027,
+      "left_char": {
+        "char": "S",
+        "start": 2.2266666666666666,
+        "end": 2.2667867867867866,
+        "average_log_probability": -0.10267011821269989
+      },
+      "right_char": {
+        "char": "N",
+        "start": 2.8485285285285284,
+        "end": 2.8685885885885885,
+        "average_log_probability": -1.4305012882687151e-05
+      }
+    },
+    {
+      "after_word": "NUMBERS",
+      "start": 3.30990990990991,
+      "end": 3.37009009009009,
+      "left_char": {
+        "char": "S",
+        "start": 3.2697897897897894,
+        "end": 3.2898498498498494,
+        "average_log_probability": -5.030505417380482e-05
+      },
+      "right_char": {
+        "char": "A",
+        "start": 3.4503303303303303,
+        "end": 3.4703903903903903,
+        "average_log_probability": -4.768360213347478e-06
+      }
+    },
+    {
+      "after_word": "ANSWER",
+      "start": 3.711111111111111,
+      "end": 3.751231231231231,
+      "left_char": {
+        "char": "R",
+        "start": 3.650930930930931,
+        "end": 3.670990990990991,
+        "average_log_probability": -3.0636318115284666e-05
+      },
+      "right_char": {
+        "char": "T",
+        "start": 3.751231231231231,
+        "end": 3.7712912912912913,
+        "average_log_probability": -0.0005615564878098667
+      }
+    },
+    {
+      "after_word": "THE",
+      "start": 3.8314714714714713,
+      "end": 3.8715915915915913,
+      "left_char": {
+        "char": "E",
+        "start": 3.8114114114114113,
+        "end": 3.8314714714714713,
+        "average_log_probability": -0.0018164102220907807
+      },
+      "right_char": {
+        "char": "Q",
+        "start": 3.8715915915915913,
+        "end": 3.9117117117117113,
+        "average_log_probability": -0.18691028654575348
+      }
+    },
+    {
+      "after_word": "QUESTION",
+      "start": 4.353033033033033,
+      "end": 4.433273273273273,
+      "left_char": {
+        "char": "N",
+        "start": 4.292852852852852,
+        "end": 4.312912912912912,
+        "average_log_probability": -4.565611743601039e-05
+      },
+      "right_char": {
+        "char": "H",
+        "start": 4.613813813813813,
+        "end": 4.633873873873873,
+        "average_log_probability": -0.0002540027489885688
+      }
+    },
+    {
+      "after_word": "HOW",
+      "start": 4.774294294294294,
+      "end": 4.794354354354354,
+      "left_char": {
+        "char": "W",
+        "start": 4.714114114114114,
+        "end": 4.734174174174174,
+        "average_log_probability": -0.00019441144831944257
+      },
+      "right_char": {
+        "char": "M",
+        "start": 4.814414414414414,
+        "end": 4.854534534534534,
+        "average_log_probability": -0.13941070437431335
+      }
+    },
+    {
+      "after_word": "MANY",
+      "start": 5.075195195195195,
+      "end": 5.155435435435435,
+      "left_char": {
+        "char": "Y",
+        "start": 5.035075075075075,
+        "end": 5.055135135135135,
+        "average_log_probability": -0.00017105070583056659
+      },
+      "right_char": {
+        "char": "C",
+        "start": 5.295855855855855,
+        "end": 5.315915915915916,
+        "average_log_probability": -0.00010132275929208845
+      }
+    },
+    {
+      "after_word": "COUNT",
+      "start": 5.556636636636636,
+      "end": 5.596756756756756,
+      "left_char": {
+        "char": "T",
+        "start": 5.496456456456456,
+        "end": 5.516516516516516,
+        "average_log_probability": -0.0001419681793777272
+      },
+      "right_char": {
+        "char": "T",
+        "start": 5.616816816816817,
+        "end": 5.636876876876877,
+        "average_log_probability": -0.0045633940026164055
+      }
+    },
+    {
+      "after_word": "THE",
+      "start": 5.717117117117117,
+      "end": 5.757237237237237,
+      "left_char": {
+        "char": "E",
+        "start": 5.676996996996997,
+        "end": 5.697057057057057,
+        "average_log_probability": -0.004875319544225931
+      },
+      "right_char": {
+        "char": "B",
+        "start": 5.757237237237237,
+        "end": 5.777297297297297,
+        "average_log_probability": -0.0002728328399825841
+      }
+    },
+    {
+      "after_word": "BALLS",
+      "start": 6.098258258258258,
+      "end": 6.138378378378378,
+      "left_char": {
+        "char": "S",
+        "start": 6.038078078078078,
+        "end": 6.078198198198198,
+        "average_log_probability": -0.23274490237236023
+      },
+      "right_char": {
+        "char": "W",
+        "start": 6.178498498498498,
+        "end": 6.198558558558558,
+        "average_log_probability": -3.325883881188929e-05
+      }
+    },
+    {
+      "after_word": "WITH",
+      "start": 6.338978978978979,
+      "end": 6.379099099099099,
+      "left_char": {
+        "char": "H",
+        "start": 6.298858858858859,
+        "end": 6.338978978978979,
+        "average_log_probability": -0.17446033656597137
+      },
+      "right_char": {
+        "char": "M",
+        "start": 6.419219219219219,
+        "end": 6.439279279279279,
+        "average_log_probability": -9.333651541965082e-05
+      }
+    }
+  ],
+  "note": "Forced character alignment aids cuts, does not establish that expected words were actually spoken. Independent blind QA required."
+}

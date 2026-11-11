@@ -1,0 +1,27 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111/counting-clean-pauses.wav",
+  "sha256": "01b05b6af5a8181f616df9145c7d0fcca53b087028bde940cf8f00a5a899059c",
+  "model": "torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H",
+  "device": "cpu",
+  "decoding": "greedy CTC, no language model, no expected text supplied",
+  "checks": [
+    {
+      "section": "intro",
+      "bounds": [
+        0,
+        15
+      ],
+      "text": "TO DAY   TO NAME NUMBERS NUMBERS ANSWERED THE QUESTION HOW MANY COUNT THE BALLS BLI ME IN"
+    },
+    {
+      "section": "outro",
+      "bounds": [
+        129.0,
+        140.2
+      ],
+      "text": "MOGY COUNTING IN YOU CAN COUNT THINGS AROUND DOU SEE I NEXT TIME"
+    }
+  ],
+  "owner_approved": false,
+  "video_authorized": false
+}

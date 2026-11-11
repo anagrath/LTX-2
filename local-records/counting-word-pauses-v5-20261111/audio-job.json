@@ -1,0 +1,11 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111/ace-take1",
+  "caption": "A cheerful preschool counting programme with one sweet youthful female elephant voice. In the spoken introduction and spoken goodbye, say each word at its NORMAL natural duration, then leave a short quiet gap of about 250 milliseconds before the next word. WORD, quiet gap, WORD, quiet gap. Distinct separate words for toddlers learning word boundaries. Do not elongate vowels or slow individual words. Pause two seconds at full stops and after the question. The song has fluent faster singing at 112 BPM with ukulele, glockenspiel and gentle percussion; sing every supplied verse and number exactly. The intro and outro are speech, not singing. One complete performance, no ad libs.",
+  "lyrics": "[Intro - spoken word]\nToday,\nwe,\nare,\ngoing,\nto,\nname,\nnumbers.\n\nNumbers,\nanswer,\nthe,\nquestion,\n\"How,\nmany?\"\n\nCount,\nthe,\nballs,\nwith,\nme!\n\n[Verse 1]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne!\nOne little ball, roll it to me!\n\n[Verse 2]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne! Two!\nWe stop at two!\nTwo little balls, one for me, one for you!\n\n[Verse 3]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three!\nThree little balls, three!\nThree!\nThree!\n\n[Bridge]\nSpread them out across the floor, did we put out any more?\nOne, two, three!\nStill three balls for you and me!\n\n[Verse 4]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three, four!\nFour little balls upon the floor!\n\n[Verse 5]\nHow many balls?\nCan you see?\nHow many balls?\nCount with me!\nOne, two, three, four, five!\nFive little balls, give me a high five!\n\n[Final Chorus]\nOne, two, three, four, five!\nFive balls here, side by side!\nHow many balls?\nFive balls!\n\n[Outro - spoken word]\nGreat,\ncounting!\n\nYou,\ncan,\ncount,\nthings,\naround,\nyou.\n\nSee,\nyou,\nnext,\ntime!\n",
+  "duration": 150,
+  "bpm": 112,
+  "keyscale": "C major",
+  "thinking": true,
+  "seed": 216,
+  "reference_audio": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/references/je-voice-reference.wav"
+}

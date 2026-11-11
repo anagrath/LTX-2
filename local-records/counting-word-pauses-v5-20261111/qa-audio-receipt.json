@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "details": {
+    "audios": [
+      {
+        "path": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111/counting-clean-pauses.wav"
+      }
+    ]
+  },
+  "operation": "silence_insertion_only"
+}

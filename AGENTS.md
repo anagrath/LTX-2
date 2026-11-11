@@ -1,5 +1,23 @@
 # Local LTX work on Ripper3
 
+CURRENT COUNTING REVIEW: Shared/Audio/Music/Baby JE - Counting to Five - Word
+Pauses v5.wav/.m4a,142.38s. Pure silence insertion between normally spoken words;
+no time stretching/pitch shift. Entire song PCM unchanged. Intro matches both
+Whisper Large v3 and Granite5.0; closing matches Whisper, Granite expands function
+words in one closing sentence (raw disagreement retained). Source sample identity
+checks pass outside recorded2ms de-click gains. Evidence:
+local-records/counting-word-pauses-v5-20261111. Owner listening still required;
+other episodes and all video remain on hold. v4 is REJECTED.
+
+LATEST OWNER CORRECTION November11: reject time-stretched Counting v4. Words must
+retain normal pronunciation duration, with brief quiet gaps BETWEEN words. Ask
+the AI to generate this delivery. Owner also explicitly permits clean audio-only
+cuts and inserted silence between complete words, then fixed audio into LTX.
+No time stretching or playback-speed changes. Check real cut boundaries for
+clipped syllables; ASR word endpoints alone are unsafe. Counting ONLY; owner audio
+approval still required before other episodes/video. Current native experiment:
+outputs/ltx/je-counting-native-word-gaps-20261111. Older v4 notes below are rejected.
+
 Counting audio v4 is ready for OWNER LISTENING, not approved for video:
 Shared/Audio/Music/Baby JE - Counting to Five - Audio Review v4.wav/.m4a.
 146.309833s. Fresh ACE trials failed wording checks; selected output rebuilds the

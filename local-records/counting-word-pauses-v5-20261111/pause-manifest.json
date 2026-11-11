@@ -1,0 +1,469 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/je-preschool-one-take-20261110/counting/ace-take2/6a4ce296-2e27-35ba-ef1a-7efd738d9664.wav",
+  "source_sha256": "edf1c80b1aa55ff827dceefc5eef31b182e5ea4be5598a652a5bbf77bbc9461a",
+  "output": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111/counting-clean-pauses.wav",
+  "sha256": "01b05b6af5a8181f616df9145c7d0fcca53b087028bde940cf8f00a5a899059c",
+  "original_duration_s": 130.0,
+  "duration_s": 142.38,
+  "sample_rate": 48000,
+  "speech_speed": 1,
+  "pitch_change": 0,
+  "time_stretching": false,
+  "dropped_or_duplicated_source_samples": 0,
+  "edge_smoothing_ms": 2,
+  "normal_word_silence_s": 0.22,
+  "cuts": [
+    {
+      "part": "intro",
+      "after_word": "TODAY",
+      "source_sample": 24072,
+      "source_s": 0.5015,
+      "search_bounds": [
+        0.4413125,
+        0.5616875
+      ],
+      "boundary_rms_dbfs": -20.9373836517334,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 0.5015,
+      "output_pause_end_s": 0.7215
+    },
+    {
+      "part": "intro",
+      "after_word": "WE",
+      "source_sample": 33219,
+      "source_s": 0.6920625,
+      "search_bounds": [
+        0.6419166666666667,
+        0.7221666666666666
+      ],
+      "boundary_rms_dbfs": -22.176105499267578,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 0.9120625,
+      "output_pause_end_s": 1.1320625
+    },
+    {
+      "part": "intro",
+      "after_word": "ARE",
+      "source_sample": 41443,
+      "source_s": 0.8633958333333334,
+      "search_bounds": [
+        0.8023958333333333,
+        0.8826458333333334
+      ],
+      "boundary_rms_dbfs": -41.33855438232422,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 1.3033958333333333,
+      "output_pause_end_s": 1.5233958333333333
+    },
+    {
+      "part": "intro",
+      "after_word": "GOING",
+      "source_sample": 54159,
+      "source_s": 1.1283125,
+      "search_bounds": [
+        1.1033125,
+        1.1634791666666666
+      ],
+      "boundary_rms_dbfs": -37.5869026184082,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 1.7883125,
+      "output_pause_end_s": 2.0083125
+    },
+    {
+      "part": "intro",
+      "after_word": "TO",
+      "source_sample": 61143,
+      "source_s": 1.2738125,
+      "search_bounds": [
+        1.2437291666666668,
+        1.3239583333333333
+      ],
+      "boundary_rms_dbfs": -25.127866744995117,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 2.1538125,
+      "output_pause_end_s": 2.3738125
+    },
+    {
+      "part": "intro",
+      "after_word": "NAME",
+      "source_sample": 76549,
+      "source_s": 1.5947708333333332,
+      "search_bounds": [
+        1.544625,
+        1.6649791666666667
+      ],
+      "boundary_rms_dbfs": -22.046833038330078,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 2.694770833333333,
+      "output_pause_end_s": 2.9147708333333333
+    },
+    {
+      "part": "intro",
+      "after_word": "NUMBERS",
+      "source_sample": 131174,
+      "source_s": 2.7327916666666665,
+      "search_bounds": [
+        2.2667916666666668,
+        2.848520833333333
+      ],
+      "boundary_rms_dbfs": -58.256195068359375,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 72000,
+      "silence_s": 1.5,
+      "output_pause_start_s": 4.052791666666667,
+      "output_pause_end_s": 5.552791666666667
+    },
+    {
+      "part": "intro",
+      "after_word": "NUMBERS",
+      "source_sample": 159977,
+      "source_s": 3.3328541666666665,
+      "search_bounds": [
+        3.2898541666666667,
+        3.4503333333333335
+      ],
+      "boundary_rms_dbfs": -36.45454406738281,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 6.152854166666667,
+      "output_pause_end_s": 6.3728541666666665
+    },
+    {
+      "part": "intro",
+      "after_word": "ANSWER",
+      "source_sample": 179096,
+      "source_s": 3.7311666666666667,
+      "search_bounds": [
+        3.671,
+        3.7512291666666666
+      ],
+      "boundary_rms_dbfs": -25.32598876953125,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 6.771166666666667,
+      "output_pause_end_s": 6.9911666666666665
+    },
+    {
+      "part": "intro",
+      "after_word": "THE",
+      "source_sample": 184199,
+      "source_s": 3.8374791666666668,
+      "search_bounds": [
+        3.8314791666666665,
+        3.871583333333333
+      ],
+      "boundary_rms_dbfs": -50.90203094482422,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 7.097479166666667,
+      "output_pause_end_s": 7.317479166666667
+    },
+    {
+      "part": "intro",
+      "after_word": "QUESTION",
+      "source_sample": 218780,
+      "source_s": 4.557916666666666,
+      "search_bounds": [
+        4.312916666666666,
+        4.6138125
+      ],
+      "boundary_rms_dbfs": -54.2601432800293,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 8.037916666666666,
+      "output_pause_end_s": 8.257916666666667
+    },
+    {
+      "part": "intro",
+      "after_word": "HOW",
+      "source_sample": 229648,
+      "source_s": 4.7843333333333335,
+      "search_bounds": [
+        4.734166666666667,
+        4.814416666666666
+      ],
+      "boundary_rms_dbfs": -25.74518585205078,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 8.484333333333334,
+      "output_pause_end_s": 8.704333333333333
+    },
+    {
+      "part": "intro",
+      "after_word": "MANY",
+      "source_sample": 250000,
+      "source_s": 5.208333333333333,
+      "search_bounds": [
+        5.055125,
+        5.2958541666666665
+      ],
+      "boundary_rms_dbfs": -50.37934875488281,
+      "boundary_selection": "owner_confirmed_question_boundary",
+      "silence_samples": 86400,
+      "silence_s": 1.8,
+      "output_pause_start_s": 9.128333333333334,
+      "output_pause_end_s": 10.928333333333333
+    },
+    {
+      "part": "intro",
+      "after_word": "COUNT",
+      "source_sample": 267913,
+      "source_s": 5.581520833333333,
+      "search_bounds": [
+        5.516520833333334,
+        5.6168125
+      ],
+      "boundary_rms_dbfs": -50.3228759765625,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 11.301520833333333,
+      "output_pause_end_s": 11.521520833333334
+    },
+    {
+      "part": "intro",
+      "after_word": "THE",
+      "source_sample": 275331,
+      "source_s": 5.7360625,
+      "search_bounds": [
+        5.6970625,
+        5.757229166666667
+      ],
+      "boundary_rms_dbfs": -47.82342529296875,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 11.6760625,
+      "output_pause_end_s": 11.8960625
+    },
+    {
+      "part": "intro",
+      "after_word": "BALLS",
+      "source_sample": 293679,
+      "source_s": 6.1183125,
+      "search_bounds": [
+        6.078208333333333,
+        6.1785
+      ],
+      "boundary_rms_dbfs": -32.27287673950195,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 12.2783125,
+      "output_pause_end_s": 12.4983125
+    },
+    {
+      "part": "intro",
+      "after_word": "WITH",
+      "source_sample": 304271,
+      "source_s": 6.338979166666666,
+      "search_bounds": [
+        6.338979166666666,
+        6.419229166666667
+      ],
+      "boundary_rms_dbfs": -41.678016662597656,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 12.718979166666667,
+      "output_pause_end_s": 12.938979166666666
+    },
+    {
+      "part": "outro",
+      "after_word": "GREAT",
+      "source_sample": 5919094,
+      "source_s": 123.31445833333333,
+      "search_bounds": [
+        123.22445833333333,
+        123.34483333333333
+      ],
+      "boundary_rms_dbfs": -44.95928192138672,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 129.91445833333333,
+      "output_pause_end_s": 130.13445833333333
+    },
+    {
+      "part": "outro",
+      "after_word": "COUNTING",
+      "source_sample": 5957728,
+      "source_s": 124.11933333333333,
+      "search_bounds": [
+        123.82633333333334,
+        124.32789583333333
+      ],
+      "boundary_rms_dbfs": -41.471405029296875,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 91200,
+      "silence_s": 1.9,
+      "output_pause_start_s": 130.93933333333334,
+      "output_pause_end_s": 132.83933333333334
+    },
+    {
+      "part": "outro",
+      "after_word": "YOU",
+      "source_sample": 5975443,
+      "source_s": 124.48839583333333,
+      "search_bounds": [
+        124.42820833333333,
+        124.50845833333334
+      ],
+      "boundary_rms_dbfs": -17.317096710205078,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 133.20839583333333,
+      "output_pause_end_s": 133.42839583333333
+    },
+    {
+      "part": "outro",
+      "after_word": "CAN",
+      "source_sample": 5997600,
+      "source_s": 124.95,
+      "search_bounds": [
+        124.62883333333333,
+        124.70908333333334
+      ],
+      "boundary_rms_dbfs": -42.922271728515625,
+      "boundary_selection": "ctc_space_before_things_initial_fricative",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 133.89,
+      "output_pause_end_s": 134.11
+    },
+    {
+      "part": "outro",
+      "after_word": "COUNT",
+      "source_sample": 5999074,
+      "source_s": 124.98070833333334,
+      "search_bounds": [
+        124.90970833333333,
+        124.98995833333333
+      ],
+      "boundary_rms_dbfs": -46.87734603881836,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 134.14070833333332,
+      "output_pause_end_s": 134.36070833333332
+    },
+    {
+      "part": "outro",
+      "after_word": "THINGS",
+      "source_sample": 6013440,
+      "source_s": 125.28,
+      "search_bounds": [
+        125.19060416666666,
+        125.33104166666666
+      ],
+      "boundary_rms_dbfs": -18.120014190673828,
+      "boundary_selection": "after_final_fricative_before_around_vowel",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 134.66,
+      "output_pause_end_s": 134.88
+    },
+    {
+      "part": "outro",
+      "after_word": "AROUND",
+      "source_sample": 6031820,
+      "source_s": 125.66291666666666,
+      "search_bounds": [
+        125.61191666666667,
+        125.71222916666666
+      ],
+      "boundary_rms_dbfs": -35.16595458984375,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 135.26291666666665,
+      "output_pause_end_s": 135.48291666666665
+    },
+    {
+      "part": "outro",
+      "after_word": "YOU",
+      "source_sample": 6044234,
+      "source_s": 125.92154166666667,
+      "search_bounds": [
+        125.81254166666666,
+        126.17366666666666
+      ],
+      "boundary_rms_dbfs": -50.03247833251953,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 91200,
+      "silence_s": 1.9,
+      "output_pause_start_s": 135.74154166666668,
+      "output_pause_end_s": 137.64154166666665
+    },
+    {
+      "part": "outro",
+      "after_word": "SEE",
+      "source_sample": 6064040,
+      "source_s": 126.33416666666666,
+      "search_bounds": [
+        126.29404166666667,
+        126.35422916666667
+      ],
+      "boundary_rms_dbfs": -27.35927391052246,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 138.05416666666667,
+      "output_pause_end_s": 138.27416666666667
+    },
+    {
+      "part": "outro",
+      "after_word": "YOU",
+      "source_sample": 6071263,
+      "source_s": 126.48464583333333,
+      "search_bounds": [
+        126.43447916666666,
+        126.51472916666667
+      ],
+      "boundary_rms_dbfs": -18.003257751464844,
+      "boundary_selection": "ctc_space_center",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 138.42464583333333,
+      "output_pause_end_s": 138.64464583333333
+    },
+    {
+      "part": "outro",
+      "after_word": "NEXT",
+      "source_sample": 6083921,
+      "source_s": 126.74835416666667,
+      "search_bounds": [
+        126.71535416666667,
+        126.79560416666666
+      ],
+      "boundary_rms_dbfs": -48.3234748840332,
+      "boundary_selection": "quiet_valley",
+      "silence_samples": 10560,
+      "silence_s": 0.22,
+      "output_pause_start_s": 138.90835416666667,
+      "output_pause_end_s": 139.12835416666667
+    }
+  ],
+  "song_pcm_identical_verified": true,
+  "speech_pcm_identical_except_recorded_2ms_cut_edge_gains_verified": true,
+  "owner_approved": false,
+  "video_authorized": false
+}

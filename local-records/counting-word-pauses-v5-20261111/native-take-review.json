@@ -1,0 +1,7 @@
+{
+  "status": "held_internal_qa",
+  "issue": "Native take ASR flags repeated we and balls in intro. Do not publish as finished. Next step is clean silence insertion into original, word-correct source; no time stretching.",
+  "asr_file": "/home/anagrath/ai/outputs/ltx/je-counting-native-word-gaps-20261111/mac-whisper-large.json",
+  "owner_approved": false,
+  "video_authorized": false
+}
