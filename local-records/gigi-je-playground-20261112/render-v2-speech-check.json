@@ -1,0 +1,9 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/render-v2/video.mp4",
+  "model": "openai/whisper-small.en",
+  "expected": "Hi! I'm Gigi!",
+  "result": {
+    "text": " Hi! I'm Gigi!"
+  },
+  "note": "Automatic transcript only; does not verify voice quality or owner approval."
+}

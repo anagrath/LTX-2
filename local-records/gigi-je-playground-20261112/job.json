@@ -1,0 +1,11 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/render",
+  "image": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/reference.png",
+  "story_plan": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/plan.json",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 193,
+  "chunk_frames": 193,
+  "carry_frames": 0,
+  "seed": 112
+}

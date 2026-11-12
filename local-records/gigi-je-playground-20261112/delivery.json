@@ -1,0 +1,40 @@
+{
+  "status": "draft_for_owner_review",
+  "characters": {
+    "giraffe": "Gigi",
+    "elephant": "JE"
+  },
+  "requested_action": "Gigi arrives, introduces himself, and high-fives JE.",
+  "expected_dialogue": "Hi! I'm Gigi!",
+  "generation": "LTX-2.5 native joint video and audio",
+  "duration_seconds": 8.041666666666666,
+  "width": 1024,
+  "height": 576,
+  "seed": 113,
+  "source_giraffe": "/home/anagrath/Code/elschema/el-feet/client/images/avatars/baby/giraffe.png",
+  "source_JE": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Sunny Yard Reference.png",
+  "reference_creation": "Built-in imagegen using the two original character references",
+  "video_sha256": "fe8dafb95f684bcebebbd4f92fe0f68dbe5f99aee7c24044d6fc5543e4ab6b6d",
+  "reference_sha256": "538f4771f3b1381a97159da547bf3e34f5473629bda2bbded5791fc400c9c1a8",
+  "plan": {
+    "script": "Hi! I'm Gigi!",
+    "dialogue": [
+      "Hi! I'm Gigi!"
+    ],
+    "prompts": [
+      "A charming 3D animated preschool film, one steady wide shot in the sunny playground from the reference. JE is the gray baby elephant on the left, Gigi is the yellow baby giraffe with orange hair and blue eyes on the right. Both remain upright on their hind feet, keeping the exact character designs from the image. Gigi takes a little step toward JE, smiles at the viewer and says clearly in a cheerful young male voice: \"Hi! I'm Gigi!\" JE smiles silently. Then both turn to face each other. JE raises her near front foot HIGH above her head. Gigi raises his near front hoof to the same height. They bring the two raised front hooves together in a big celebratory HIGH-FIVE, touching above JE's head, then separate and lower them. Both laugh happily. A clear energetic overhead high-five, with a small hop and a soft clap at contact. Warm playful acting, consistent anatomy, whole bodies and Gigi's horns visible, stable camera and playground. Foreground voice, outdoor birds and soft footsteps."
+    ]
+  },
+  "job": {
+    "output_dir": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/render-v2",
+    "image": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/reference.png",
+    "story_plan": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/plan-v2.json",
+    "width": 1024,
+    "height": 576,
+    "num_frames": 193,
+    "chunk_frames": 193,
+    "carry_frames": 0,
+    "seed": 113
+  },
+  "review": "Take 1 contact low; Take 2 raises contact and adds celebratory motion. Frame contact sheets reviewed. Subjective voice and motion approval pending."
+}
