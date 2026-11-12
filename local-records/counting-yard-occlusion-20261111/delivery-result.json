@@ -1,0 +1,24 @@
+{
+  "status": "outdoor_revision_for_owner_review",
+  "file": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Baby JE - Counting to Five - Sunny Yard v3.mp4",
+  "sha256": "b08bcf95c252996c9f7d67e87a744c3dcf9ccc1cb519e8eba804a9fc8988526d",
+  "duration_s": 125,
+  "audio_source": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Counting - LTX Prep 2026-11-11/Baby JE - Counting to Five - Audio Master v1.m4a",
+  "audio_packets_identical": true,
+  "audio_regenerated": false,
+  "sfx_added": false,
+  "visuals": "Same outdoor footage and ball motion with foreground occlusion corrected",
+  "occlusion_report": "/home/anagrath/ai/outputs/ltx/je-counting-yard-occlusion-20261111/occlusion-report.json",
+  "reference_provenance": {
+    "tool": "Built-in image_gen via imagegen skill",
+    "source_reference": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Home Landscape Reference.png",
+    "generated_original": "/home/anagrath/.codex/generated_images/01a1cc94-b817-7cf0-903c-ce3d285131c0/exec-305ce28d-b16b-472f-b4bb-152fadcf96ac.png",
+    "saved_reference": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Sunny Yard Reference.png",
+    "sha256": "08f0483bd8da794baeb28389f7bc1216a0a3bde818667bbe324b2ce222afbe83",
+    "request": "Preserve exact baby elephant identity; replace room and board with sunny backyard playground; standing full-body ready to skip; leave open lawn for physical counting balls; no text, board or other characters.",
+    "shown_in_chat": true,
+    "exact_prompt_file": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/reference-prompt.txt"
+  },
+  "owner_review": "pending",
+  "opened_on_mac_at_s": 22
+}

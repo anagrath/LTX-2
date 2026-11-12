@@ -1,0 +1,7 @@
+{
+  "frame": 581,
+  "time_s": 24.208333333333332,
+  "foreground_core_ball_alpha_zero": true,
+  "unmasked_rgba_pixels_identical": true,
+  "verification": "Decoded both actual QTRLE overlay files and checked the strongest crossing."
+}

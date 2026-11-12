@@ -1,0 +1,134 @@
+{
+  "status": "completed",
+  "method": "Lawn chroma separation, left-connected foreground components, filled interior and half-pixel soft edge; applied to original source scenes before compositing.",
+  "frames": 3000,
+  "fps": 24,
+  "affected_frames": 197,
+  "largest_occlusions": [
+    {
+      "frame": 581,
+      "time_s": 24.2083,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 582,
+      "time_s": 24.25,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 583,
+      "time_s": 24.2917,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 584,
+      "time_s": 24.3333,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 585,
+      "time_s": 24.375,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 586,
+      "time_s": 24.4167,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 587,
+      "time_s": 24.4583,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 588,
+      "time_s": 24.5,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 589,
+      "time_s": 24.5417,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 590,
+      "time_s": 24.5833,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 591,
+      "time_s": 24.625,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 592,
+      "time_s": 24.6667,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 593,
+      "time_s": 24.7083,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 594,
+      "time_s": 24.75,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 5014
+    },
+    {
+      "frame": 580,
+      "time_s": 24.1667,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 4686
+    },
+    {
+      "frame": 579,
+      "time_s": 24.125,
+      "scene": 1,
+      "solid_ball_pixels_occluded": 3561
+    },
+    {
+      "frame": 2069,
+      "time_s": 86.2083,
+      "scene": 3,
+      "solid_ball_pixels_occluded": 3373
+    },
+    {
+      "frame": 2068,
+      "time_s": 86.1667,
+      "scene": 3,
+      "solid_ball_pixels_occluded": 3324
+    },
+    {
+      "frame": 2057,
+      "time_s": 85.7083,
+      "scene": 3,
+      "solid_ball_pixels_occluded": 3076
+    },
+    {
+      "frame": 2067,
+      "time_s": 86.125,
+      "scene": 3,
+      "solid_ball_pixels_occluded": 3073
+    }
+  ],
+  "source_overlay_sha256": "b73f06e58556011b4021f5cce53b326a7f56966b141223c83497f0098149c906",
+  "corrected_overlay": "/home/anagrath/ai/outputs/ltx/je-counting-yard-occlusion-20261111/ground-balls-occluded.mov",
+  "corrected_overlay_sha256": "9ee3f5705c8c79bda0dbbf2bed6a2dc1b82c2c76cdc2a420b438a4a3cd97005d",
+  "wall_s": 45.08068283391185,
+  "validation": "Every frame checked: foreground core alpha=0 and pixels outside the matte retain original alpha."
+}
