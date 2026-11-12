@@ -1,0 +1,87 @@
+{
+  "status": "draft_for_owner_review",
+  "characters": [
+    "JE",
+    "Gigi",
+    "Kai"
+  ],
+  "owner_selected_name": "Kai the Koala",
+  "request": "Three-character playground test; Kai holds and nibbles eucalyptus.",
+  "expected_dialogue": "G'day! I'm Kai!",
+  "voice_direction": "Gentle natural Australian male cartoon voice; audition only, owner review pending.",
+  "generation": "LTX-2.5 native joint video and audio",
+  "duration_s": 10.041666666666666,
+  "source_koala": "/home/anagrath/Code/elschema/el-feet/client/images/avatars/baby/koala.png",
+  "source_JE_Gigi": "/home/anagrath/ai/outputs/ltx/gigi-je-playground-20261112/reference.png",
+  "image_generation": "Built-in imagegen with koala avatar and JE/Gigi playground reference",
+  "plan": {
+    "script": "G'day! I'm Kai!",
+    "dialogue": [
+      "G'day! I'm Kai!"
+    ],
+    "prompts": [
+      "A polished 3D animated preschool film in a sunny grassy playground, one continuous steady medium-wide full-body shot. Exactly three baby animal friends remain clearly visible for the whole shot: JE the small gray elephant with blue eyes and pink ears on the left, Gigi the taller yellow giraffe with orange patches and swept orange hair in the middle, and Kai the fluffy gray koala with brown eyes, big round ears, dark oval nose and white chest on the right. Preserve the three reference character designs, proportions, relative heights and separate positions. Kai holds one eucalyptus sprig with long narrow green leaves in his right paw. Kai makes a tiny excited step forward, smiles at the viewer, and says warmly in a gentle natural Australian male cartoon voice with clear ordinary English pronunciation: \"G'day! I'm Kai!\" He pauses briefly between the greeting and his name. Only Kai speaks. JE and Gigi turn their heads toward Kai and smile silently, with small natural blinks and ear movements. After finishing his introduction, Kai raises the eucalyptus sprig from his chest to his mouth, takes one small visible nibble from the tip of one leaf, chews contentedly with his mouth closed, and lowers the same sprig slightly while smiling. The sprig stays held in Kai's right paw throughout. JE and Gigi watch with amused affectionate expressions. Subtle leaf rustle, soft outdoor birds and clear foreground speech. Calm playful acting, steady camera, entire giraffe head and all three bodies remain in frame, consistent soft 3D materials and warm sunlight, stable background fence and distant slide."
+    ]
+  },
+  "job": {
+    "output_dir": "/home/anagrath/ai/outputs/ltx/kai-je-gigi-playground-20261112/render",
+    "image": "/home/anagrath/ai/outputs/ltx/kai-je-gigi-playground-20261112/reference.png",
+    "story_plan": "/home/anagrath/ai/outputs/ltx/kai-je-gigi-playground-20261112/plan.json",
+    "width": 1024,
+    "height": 576,
+    "num_frames": 241,
+    "chunk_frames": 241,
+    "carry_frames": 0,
+    "seed": 114
+  },
+  "result": {
+    "status": "completed",
+    "native_audio": true,
+    "external_tts": false,
+    "dub_it_loaded": false,
+    "audio_reference_used": false,
+    "loras": [],
+    "target_frames": 241,
+    "image": "/home/anagrath/ai/outputs/ltx/kai-je-gigi-playground-20261112/reference.png",
+    "width": 1024,
+    "height": 576,
+    "seed": 114,
+    "glm_state": {
+      "draft_loaded": false,
+      "draft_switch_supported": true,
+      "draft_p_min": 0.8999999761581421,
+      "draft_n_max": 7,
+      "success": true,
+      "worker_running": false,
+      "worker_pid": null,
+      "coordinator_pid": 1699545,
+      "endpoint": "127.0.0.1:50053"
+    },
+    "sampler": "official LTX-2.5 Euler ancestral",
+    "optimizations": {
+      "single_encoder_lifetime": true,
+      "persistent_streaming_transformer": true,
+      "compile": true,
+      "cuda_graphs": false,
+      "progressive_encode": true,
+      "completed_audio_device": "cpu",
+      "decoder_mode": "chunked_compile",
+      "auxiliary_residency": true
+    },
+    "story_plan": {
+      "script": "G'day! I'm Kai!",
+      "dialogue": [
+        "G'day! I'm Kai!"
+      ],
+      "prompts": [
+        "A polished 3D animated preschool film in a sunny grassy playground, one continuous steady medium-wide full-body shot. Exactly three baby animal friends remain clearly visible for the whole shot: JE the small gray elephant with blue eyes and pink ears on the left, Gigi the taller yellow giraffe with orange patches and swept orange hair in the middle, and Kai the fluffy gray koala with brown eyes, big round ears, dark oval nose and white chest on the right. Preserve the three reference character designs, proportions, relative heights and separate positions. Kai holds one eucalyptus sprig with long narrow green leaves in his right paw. Kai makes a tiny excited step forward, smiles at the viewer, and says warmly in a gentle natural Australian male cartoon voice with clear ordinary English pronunciation: \"G'day! I'm Kai!\" He pauses briefly between the greeting and his name. Only Kai speaks. JE and Gigi turn their heads toward Kai and smile silently, with small natural blinks and ear movements. After finishing his introduction, Kai raises the eucalyptus sprig from his chest to his mouth, takes one small visible nibble from the tip of one leaf, chews contentedly with his mouth closed, and lowers the same sprig slightly while smiling. The sprig stays held in Kai's right paw throughout. JE and Gigi watch with amused affectionate expressions. Subtle leaf rustle, soft outdoor birds and clear foreground speech. Calm playful acting, steady camera, entire giraffe head and all three bodies remain in frame, consistent soft 3D materials and warm sunlight, stable background fence and distant slide."
+      ]
+    },
+    "wall_s": 50.913,
+    "peak_allocated_bytes": 12699906048,
+    "peak_reserved_bytes": 13786677248,
+    "peak_process_rss_kib": 106390416
+  },
+  "sha256": "6e7fc757e6bc6c174091d4ae6fc0ccbf8d11505b9d6ed368bc44ec5abd76db26",
+  "review": "Half-second frame samples show three distinct characters; sprig remains with Kai and lifts to his mouth. Subjective accent, audio and motion approval pending."
+}

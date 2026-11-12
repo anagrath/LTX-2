@@ -1,0 +1,9 @@
+{
+  "source": "/home/anagrath/ai/outputs/ltx/kai-je-gigi-playground-20261112/render/video.mp4",
+  "model": "openai/whisper-small.en",
+  "expected": "G'day! I'm Kai!",
+  "result": {
+    "text": " Gudae! I'm Kai!"
+  },
+  "note": "Automatic transcript only; does not verify voice quality or owner approval."
+}
