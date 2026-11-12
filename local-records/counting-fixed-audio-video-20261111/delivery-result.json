@@ -1,0 +1,13 @@
+{
+  "status": "first_cut_for_owner_review",
+  "file": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Baby JE - Counting to Five - LTX First Cut v1.mp4",
+  "sha256": "97f695a7484b7eda1c935decb89f13ee39cc67f013999a612dc4f8569e2d7a54",
+  "duration_s": 125,
+  "graphics": "Exact quantities and count highlights on fixed board; no lettering",
+  "audio_source": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Counting - LTX Prep 2026-11-11/Baby JE - Counting to Five - Audio Master v1.m4a",
+  "audio_packets_identical": true,
+  "audio_regenerated": false,
+  "sfx_added": false,
+  "owner_review": "pending",
+  "opened_on_mac": true
+}

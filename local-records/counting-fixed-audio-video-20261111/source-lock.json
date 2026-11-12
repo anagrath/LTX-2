@@ -1,0 +1,16 @@
+{
+  "audio": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Counting - LTX Prep 2026-11-11/Baby JE - Counting to Five - Audio Master v1.wav",
+  "audio_sha256": "75bfb300646ed398e1399c21f6bdc660dee3c9e710adaa4b369b1bf255448e72",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Home Landscape Reference.png",
+  "image_sha256": "d71dc4eee702c327edd371233b75d282208e6d87cfac932e756d832241f2bcd4",
+  "owner_direction": "Use LTX to make the video; effects can be added afterward. Existing approved audio is fixed.",
+  "defaults": "landscape home scene, exact controlled counting objects, 100-step SFX default retained separately",
+  "ltx_source_revision": "405dd0ddfd348a46c45f827535d6d46f00c8eff6",
+  "worker_queue": "/home/anagrath/ai/experiments/ltx-setup-20261102/refined-standing-41/queue",
+  "worker_settings": {
+    "compile": true,
+    "decoder_mode": "chunked_compile",
+    "prepared_weights_cache_gib": 32
+  },
+  "render_job_id": "01794447521069852773-7615849c11e64db98a9317b7bef3b42b"
+}

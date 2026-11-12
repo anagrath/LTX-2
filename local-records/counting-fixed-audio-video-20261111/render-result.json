@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Counting - LTX Prep 2026-11-11/Baby JE - Counting to Five - Audio Master v1.wav",
+  "audio_sha256": "75bfb300646ed398e1399c21f6bdc660dee3c9e710adaa4b369b1bf255448e72",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Home Landscape Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 3001,
+  "fps": 24,
+  "seed": 74,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 659.7310106540099,
+  "peak_allocated_bytes": 18152679936,
+  "peak_reserved_bytes": 19964887040
+}

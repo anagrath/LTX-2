@@ -1,0 +1,79 @@
+[
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 0,
+    "prev_video_carry_frames": 0,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 288,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 576,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 864,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 1152,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 1440,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 1728,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 2016,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 2304,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 313,
+    "start_pixel_frame": 2592,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 25,
+    "next_video_blend_frames": 25
+  },
+  {
+    "pixel_frames": 121,
+    "start_pixel_frame": 2880,
+    "prev_video_carry_frames": 25,
+    "next_video_carry_frames": 0,
+    "next_video_blend_frames": 0
+  }
+]

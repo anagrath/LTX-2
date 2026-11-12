@@ -1,0 +1,16 @@
+{
+  "status": "Not mixed; place effects after owner visual review",
+  "available_ball": "/mnt/mongo-raid/shared/Audio/Sound Effects/MOSS v2 Review 2026-11-11/Bouncy Rubber Ball - MOSS v2 - 200 Steps.wav",
+  "suggestions": [
+    {
+      "time_s": 18.5,
+      "effect": "Short rubber ball impact aligned to first visible bounce",
+      "note": "Use a suitable impact from the generated clip; avoid covering the counted word."
+    },
+    {
+      "time_s": 122.8,
+      "effect": "Children laughter tail",
+      "note": "Place after final spoken farewell, subject to exact dry outro endpoint and owner choice."
+    }
+  ]
+}
