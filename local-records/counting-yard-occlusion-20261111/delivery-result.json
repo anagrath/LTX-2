@@ -20,5 +20,6 @@
     "exact_prompt_file": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/reference-prompt.txt"
   },
   "owner_review": "pending",
-  "opened_on_mac_at_s": 22
+  "opened_on_mac": true,
+  "seek_to_22s_verified": false
 }
