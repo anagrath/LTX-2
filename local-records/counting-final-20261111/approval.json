@@ -1,0 +1,19 @@
+{
+  "status": "owner_approved_finished",
+  "draft": false,
+  "title": "Baby JE - Counting to Five",
+  "approved_at_utc": "2026-11-12T03:35:53.344098+00:00",
+  "approval_message": "Mark that as a final we did it,",
+  "approved_source": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Baby JE - Counting to Five - Playground Scene Cuts v4.mp4",
+  "final_file": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Baby JE - Counting to Five - Final.mp4",
+  "sha256": "a510dc284caca2e6136d1fca161ad5575116898e9bfa4620224652a491de9f19",
+  "byte_identical_to_approved_v4": true,
+  "duration_s": 125,
+  "frames": 3000,
+  "width": 1024,
+  "height": 576,
+  "fps": 24,
+  "audio": "Approved original soundtrack unchanged",
+  "new_sfx_added": false,
+  "publication": "Saved as approved final on local shared storage"
+}
