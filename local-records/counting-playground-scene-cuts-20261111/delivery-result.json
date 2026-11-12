@@ -1,0 +1,86 @@
+{
+  "status": "owner_review_pending",
+  "file": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Baby JE - Counting to Five - Playground Scene Cuts v4.mp4",
+  "sha256": "a510dc284caca2e6136d1fca161ad5575116898e9bfa4620224652a491de9f19",
+  "duration_s": 125,
+  "frames": 3000,
+  "audio_packets_identical": true,
+  "audio_regenerated": false,
+  "new_sfx_added": false,
+  "edit_plan": {
+    "fps": 24,
+    "duration_s": 125,
+    "audio_policy": "Keep complete approved master unchanged; copy AAC packets into final cut.",
+    "scene_choice": "Different playground spots; proceeding with the first offered option while optional preference is pending.",
+    "segments": [
+      {
+        "id": "intro",
+        "start": 0,
+        "end": 240,
+        "reuse_scene": 1,
+        "reuse_start": 0,
+        "reference": "original-yard"
+      },
+      {
+        "id": "one",
+        "start": 240,
+        "end": 516,
+        "native_frames": 281,
+        "chunk_frames": 281,
+        "carry_frames": 0,
+        "reference": "original-yard"
+      },
+      {
+        "id": "two",
+        "start": 516,
+        "end": 874,
+        "native_frames": 361,
+        "chunk_frames": 361,
+        "carry_frames": 0,
+        "reference": "two-slide"
+      },
+      {
+        "id": "three-and-spread",
+        "start": 874,
+        "end": 1439,
+        "native_frames": 569,
+        "chunk_frames": 313,
+        "carry_frames": 25,
+        "reference": "three-tree"
+      },
+      {
+        "id": "four",
+        "start": 1439,
+        "end": 1749,
+        "native_frames": 313,
+        "chunk_frames": 313,
+        "carry_frames": 0,
+        "reference": "four-garden"
+      },
+      {
+        "id": "five",
+        "start": 1749,
+        "end": 2160,
+        "native_frames": 417,
+        "chunk_frames": 417,
+        "carry_frames": 0,
+        "reference": "five-lawn"
+      },
+      {
+        "id": "chorus-and-outro",
+        "start": 2160,
+        "end": 3000,
+        "reuse_scene": 4,
+        "reuse_start": 0,
+        "reference": "original-yard"
+      }
+    ],
+    "rules": [
+      "Cut between quantity sections, not between individual count words.",
+      "Keep the three-ball quantity demonstration and spreading bridge together in one location.",
+      "Use short wide lateral action, preserve some playful hopping, avoid advances toward the lens.",
+      "Apply foreground occlusion even when JE is entirely inside the graphics crop; no left-edge dependency."
+    ]
+  },
+  "opened_on_mac": true
+}

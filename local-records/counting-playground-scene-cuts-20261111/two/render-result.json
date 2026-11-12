@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/two/fixed-source.wav",
+  "audio_sha256": "d77aa03eda3db4761805b866496d8d3553405a96ecf15307835ebfb6fd43532f",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Two - Slide Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 361,
+  "fps": 24,
+  "seed": 92,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 77.37639846280217,
+  "peak_allocated_bytes": 12627407872,
+  "peak_reserved_bytes": 13706985472
+}

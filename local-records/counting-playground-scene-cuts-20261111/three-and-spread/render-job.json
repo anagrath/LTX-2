@@ -1,0 +1,12 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/three-and-spread/render",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Three - Tree Reference.png",
+  "story_plan": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/three-and-spread/visual-plan.json",
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/three-and-spread/fixed-source.wav",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 569,
+  "chunk_frames": 313,
+  "carry_frames": 25,
+  "seed": 93
+}

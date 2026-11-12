@@ -1,0 +1,12 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/five/render",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Five - Lawn Reference.png",
+  "story_plan": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/five/visual-plan.json",
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/five/fixed-source.wav",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 417,
+  "chunk_frames": 417,
+  "carry_frames": 0,
+  "seed": 95
+}

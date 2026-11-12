@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/five/fixed-source.wav",
+  "audio_sha256": "686b542128aabcf658a265821c7b733db55220cb8835feb5b1d0da6568cccff7",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Five - Lawn Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 417,
+  "fps": 24,
+  "seed": 95,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 86.24166377005167,
+  "peak_allocated_bytes": 13817810432,
+  "peak_reserved_bytes": 14820573184
+}

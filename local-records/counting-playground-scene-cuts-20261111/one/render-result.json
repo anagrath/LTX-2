@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/one/fixed-source.wav",
+  "audio_sha256": "0a89558fb9becdf5a7c4513fd6c9e92c09f3a7452a1dd1b04a8733df25000ca6",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Sunny Yard Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 281,
+  "fps": 24,
+  "seed": 91,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 59.50221561291255,
+  "peak_allocated_bytes": 12413098496,
+  "peak_reserved_bytes": 15615393792
+}

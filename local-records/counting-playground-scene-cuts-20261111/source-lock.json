@@ -1,0 +1,13 @@
+{
+  "audio": "/mnt/mongo-raid/shared/Videos/JE/YouTube/Audio/Counting - LTX Prep 2026-11-11/Baby JE - Counting to Five - Audio Master v1.wav",
+  "sha256": "75bfb300646ed398e1399c21f6bdc660dee3c9e710adaa4b369b1bf255448e72",
+  "audio_regenerated": false,
+  "reference_sha256": {
+    "original-yard": "08f0483bd8da794baeb28389f7bc1216a0a3bde818667bbe324b2ce222afbe83",
+    "two-slide": "6a55498b32acfa0ea32bebc95d26921cca828c0a49603eec7f727c38360ebb81",
+    "three-tree": "ff028fc6f7b093060baa97b6635428691c8e98e7d304df51df9d268077b62950",
+    "four-garden": "6628ae0784cac0f3d098fd2d3f54401f9044bcba4266d3a334311e47cf56dbaa",
+    "five-lawn": "7bd7171a80d88ddb628474f879f270cedfdcd44fb0e17d48355397bdcf30203a"
+  },
+  "ltx_source_revision": "d41cd2d"
+}

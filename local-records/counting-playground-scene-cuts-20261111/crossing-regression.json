@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "frames_checked": 48,
+  "range_s": [
+    24,
+    26
+  ],
+  "regression": "Foreground components entirely inside the crop must remain protected; touching the crop edge is not required.",
+  "dropout_frames_fixed": [
+    {
+      "frame": 595,
+      "time_s": 24.791666666666668,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 596,
+      "time_s": 24.833333333333332,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 597,
+      "time_s": 24.875,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 598,
+      "time_s": 24.916666666666668,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 599,
+      "time_s": 24.958333333333332,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 600,
+      "time_s": 25.0,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 601,
+      "time_s": 25.041666666666668,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 602,
+      "time_s": 25.083333333333332,
+      "previously_exposed_foreground_ball_pixels": 5014
+    },
+    {
+      "frame": 603,
+      "time_s": 25.125,
+      "previously_exposed_foreground_ball_pixels": 4639
+    },
+    {
+      "frame": 604,
+      "time_s": 25.166666666666668,
+      "previously_exposed_foreground_ball_pixels": 3979
+    },
+    {
+      "frame": 605,
+      "time_s": 25.208333333333332,
+      "previously_exposed_foreground_ball_pixels": 3355
+    },
+    {
+      "frame": 606,
+      "time_s": 25.25,
+      "previously_exposed_foreground_ball_pixels": 2654
+    },
+    {
+      "frame": 607,
+      "time_s": 25.291666666666668,
+      "previously_exposed_foreground_ball_pixels": 2392
+    },
+    {
+      "frame": 608,
+      "time_s": 25.333333333333332,
+      "previously_exposed_foreground_ball_pixels": 1315
+    },
+    {
+      "frame": 609,
+      "time_s": 25.375,
+      "previously_exposed_foreground_ball_pixels": 129
+    },
+    {
+      "frame": 610,
+      "time_s": 25.416666666666668,
+      "previously_exposed_foreground_ball_pixels": 35
+    },
+    {
+      "frame": 612,
+      "time_s": 25.5,
+      "previously_exposed_foreground_ball_pixels": 58
+    },
+    {
+      "frame": 613,
+      "time_s": 25.541666666666668,
+      "previously_exposed_foreground_ball_pixels": 971
+    },
+    {
+      "frame": 614,
+      "time_s": 25.583333333333332,
+      "previously_exposed_foreground_ball_pixels": 948
+    }
+  ]
+}

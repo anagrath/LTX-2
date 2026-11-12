@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/three-and-spread/fixed-source.wav",
+  "audio_sha256": "bba1f73408a71985915380e3beb5c1bcc2b39359d076d093f398231badccec74",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Three - Tree Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 569,
+  "fps": 24,
+  "seed": 93,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 116.73103972803801,
+  "peak_allocated_bytes": 14173273088,
+  "peak_reserved_bytes": 15384707072
+}

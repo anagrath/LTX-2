@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/four/fixed-source.wav",
+  "audio_sha256": "eb49c2c390a9aff3243b2c44e479bd11fbf4451a4090ef8121c628c9921c85cd",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Four - Garden Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 313,
+  "fps": 24,
+  "seed": 94,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 64.98200751305558,
+  "peak_allocated_bytes": 13270694912,
+  "peak_reserved_bytes": 15405678592
+}

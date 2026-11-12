@@ -1,0 +1,12 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/two/render",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Count Two - Slide Reference.png",
+  "story_plan": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/two/visual-plan.json",
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-scene-cuts-20261111/two/fixed-source.wav",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 361,
+  "chunk_frames": 361,
+  "carry_frames": 0,
+  "seed": 92
+}

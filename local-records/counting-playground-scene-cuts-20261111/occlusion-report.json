@@ -1,0 +1,191 @@
+{
+  "frames": 3000,
+  "affected_frames": 245,
+  "method": "All qualifying foreground components inside the lawn graphics crop, including components that touch no edge; filled interiors and half-pixel soft edge.",
+  "wall_s": 37.37676607421599,
+  "largest_occlusions": [
+    {
+      "frame": 1748,
+      "time_s": 72.83333333333333,
+      "shot": "four",
+      "pixels_occluded": 4100
+    },
+    {
+      "frame": 1747,
+      "time_s": 72.79166666666667,
+      "shot": "four",
+      "pixels_occluded": 4008
+    },
+    {
+      "frame": 1746,
+      "time_s": 72.75,
+      "shot": "four",
+      "pixels_occluded": 3870
+    },
+    {
+      "frame": 1745,
+      "time_s": 72.70833333333333,
+      "shot": "four",
+      "pixels_occluded": 3604
+    },
+    {
+      "frame": 1744,
+      "time_s": 72.66666666666667,
+      "shot": "four",
+      "pixels_occluded": 3288
+    },
+    {
+      "frame": 1732,
+      "time_s": 72.16666666666667,
+      "shot": "four",
+      "pixels_occluded": 3019
+    },
+    {
+      "frame": 1733,
+      "time_s": 72.20833333333333,
+      "shot": "four",
+      "pixels_occluded": 2983
+    },
+    {
+      "frame": 1743,
+      "time_s": 72.625,
+      "shot": "four",
+      "pixels_occluded": 2975
+    },
+    {
+      "frame": 1734,
+      "time_s": 72.25,
+      "shot": "four",
+      "pixels_occluded": 2698
+    },
+    {
+      "frame": 1742,
+      "time_s": 72.58333333333333,
+      "shot": "four",
+      "pixels_occluded": 2682
+    },
+    {
+      "frame": 1731,
+      "time_s": 72.125,
+      "shot": "four",
+      "pixels_occluded": 2617
+    },
+    {
+      "frame": 1729,
+      "time_s": 72.04166666666667,
+      "shot": "four",
+      "pixels_occluded": 2507
+    },
+    {
+      "frame": 1730,
+      "time_s": 72.08333333333333,
+      "shot": "four",
+      "pixels_occluded": 2507
+    },
+    {
+      "frame": 1728,
+      "time_s": 72.0,
+      "shot": "four",
+      "pixels_occluded": 2367
+    },
+    {
+      "frame": 1735,
+      "time_s": 72.29166666666667,
+      "shot": "four",
+      "pixels_occluded": 2331
+    },
+    {
+      "frame": 1741,
+      "time_s": 72.54166666666667,
+      "shot": "four",
+      "pixels_occluded": 2289
+    },
+    {
+      "frame": 1740,
+      "time_s": 72.5,
+      "shot": "four",
+      "pixels_occluded": 1983
+    },
+    {
+      "frame": 1727,
+      "time_s": 71.95833333333333,
+      "shot": "four",
+      "pixels_occluded": 1937
+    },
+    {
+      "frame": 1736,
+      "time_s": 72.33333333333333,
+      "shot": "four",
+      "pixels_occluded": 1934
+    },
+    {
+      "frame": 1739,
+      "time_s": 72.45833333333333,
+      "shot": "four",
+      "pixels_occluded": 1794
+    },
+    {
+      "frame": 1737,
+      "time_s": 72.375,
+      "shot": "four",
+      "pixels_occluded": 1764
+    },
+    {
+      "frame": 1738,
+      "time_s": 72.41666666666667,
+      "shot": "four",
+      "pixels_occluded": 1722
+    },
+    {
+      "frame": 1726,
+      "time_s": 71.91666666666667,
+      "shot": "four",
+      "pixels_occluded": 1483
+    },
+    {
+      "frame": 1725,
+      "time_s": 71.875,
+      "shot": "four",
+      "pixels_occluded": 1032
+    },
+    {
+      "frame": 1724,
+      "time_s": 71.83333333333333,
+      "shot": "four",
+      "pixels_occluded": 715
+    },
+    {
+      "frame": 1723,
+      "time_s": 71.79166666666667,
+      "shot": "four",
+      "pixels_occluded": 417
+    },
+    {
+      "frame": 1722,
+      "time_s": 71.75,
+      "shot": "four",
+      "pixels_occluded": 234
+    },
+    {
+      "frame": 1328,
+      "time_s": 55.333333333333336,
+      "shot": "three-and-spread",
+      "pixels_occluded": 151
+    },
+    {
+      "frame": 1322,
+      "time_s": 55.083333333333336,
+      "shot": "three-and-spread",
+      "pixels_occluded": 147
+    },
+    {
+      "frame": 1324,
+      "time_s": 55.166666666666664,
+      "shot": "three-and-spread",
+      "pixels_occluded": 146
+    }
+  ],
+  "foreground_core_alpha_zero_all_frames": true,
+  "unmasked_alpha_unchanged_all_frames": true,
+  "sha256": "447f0e79b79e921362673192f7e5a34993b61cc91c59330628063f872b75ed4a"
+}
