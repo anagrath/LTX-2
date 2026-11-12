@@ -1,0 +1,7 @@
+Reviewed 24 sampled frames across opening, all verses, bridge and outro.
+No generated captions or lettering visible in these samples.
+LTX changed camera framing despite the locked-camera request; board enlarges
+and character framing tightens later. Graphics use the common visible board area.
+Sampling does not prove absence of all artifacts between sampled frames.
+Lip synchronization and performance quality await owner review.
+Review sheet timestamps are review annotations only, not burned into delivery.
