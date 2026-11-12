@@ -1,0 +1,46 @@
+[
+  {
+    "scene": {
+      "name": "Welcome and counting one/two",
+      "start_frame": 0,
+      "end_frame": 864,
+      "native_frames": 865
+    },
+    "job": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-1/render-job.json",
+    "audio_sha256": "1ddbae03f16129e56131199095a73653f29e65b531e6621967150684a8839b1d",
+    "source_pcm_identical": true
+  },
+  {
+    "scene": {
+      "name": "Three and spreading the same three",
+      "start_frame": 864,
+      "end_frame": 1440,
+      "native_frames": 577
+    },
+    "job": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-2/render-job.json",
+    "audio_sha256": "651773b77c83774452a3ea56e0008c20c0ca9617f34f64d49f7576b37c6afe09",
+    "source_pcm_identical": true
+  },
+  {
+    "scene": {
+      "name": "Four and five with playful skipping",
+      "start_frame": 1440,
+      "end_frame": 2160,
+      "native_frames": 721
+    },
+    "job": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-3/render-job.json",
+    "audio_sha256": "63bd6d508417e51f3dc89403854ab25ae65f7ef8d665d0300f7579c76927c0d2",
+    "source_pcm_identical": true
+  },
+  {
+    "scene": {
+      "name": "Final chorus and farewell",
+      "start_frame": 2160,
+      "end_frame": 3000,
+      "native_frames": 841
+    },
+    "job": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-4/render-job.json",
+    "audio_sha256": "e88930022488208b12869c6e0e51597faa629b7e0c70e927412b0c399caf12e6",
+    "source_pcm_identical": true
+  }
+]

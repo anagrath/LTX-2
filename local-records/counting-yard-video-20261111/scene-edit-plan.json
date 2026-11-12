@@ -1,0 +1,32 @@
+{
+  "fps": 24,
+  "audio_policy": "Unchanged approved 125-second master; copy original AAC packets at final mux.",
+  "scenes": [
+    {
+      "name": "Welcome and counting one/two",
+      "start_frame": 0,
+      "end_frame": 864,
+      "native_frames": 865
+    },
+    {
+      "name": "Three and spreading the same three",
+      "start_frame": 864,
+      "end_frame": 1440,
+      "native_frames": 577
+    },
+    {
+      "name": "Four and five with playful skipping",
+      "start_frame": 1440,
+      "end_frame": 2160,
+      "native_frames": 721
+    },
+    {
+      "name": "Final chorus and farewell",
+      "start_frame": 2160,
+      "end_frame": 3000,
+      "native_frames": 841
+    }
+  ],
+  "edit_note": "Fresh image-conditioned scenes reset wide framing to avoid the prior long-take push-in; each extra native tail frame is discarded without audio retiming.",
+  "sfx": "Separate later mix; no SFX added to this picture revision."
+}

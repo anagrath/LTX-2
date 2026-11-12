@@ -1,0 +1,12 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-3/render",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Sunny Yard Reference.png",
+  "story_plan": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-3/visual-plan.json",
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-3/fixed-source.wav",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 721,
+  "chunk_frames": 313,
+  "carry_frames": 25,
+  "seed": 77
+}

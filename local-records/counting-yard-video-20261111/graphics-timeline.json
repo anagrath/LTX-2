@@ -1,0 +1,218 @@
+{
+  "duration_s": 125,
+  "fps": 24,
+  "sections": [
+    {
+      "start_s": 0,
+      "end_s": 10,
+      "quantity": 5,
+      "section": "Intro"
+    },
+    {
+      "start_s": 10,
+      "end_s": 21.52,
+      "quantity": 1,
+      "section": "One"
+    },
+    {
+      "start_s": 21.52,
+      "end_s": 36.4,
+      "quantity": 2,
+      "section": "Two"
+    },
+    {
+      "start_s": 36.4,
+      "end_s": 50.74,
+      "quantity": 3,
+      "section": "Three"
+    },
+    {
+      "start_s": 50.74,
+      "end_s": 59.94,
+      "quantity": 3,
+      "section": "Spread the same three"
+    },
+    {
+      "start_s": 59.94,
+      "end_s": 72.86,
+      "quantity": 4,
+      "section": "Four"
+    },
+    {
+      "start_s": 72.86,
+      "end_s": 89.98,
+      "quantity": 5,
+      "section": "Five"
+    },
+    {
+      "start_s": 89.98,
+      "end_s": 115,
+      "quantity": 5,
+      "section": "Final chorus"
+    },
+    {
+      "start_s": 115,
+      "end_s": 125,
+      "quantity": 5,
+      "section": "Outro"
+    }
+  ],
+  "counts": [
+    {
+      "time_s": 18.3,
+      "ball": 1,
+      "source_word": "One!",
+      "source_segment": 2
+    },
+    {
+      "time_s": 31.0,
+      "ball": 1,
+      "source_word": "One!",
+      "source_segment": 5
+    },
+    {
+      "time_s": 31.88,
+      "ball": 2,
+      "source_word": "Two!",
+      "source_segment": 5
+    },
+    {
+      "time_s": 44.78,
+      "ball": 1,
+      "source_word": "One,",
+      "source_segment": 7
+    },
+    {
+      "time_s": 45.62,
+      "ball": 2,
+      "source_word": "two,",
+      "source_segment": 7
+    },
+    {
+      "time_s": 46.12,
+      "ball": 3,
+      "source_word": "three,",
+      "source_segment": 7
+    },
+    {
+      "time_s": 55.9,
+      "ball": 1,
+      "source_word": "One,",
+      "source_segment": 9
+    },
+    {
+      "time_s": 56.32,
+      "ball": 2,
+      "source_word": "two,",
+      "source_segment": 9
+    },
+    {
+      "time_s": 56.78,
+      "ball": 3,
+      "source_word": "three,",
+      "source_segment": 9
+    },
+    {
+      "time_s": 68.32,
+      "ball": 1,
+      "source_word": "One,",
+      "source_segment": 12
+    },
+    {
+      "time_s": 69.2,
+      "ball": 2,
+      "source_word": "two,",
+      "source_segment": 12
+    },
+    {
+      "time_s": 69.7,
+      "ball": 3,
+      "source_word": "three,",
+      "source_segment": 12
+    },
+    {
+      "time_s": 70.2,
+      "ball": 4,
+      "source_word": "four",
+      "source_segment": 12
+    },
+    {
+      "time_s": 81.38,
+      "ball": 1,
+      "source_word": "One,",
+      "source_segment": 16
+    },
+    {
+      "time_s": 82.1,
+      "ball": 2,
+      "source_word": "two,",
+      "source_segment": 16
+    },
+    {
+      "time_s": 82.54,
+      "ball": 3,
+      "source_word": "three,",
+      "source_segment": 16
+    },
+    {
+      "time_s": 83.02,
+      "ball": 4,
+      "source_word": "four,",
+      "source_segment": 16
+    },
+    {
+      "time_s": 83.3,
+      "ball": 5,
+      "source_word": "five",
+      "source_segment": 16
+    },
+    {
+      "time_s": 89.98,
+      "ball": 1,
+      "source_word": "1,",
+      "source_segment": 18
+    },
+    {
+      "time_s": 90.68,
+      "ball": 2,
+      "source_word": "2,",
+      "source_segment": 18
+    },
+    {
+      "time_s": 91.16,
+      "ball": 3,
+      "source_word": "3,",
+      "source_segment": 18
+    },
+    {
+      "time_s": 91.6,
+      "ball": 4,
+      "source_word": "4,",
+      "source_segment": 18
+    },
+    {
+      "time_s": 91.86,
+      "ball": 5,
+      "source_word": "5,",
+      "source_segment": 18
+    }
+  ],
+  "spread": {
+    "start_s": 50.74,
+    "settle_s": 53,
+    "end_s": 59.94,
+    "quantity": 3
+  },
+  "text": "No text or numerals; exact ball groups and timed highlights",
+  "timing_note": "Whisper-derived word timing guides graphics; not a proof of exact perceptual synchronization.",
+  "placement": {
+    "origin": [
+      430,
+      305
+    ],
+    "ground_y": 470,
+    "center_x": 740
+  },
+  "style": "Physical colored balls on lawn, contact shadows and grass-edge occlusion, no board or counting rings",
+  "animation": "Counted ball bounces; one ball rolls toward JE during verse one; same three spread during bridge"
+}

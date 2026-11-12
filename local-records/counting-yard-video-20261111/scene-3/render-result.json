@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ltx/je-counting-yard-20261111/scene-3/fixed-source.wav",
+  "audio_sha256": "63bd6d508417e51f3dc89403854ab25ae65f7ef8d665d0300f7579c76927c0d2",
+  "image": "/mnt/mongo-raid/shared/Videos/JE/YouTube/References/Baby JE - Sunny Yard Reference.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 721,
+  "fps": 24,
+  "seed": 77,
+  "glm_state": {
+    "draft_loaded": false,
+    "worker_running": false,
+    "success": true
+  },
+  "wall_s": 152.3714068599511,
+  "peak_allocated_bytes": 14493366784,
+  "peak_reserved_bytes": 15497953280
+}
