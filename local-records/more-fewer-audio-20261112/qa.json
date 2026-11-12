@@ -1,0 +1,18 @@
+{
+  "status": "ready_for_owner_listening",
+  "dry_narration_wording_matches": true,
+  "all_comparison_numbers_recovered": true,
+  "complete_intro_song_teaching_outro_recovered": true,
+  "recognition_disagreement": {
+    "phrase": "Match the balls up, pair by pair",
+    "full_pass": "Match the balls a pair by pair",
+    "focused_pass": "Fair Match the balls up pair by pair",
+    "assessment": "Focused original source crop recovers up; leading Fair is the preceding there clipped at crop boundary. Raw results retained."
+  },
+  "full_assembled_asr": "/home/anagrath/ai/outputs/je-more-fewer-20261112/Baby JE - More Fewer or the Same - Audio Review v1-asr.json",
+  "cadence_timbre_music_subjective_review": "owner review pending",
+  "audio_decode_checks": "WAV and M4A decode without errors",
+  "peak_dbfs": -3.8753459252821902,
+  "owner_audio_approved": false,
+  "episode_LTX_queued": false
+}

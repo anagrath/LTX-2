@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 4.450673676095903,
+  "details": {
+    "audio": "/home/anagrath/ai/outputs/je-more-fewer-20261112/teaching-dry.wav",
+    "sample_rate": 24000,
+    "duration_s": 6,
+    "generation_s": 4.199366569984704,
+    "reference_s": 0.0006244999822229147,
+    "real_time_factor": 0.6998944283307841,
+    "reference_cache": {
+      "hit": true,
+      "key": "e35418d5ab22763bf06a190ad4a885848aa801bafa8920bdb092514eca73d423",
+      "audio_sha256": "d50ebf1b721c637052c6b260c5cc0e8878f4c926b0ba145d0b703016dbee1085"
+    },
+    "kind": "clone",
+    "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "precision": "BF16",
+    "attention": "sdpa",
+    "threads": 4,
+    "profiled": false,
+    "cuda_predictor": true,
+    "cuda_predictor_calls": 75,
+    "cuda_predictor_fallbacks": 0,
+    "cuda_predictor_capture_s": 0,
+    "peak_allocated_bytes": 8714167808,
+    "peak_reserved_bytes": 9256828928,
+    "text": "Gigi's balls all have a partner.\n\nKai has some left over.\n\nKai has more!",
+    "language": "English",
+    "owner_approved": false,
+    "activation_s": 3.3993273973464966e-7
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "narration": {
+    "intro": "Today, we're comparing groups.\n\nWhich group has more?\n\nWhich group has fewer?\n\nLet's find out with Gigi and Kai!",
+    "teaching": "Gigi's balls all have a partner.\n\nKai has some left over.\n\nKai has more!",
+    "outro": "Great comparing!\n\nYou can compare groups of toys, blocks, or spoons.\n\nMatch them into pairs, or count each group.\n\nWhich has more?\n\nWhich has fewer?\n\nOr do they have the same number?"
+  },
+  "song": "[Verse 1]\nGigi has some balls to play.\nKai brings his along today.\nWhich has more? Let's count and see.\nCount them slowly, here with me!\nOne, two. I have two!\nOne, two, three, four. I have four!\n\n[Chorus]\nFour is more than two.\nTwo is fewer than four.\nCount each group, then we'll know,\nWhich has fewer? Which has more?\n\n[Verse 2]\nPut one here, beside one there.\nMatch the balls up, pair by pair.\nKai has two without a match,\nMore balls ready for a catch!\n\n[Instrumental Break]\n\n[Verse 3]\nNow our friends have moved around.\nLet's count the balls upon the ground.\nOne, two, three!\nOne, two!\nThree is more than two.\nTwo is fewer than three.\nEither side can have more balls,\nCount with Kai and Gigi!\n\n[Verse 4]\nGive each friend another turn.\nHere's one more thing we can learn.\nOne, two, three!\nOne, two, three!\nThree and three, the same amount!\nEach ball has a match to count.\n\n[Final Chorus]\nMore, fewer, or the same,\nLet's play our comparing game!\nMatch them up or count and see.\nCome compare with you and me!\n",
+  "song_voice": "JE leads all sung lines; Gigi and Kai character attribution supplied by picture.",
+  "visual_groups": [
+    "Verse1: Gigi2, Kai4",
+    "Verse2: pair Gigi2 with Kai4, two Kai unmatched",
+    "Verse3: reverse sides, Gigi3, Kai2",
+    "Verse4: Gigi3, Kai3"
+  ],
+  "status": "audio_generation_authorized; owner audio review required before episode video"
+}

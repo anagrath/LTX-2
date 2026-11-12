@@ -1,0 +1,37 @@
+{
+  "backing_source": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/JE Intro - ACE Backing and Giggles v1.wav",
+  "backing_sha256": "c72832b0cfd0fedcc293ee256325793d188ce0be476e927e7a3b62ccc33c0ab3",
+  "speech_time_stretching": false,
+  "mixes": {
+    "intro": {
+      "voice_source": "/home/anagrath/ai/outputs/je-more-fewer-20261112/intro-dry.wav",
+      "voice_sha256": "d94493b80fb1f6889c46178b51606c9491038288000bc2bf2d133968e887d284",
+      "voice_duration_s": 8.56,
+      "mix_duration_s": 10.0,
+      "backing_gain_db": -1.6612967435678296,
+      "global_gain_db": 0.0,
+      "peak_dbfs": -7.290517955350459,
+      "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/intro-mix.wav"
+    },
+    "teaching": {
+      "voice_source": "/home/anagrath/ai/outputs/je-more-fewer-20261112/teaching-dry.wav",
+      "voice_sha256": "3b41d48da3bf25629ec57ca16cbf94ea02edc1663249f6a31afc78393acdbad7",
+      "voice_duration_s": 6.0,
+      "mix_duration_s": 6.75,
+      "backing_gain_db": -0.5654920174435405,
+      "global_gain_db": 0.0,
+      "peak_dbfs": -7.09850717772488,
+      "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/teaching-mix.wav"
+    },
+    "outro": {
+      "voice_source": "/home/anagrath/ai/outputs/je-more-fewer-20261112/outro-dry.wav",
+      "voice_sha256": "030de7eb40842667600db10c6b000f2829d63ab21cd3e37b9901b07dbdc24098",
+      "voice_duration_s": 12.56,
+      "mix_duration_s": 13.31,
+      "backing_gain_db": -1.7595156205881857,
+      "global_gain_db": 0.0,
+      "peak_dbfs": -3.8753446671757814,
+      "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/outro-mix.wav"
+    }
+  }
+}

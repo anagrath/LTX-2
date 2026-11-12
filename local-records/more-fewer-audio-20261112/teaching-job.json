@@ -1,0 +1,10 @@
+{
+  "kind": "clone",
+  "text": "Gigi's balls all have a partner.\n\nKai has some left over.\n\nKai has more!",
+  "language": "English",
+  "reference_audio": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/JE Intro - Qwen Cadence Trial v2.wav",
+  "ref_text": "Today, we are going to name numbers. Numbers answer the question, \"How many?\" Count the balls with me!",
+  "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/teaching-dry.wav",
+  "seed": 63,
+  "max_new_tokens": 2048
+}

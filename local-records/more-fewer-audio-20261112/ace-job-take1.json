@@ -1,0 +1,11 @@
+{
+  "output_dir": "/home/anagrath/ai/outputs/je-more-fewer-20261112/ace-song-take1",
+  "caption": "A cheerful original preschool more-and-fewer song for three-year-olds. One playful youthful female JE character singer matching the timbre of the supplied clean spoken reference, with clearly pronounced natural neutral American English. Memorable repeating major-key nursery melody, warm ukulele, glockenspiel and soft hand percussion, 112 BPM in C major, same lively musical style as a friendly counting song. Sing every supplied lyric in order with clear separate number words and comfortable pauses between ideas. Gigi is pronounced Jee-jee, Kai rhymes with sky. After verse two leave a brief instrumental break before verse three. Song only: spoken teaching and bookends are separate recordings. Short instrumental opening and a complete resolved musical ending after the final chorus. Clear natural word pronunciation and connected syllables.",
+  "lyrics": "[Verse 1]\nGigi has some balls to play.\nKai brings his along today.\nWhich has more? Let's count and see.\nCount them slowly, here with me!\nOne, two. I have two!\nOne, two, three, four. I have four!\n\n[Chorus]\nFour is more than two.\nTwo is fewer than four.\nCount each group, then we'll know,\nWhich has fewer? Which has more?\n\n[Verse 2]\nPut one here, beside one there.\nMatch the balls up, pair by pair.\nKai has two without a match,\nMore balls ready for a catch!\n\n[Instrumental Break]\n\n[Verse 3]\nNow our friends have moved around.\nLet's count the balls upon the ground.\nOne, two, three!\nOne, two!\nThree is more than two.\nTwo is fewer than three.\nEither side can have more balls,\nCount with Kai and Gigi!\n\n[Verse 4]\nGive each friend another turn.\nHere's one more thing we can learn.\nOne, two, three!\nOne, two, three!\nThree and three, the same amount!\nEach ball has a match to count.\n\n[Final Chorus]\nMore, fewer, or the same,\nLet's play our comparing game!\nMatch them up or count and see.\nCome compare with you and me!\n",
+  "reference_audio": "/home/anagrath/ai/outputs/je-more-fewer-20261112/intro-dry.wav",
+  "duration": 135,
+  "bpm": 112,
+  "keyscale": "C major",
+  "thinking": true,
+  "seed": 242
+}

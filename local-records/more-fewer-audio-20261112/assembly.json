@@ -1,0 +1,48 @@
+{
+  "status": "awaiting_owner_audio_review",
+  "owner_audio_approved": false,
+  "episode_video_authorized": false,
+  "master": "/home/anagrath/ai/outputs/je-more-fewer-20261112/Baby JE - More Fewer or the Same - Audio Review v1.wav",
+  "duration_s": 160.41285416666668,
+  "sample_rate": 48000,
+  "channels": 2,
+  "peak_dbfs": -3.8753459252821902,
+  "master_gain_db": 0.0,
+  "song_gain_db": -10.191260002087024,
+  "song_source": "/home/anagrath/ai/outputs/je-more-fewer-20261112/ace-song-take1/5d3402ee-af06-c1f0-2756-aa07e70a3787.wav",
+  "song_source_sha256": "5b8d1162739a48cdffd35c2e79d51300715f280fc208f3418f5ace11f78e8d5a",
+  "qwen_reference_for_ACE": "/home/anagrath/ai/outputs/je-more-fewer-20261112/intro-dry.wav",
+  "speech_time_stretching": false,
+  "song_time_stretching": false,
+  "instrumental_bar_source_s": [
+    53.0,
+    55.142857142857146
+  ],
+  "instrumental_insertion_source_s": 55.142857142857146,
+  "instrumental_extension_s": 2.1028541666666665,
+  "instrumental_join_crossfade_s": 0.02,
+  "teaching_source": "/home/anagrath/ai/outputs/je-more-fewer-20261112/teaching-dry.wav",
+  "teaching_song_start_s": 52.8,
+  "teaching_music_duck_gain_db": -14.6243087780107,
+  "sections": [
+    {
+      "name": "intro",
+      "start_s": 0,
+      "end_s": 10.0
+    },
+    {
+      "name": "song including Qwen teaching",
+      "start_s": 10.0,
+      "end_s": 147.10285416666667
+    },
+    {
+      "name": "outro",
+      "start_s": 147.10285416666667,
+      "end_s": 160.41285416666668
+    }
+  ],
+  "teaching_master_start_s": 62.8,
+  "master_sha256": "42bbd48b30393d3c18e47571b2569bf13daa1a286976179801f0bd150e1d2d3c",
+  "perceptual_listening_by_agent": false,
+  "qa": "Dry Qwen speech matches blind Whisper. Song and count review in raw ASR; owner assesses music/cadence/timbre."
+}
