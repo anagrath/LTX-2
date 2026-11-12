@@ -1,0 +1,41 @@
+{
+  "duration_s": 28.86,
+  "parts": [
+    {
+      "text": "Great, comparing!",
+      "start_s": 0,
+      "speech_duration_s": 1.36,
+      "gap_after_s": 1.0
+    },
+    {
+      "text": "You, can, compare, groups, of, toys, blocks, or, spoons.",
+      "start_s": 2.3600000000000003,
+      "speech_duration_s": 5.76,
+      "gap_after_s": 1.1
+    },
+    {
+      "text": "Match, them, into, pairs... or, count, each, group.",
+      "start_s": 9.219999999999999,
+      "speech_duration_s": 4.48,
+      "gap_after_s": 1.2
+    },
+    {
+      "text": "Which, has, more?",
+      "start_s": 14.899999999999999,
+      "speech_duration_s": 1.44,
+      "gap_after_s": 2.5
+    },
+    {
+      "text": "Which, has, fewer?",
+      "start_s": 18.84,
+      "speech_duration_s": 1.84,
+      "gap_after_s": 2.5
+    },
+    {
+      "text": "Or, do, they, have, the, same, number?",
+      "start_s": 23.18,
+      "speech_duration_s": 3.68,
+      "gap_after_s": 2.0
+    }
+  ]
+}

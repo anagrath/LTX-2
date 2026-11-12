@@ -1,0 +1,23 @@
+{
+  "duration_s": 16.0,
+  "parts": [
+    {
+      "text": "Today, we, are, comparing, numbers.",
+      "start_s": 0,
+      "speech_duration_s": 3.12,
+      "gap_after_s": 1.2
+    },
+    {
+      "text": "One, is, more... and, one, is, less, or, fewer.",
+      "start_s": 4.32,
+      "speech_duration_s": 5.2,
+      "gap_after_s": 1.4
+    },
+    {
+      "text": "Let's, find, out, with, Gigi, and, Kai!",
+      "start_s": 10.92,
+      "speech_duration_s": 4.08,
+      "gap_after_s": 1.0
+    }
+  ]
+}

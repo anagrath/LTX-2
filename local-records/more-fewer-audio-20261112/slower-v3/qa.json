@@ -1,0 +1,86 @@
+{
+  "status": "ready_for_owner_listening",
+  "narration": {
+    "intro": {
+      "expected": "Today, we, are, comparing, numbers. One, is, more... and, one, is, less, or, fewer. Let's, find, out, with, Gigi, and, Kai!",
+      "recognized": " Today we are comparing numbers. One is more and one is less or fewer. Let's find out with Gigi and Kai.",
+      "wording_matches": true,
+      "duration_s": 16.0
+    },
+    "teaching": {
+      "expected": "Gigi's, balls, all, have, a, partner. Kai, has, some, left, over. Kai, has, more!",
+      "recognized": " Gigi's balls all have a partner. Kai has some left over. Kai has more.",
+      "wording_matches": true,
+      "duration_s": 11.44
+    },
+    "outro": {
+      "expected": "Great, comparing! You, can, compare, groups, of, toys, blocks, or, spoons. Match, them, into, pairs... or, count, each, group. Which, has, more? Which, has, fewer? Or, do, they, have, the, same, number?",
+      "recognized": " Great comparing! You can compare groups of toys, blocks, or spoons. Match them into pairs or count each group. Which has more? Which has fewer? Or do they have the same number?",
+      "wording_matches": true,
+      "duration_s": 28.86
+    }
+  },
+  "speech_time_stretched": false,
+  "sentence_and_question_pauses": {
+    "intro": [
+      [
+        "Today, we, are, comparing, numbers.",
+        1.2
+      ],
+      [
+        "One, is, more... and, one, is, less, or, fewer.",
+        1.4
+      ],
+      [
+        "Let's, find, out, with, Gigi, and, Kai!",
+        1.0
+      ]
+    ],
+    "teaching": [
+      [
+        "Gigi's, balls, all, have, a, partner.",
+        1.2
+      ],
+      [
+        "Kai, has, some, left, over.",
+        1.2
+      ],
+      [
+        "Kai, has, more!",
+        1.2
+      ]
+    ],
+    "outro": [
+      [
+        "Great, comparing!",
+        1.0
+      ],
+      [
+        "You, can, compare, groups, of, toys, blocks, or, spoons.",
+        1.1
+      ],
+      [
+        "Match, them, into, pairs... or, count, each, group.",
+        1.2
+      ],
+      [
+        "Which, has, more?",
+        2.5
+      ],
+      [
+        "Which, has, fewer?",
+        2.5
+      ],
+      [
+        "Or, do, they, have, the, same, number?",
+        2.0
+      ]
+    ]
+  },
+  "cadence_perceptual_review": "owner listening required; ASR verifies wording only",
+  "source_ACE_song_unchanged": true,
+  "instrumental_break_extended": true,
+  "owner_audio_approved": false,
+  "episode_video_queued": false,
+  "WAV_M4A_decode": "passed"
+}

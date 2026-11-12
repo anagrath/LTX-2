@@ -1,0 +1,60 @@
+{
+  "sections": {
+    "intro": [
+      [
+        "Today, we, are, comparing, numbers.",
+        1.2
+      ],
+      [
+        "One, is, more... and, one, is, less, or, fewer.",
+        1.4
+      ],
+      [
+        "Let's, find, out, with, Gigi, and, Kai!",
+        1.0
+      ]
+    ],
+    "teaching": [
+      [
+        "Gigi's, balls, all, have, a, partner.",
+        1.2
+      ],
+      [
+        "Kai, has, some, left, over.",
+        1.2
+      ],
+      [
+        "Kai, has, more!",
+        1.2
+      ]
+    ],
+    "outro": [
+      [
+        "Great, comparing!",
+        1.0
+      ],
+      [
+        "You, can, compare, groups, of, toys, blocks, or, spoons.",
+        1.1
+      ],
+      [
+        "Match, them, into, pairs... or, count, each, group.",
+        1.2
+      ],
+      [
+        "Which, has, more?",
+        2.5
+      ],
+      [
+        "Which, has, fewer?",
+        2.5
+      ],
+      [
+        "Or, do, they, have, the, same, number?",
+        2.0
+      ]
+    ]
+  },
+  "method": "Native Qwen word-boundary punctuation, individual complete sentences, added quiet processing pauses. No output time stretching.",
+  "target": "clear normal pronunciation, spacious teaching delivery; owner review required"
+}

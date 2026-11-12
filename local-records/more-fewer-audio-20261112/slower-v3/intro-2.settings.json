@@ -1,0 +1,40 @@
+{
+  "job": {
+    "kind": "clone",
+    "text": "One, is, more... and, one, is, less, or, fewer.",
+    "language": "English",
+    "reference_audio": "/home/anagrath/ai/outputs/qwen-je-intro-20261111/je-reference-80-percent.wav",
+    "ref_text": "Hi! I'm J. E. Let's, count, together. One. Two. Three. Great, counting!",
+    "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/slower-v3/intro-2.wav",
+    "seed": 53,
+    "max_new_tokens": 1024
+  },
+  "result": {
+    "audio": "/home/anagrath/ai/outputs/je-more-fewer-20261112/slower-v3/intro-2.wav",
+    "sample_rate": 24000,
+    "duration_s": 5.2,
+    "generation_s": 3.6933710109442472,
+    "reference_s": 0.0006316809449344873,
+    "real_time_factor": 0.7102636559508168,
+    "reference_cache": {
+      "hit": true,
+      "key": "5c749a517647f58565ab7b8e0e61aa529aeaffe1ea8752fef8e152cc4a5c2cab",
+      "audio_sha256": "42e1cb8c7515f7d44f41b3b54d5ff81d50013c8e85831ff23494ca9219bf685d"
+    },
+    "kind": "clone",
+    "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "precision": "BF16",
+    "attention": "sdpa",
+    "threads": 4,
+    "profiled": false,
+    "cuda_predictor": true,
+    "cuda_predictor_calls": 65,
+    "cuda_predictor_fallbacks": 0,
+    "cuda_predictor_capture_s": 0.0,
+    "peak_allocated_bytes": 8710669824,
+    "peak_reserved_bytes": 9214885888,
+    "text": "One, is, more... and, one, is, less, or, fewer.",
+    "language": "English",
+    "owner_approved": false
+  }
+}

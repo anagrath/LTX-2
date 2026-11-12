@@ -1,0 +1,10 @@
+{
+  "kind": "clone",
+  "text": "Which, has, fewer?",
+  "language": "English",
+  "reference_audio": "/home/anagrath/ai/outputs/qwen-je-intro-20261111/je-reference-80-percent.wav",
+  "ref_text": "Hi! I'm J. E. Let's, count, together. One. Two. Three. Great, counting!",
+  "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/slower-v3/outro-5.wav",
+  "seed": 53,
+  "max_new_tokens": 1024
+}

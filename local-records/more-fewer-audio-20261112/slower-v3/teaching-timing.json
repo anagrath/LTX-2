@@ -1,0 +1,23 @@
+{
+  "duration_s": 11.440000000000001,
+  "parts": [
+    {
+      "text": "Gigi's, balls, all, have, a, partner.",
+      "start_s": 0,
+      "speech_duration_s": 3.12,
+      "gap_after_s": 1.2
+    },
+    {
+      "text": "Kai, has, some, left, over.",
+      "start_s": 4.32,
+      "speech_duration_s": 2.48,
+      "gap_after_s": 1.2
+    },
+    {
+      "text": "Kai, has, more!",
+      "start_s": 8.0,
+      "speech_duration_s": 2.24,
+      "gap_after_s": 1.2
+    }
+  ]
+}

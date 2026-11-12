@@ -1,0 +1,48 @@
+{
+  "status": "awaiting_owner_listening",
+  "revision": "v3 slower spoken delivery",
+  "master": "/home/anagrath/ai/outputs/je-more-fewer-20261112/Baby JE - More Fewer or the Same - Audio Review v3.wav",
+  "master_sha256": "2ce31b9516c830ecd3a5f6610d3354ff6e9fb0835237fd9d413bde2f4e3adc95",
+  "duration_s": 188.33141666666666,
+  "peak_dbfs": -6.374300240974781,
+  "intro_s": 16.0,
+  "previous_intro_s": 7.28,
+  "teaching_s": 11.44,
+  "outro_s": 28.86,
+  "method": "Whole sentences freshly generated with native Qwen word-boundary punctuation; explicit between-sentence and question response pauses; no speech waveform stretching.",
+  "song_source": "/home/anagrath/ai/outputs/je-more-fewer-20261112/ace-song-take1/5d3402ee-af06-c1f0-2756-aa07e70a3787.wav",
+  "song_source_sha256": "5b8d1162739a48cdffd35c2e79d51300715f280fc208f3418f5ace11f78e8d5a",
+  "song_gain_db": -10.191260002087024,
+  "instrumental_bars_repeated": 4,
+  "instrumental_extension_s": 8.471416666666666,
+  "instrumental_source_bounds_s": [
+    53.0,
+    55.142854166666666
+  ],
+  "sung_word_timing_unchanged_within_each_part": true,
+  "teaching_master_start_s": 68.8,
+  "teaching_music_duck_db": -13.60626881009054,
+  "original_brand_backing": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/JE Intro - ACE Backing and Giggles v1.wav",
+  "backing_sha256": "c72832b0cfd0fedcc293ee256325793d188ce0be476e927e7a3b62ccc33c0ab3",
+  "sections": [
+    {
+      "name": "intro",
+      "start_s": 0,
+      "end_s": 16.0
+    },
+    {
+      "name": "song plus teaching",
+      "start_s": 16.0,
+      "end_s": 159.47141666666667
+    },
+    {
+      "name": "outro",
+      "start_s": 159.47141666666667,
+      "end_s": 188.33141666666666
+    }
+  ],
+  "episode_target_minutes": 5,
+  "owner_audio_approved": false,
+  "episode_video_authorized": false,
+  "perceptual_listening_by_agent": false
+}
