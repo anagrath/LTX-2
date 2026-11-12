@@ -1,0 +1,10 @@
+{
+  "kind": "clone",
+  "text": "Today we are comparing numbers.\n\nOne is more, and one is less or fewer.\n\nLet's find out with Gigi and Kai!",
+  "language": "English",
+  "reference_audio": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/JE Intro - Qwen Cadence Trial v2.wav",
+  "ref_text": "Today, we are going to name numbers. Numbers answer the question, \"How many?\" Count the balls with me!",
+  "output": "/home/anagrath/ai/outputs/je-more-fewer-20261112/intro-v2-dry.wav",
+  "seed": 62,
+  "max_new_tokens": 2048
+}
