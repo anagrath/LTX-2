@@ -1,0 +1,24 @@
+{
+  "human_source": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/MoreFewerIntroReference.m4a",
+  "transcript": "Today, we are comparing numbers. One number is more and the other number is less or fewer. Let's play with Gigi and Kai.",
+  "sentences": [
+    {
+      "text": "Today, we, are, comparing, numbers.",
+      "human_start_s": 1.92,
+      "human_end_s": 5.58
+    },
+    {
+      "text": "One, number, is, more... and, the, other, number, is, less, or, fewer.",
+      "human_start_s": 7.06,
+      "human_end_s": 12.66
+    },
+    {
+      "text": "Let's play with Gigi and Kai!",
+      "human_start_s": 13.74,
+      "human_end_s": 16.3
+    }
+  ],
+  "human_duration_s": 18.88,
+  "timing_source": "Blind Whisper large-v3 estimates; approximate spoken boundaries, not forced alignment.",
+  "method": "Qwen JE identity reference with sentence punctuation guided by human phrasing; match sentence start times when feasible by adding silence only. No separate prosody audio input; exact tone transfer not claimed."
+}

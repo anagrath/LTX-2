@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 2.881046008784324,
+  "details": {
+    "audio": "/home/anagrath/ai/outputs/je-more-fewer-20261112/human-cadence-v4/sentence-1.wav",
+    "sample_rate": 24000,
+    "duration_s": 3.04,
+    "generation_s": 2.6289993580430746,
+    "reference_s": 0.000799132976680994,
+    "real_time_factor": 0.8648024204089061,
+    "reference_cache": {
+      "hit": true,
+      "key": "5c749a517647f58565ab7b8e0e61aa529aeaffe1ea8752fef8e152cc4a5c2cab",
+      "audio_sha256": "42e1cb8c7515f7d44f41b3b54d5ff81d50013c8e85831ff23494ca9219bf685d"
+    },
+    "kind": "clone",
+    "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "precision": "BF16",
+    "attention": "sdpa",
+    "threads": 4,
+    "profiled": false,
+    "cuda_predictor": true,
+    "cuda_predictor_calls": 38,
+    "cuda_predictor_fallbacks": 0,
+    "cuda_predictor_capture_s": 0.3466864270158112,
+    "peak_allocated_bytes": 8664759808,
+    "peak_reserved_bytes": 9024045056,
+    "text": "Today, we, are, comparing, numbers.",
+    "language": "English",
+    "owner_approved": false,
+    "activation_s": 4.700850695371628e-7
+  }
+}

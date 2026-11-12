@@ -1,0 +1,44 @@
+{
+  "status": "dry_trial_for_owner_review",
+  "source_human": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/MoreFewerIntroReference.m4a",
+  "updated_script": "Today, we are comparing numbers. One number is more and the other number is less or fewer. Let's play with Gigi and Kai.",
+  "cadence_method": "Qwen JE identity reference with sentence punctuation guided by human phrasing; match sentence start times when feasible by adding silence only. No separate prosody audio input; exact tone transfer not claimed.",
+  "output_duration_s": 16.916,
+  "trimmed_human_preroll_s": 1.92,
+  "sentence_timing": [
+    {
+      "source": "sentence-1.wav",
+      "sentence_start_s": 0.0,
+      "native_file_duration_s": 3.04,
+      "human_spoken_span_s": 3.66,
+      "word_timing_exactly_matched": false
+    },
+    {
+      "source": "sentence-2-phrased.wav",
+      "sentence_start_s": 5.14,
+      "native_file_duration_s": 5.12,
+      "human_spoken_span_s": 5.6000000000000005,
+      "word_timing_exactly_matched": false
+    },
+    {
+      "source": "sentence-3.wav",
+      "sentence_start_s": 11.82,
+      "native_file_duration_s": 2.08,
+      "human_spoken_span_s": 2.5600000000000005,
+      "word_timing_exactly_matched": false
+    }
+  ],
+  "comparison_order": [
+    "cleaned human reference",
+    "1 second silence",
+    "JE dry Qwen trial"
+  ],
+  "comparison_human_gain_db": 16.17102135000076,
+  "separate_human_prosody_input_supported": false,
+  "exact_cadence_or_tone_transfer": false,
+  "speech_waveform_time_stretching": false,
+  "music_added": false,
+  "episode_master_changed": false,
+  "owner_approved": false,
+  "perceptual_listening_by_agent": false
+}

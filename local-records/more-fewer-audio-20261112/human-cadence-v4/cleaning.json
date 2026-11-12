@@ -1,0 +1,17 @@
+{
+  "source": "/mnt/mongo-raid/shared/Audio/Voices/JE/Performance References/MoreFewerIntroReference.m4a",
+  "source_sha256": "bc205b6f7c709ec3baf10508ac87a11c82270bcc0da24ef5c442e7e09ec131f5",
+  "duration_s": 18.836,
+  "noise_profile_bounds_s": [
+    0.15,
+    1.35
+  ],
+  "method": "Per-channel STFT Wiener attenuation using own noise-only pre-roll; 12dB maximum reduction; three-bin/time gain smoothing",
+  "maximum_reduction_db": 12,
+  "noise_window_change_db": -6.758093909593431,
+  "waveform_time_stretching": false,
+  "samples_preserved": 904128,
+  "normalization": false,
+  "perceptual_listening_by_agent": false,
+  "limitations": "Reduces stationary room/machinery noise; does not isolate individual machines or remove room reverberation."
+}
