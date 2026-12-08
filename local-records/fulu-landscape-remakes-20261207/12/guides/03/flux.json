@@ -1,0 +1,14 @@
+{
+  "caption": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. The exact tiny gray-white shaggy dog sits facing the lens on a wooden porch step, ears lifted with quiet excitement, nose and crest sharp. Warm yellow porch light, red Jeep parked far softly behind, spring green soft focus. Keep her real petite canine proportions and visible paws, framing with the little dog in the middle. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "images": [
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_0025.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_0075.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_1909.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4340.png"
+  ],
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "seed": 202612071203,
+  "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/03/guide.png"
+}

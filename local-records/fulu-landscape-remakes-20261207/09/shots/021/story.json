@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. A quiet, photorealistic 16:9 frame folk-rock memory film. Singing is entirely the offscreen memory soundtrack. Onscreen acting is silent with natural relaxed mouths. Keep Fu's particular black nose, eyes, shaggy gray-white crest and small real canine proportions when she appears. Natural soft lighting, stable scene, understated camera movement. On the familiar cushion, a gentle hand rests against Fu's chest and gives one small slow stroke. She lifts her familiar little face to her person and relaxes again. Warm remembered room, same petite dog and calm muzzle. Make a deliberate fresh camera cut with the same staging, a slightly different eye-level composition and contained motion."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    117.5,
+    123.20833333333333
+  ],
+  "transition": "Independent planned cut"
+}

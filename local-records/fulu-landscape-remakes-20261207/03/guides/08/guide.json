@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Photorealistic landscape landscape frame from an intimate funny acoustic pop music video. Use the supplied photograph as the identity and wardrobe authority for the exact same little female dog Fu. Preserve her unmistakable wispy long white head crest and muzzle fringe, black nose, shiny dark eyes, delicate pink skin and darker ear accents, and the same soft dusty pink ribbed knitted sweater. Fu stays small and real, with natural dog anatomy. Keep the deep navy-blue blanket from the photo, a cozy blue couch, soft warm evening lamplight and unobtrusive home background. Frame for a phone screen, with Fu clear in the center and breathing room around her wispy hair. The picture contains only real household objects and natural detail. Cozy landscape medium close view from a little above her face. Fu is still belly-up in the exact dusty pink sweater on the navy blanket, her head toward camera, forepaws curled softly, with exactly one hand gently touching her belly. The composition leaves room for the paw and the hand, emphasizing her happy bright eyes and tiny relaxed grin. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Photorealistic landscape landscape frame from an intimate funny acoustic pop music video. Use the supplied photograph as the identity and wardrobe authority for the exact same little female dog Fu. Preserve her unmistakable wispy long white head crest and muzzle fringe, black nose, shiny dark eyes, delicate pink skin and darker ear accents, and the same soft dusty pink ribbed knitted sweater. Fu stays small and real, with natural dog anatomy. Keep the deep navy-blue blanket from the photo, a cozy blue couch, soft warm evening lamplight and unobtrusive home background. Frame for a phone screen, with Fu clear in the center and breathing room around her wispy hair. The picture contains only real household objects and natural detail. Cozy landscape medium close view from a little above her face. Fu is still belly-up in the exact dusty pink sweater on the navy blanket, her head toward camera, forepaws curled softly, with exactly one hand gently touching her belly. The composition leaves room for the paw and the hand, emphasizing her happy bright eyes and tiny relaxed grin. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070308,
+  "upsampled": false,
+  "generation_s": 18.26207,
+  "activation_s": 9.4e-05,
+  "cache_before": {
+    "bytes": 261911040,
+    "entries": 22,
+    "hits": 35,
+    "misses": 41
+  },
+  "cache_after": {
+    "bytes": 265190400,
+    "entries": 22,
+    "hits": 36,
+    "misses": 42
+  },
+  "peak_allocated_bytes": 18907108352,
+  "peak_reserved_bytes": 23133683712
+}

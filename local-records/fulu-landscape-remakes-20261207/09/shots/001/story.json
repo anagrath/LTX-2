@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Static still life at early dusk, one small ceramic bowl containing a metal key ring on the front-hall table. The environment remains empty and still through the entire shot. The camera slowly dollies two inches forward, keeping the ceramic rim and keys in sharp focus and the brown jacket draped over a chair in the back. A warm lamp, quiet evening in the window, realistic texture. Nothing enters the frame. Make a deliberate fresh camera cut with the same staging, a slightly different eye-level composition and contained motion."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    5.125,
+    10.25
+  ],
+  "transition": "Independent planned cut"
+}

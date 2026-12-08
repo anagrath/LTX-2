@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. The exact small gray-white shaggy dog from the photos waits comfortably on a gray mat by the familiar door in midday light. She is calm, sitting on all four paws and looking at a bright window to one side, loosely draped shadow across the wall. Show her nose, wispy crest and very small body clearly. A half-open interior door reveals the warmly lit home. Thoughtful still moment, not visibly distressed. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. The exact small gray-white shaggy dog from the photos waits comfortably on a gray mat by the familiar door in midday light. She is calm, sitting on all four paws and looking at a bright window to one side, loosely draped shadow across the wall. Show her nose, wispy crest and very small body clearly. A half-open interior door reveals the warmly lit home. Thoughtful still moment, not visibly distressed. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612071202,
+  "upsampled": false,
+  "generation_s": 17.689405,
+  "activation_s": 8.9e-05,
+  "cache_before": {
+    "bytes": 260030976,
+    "entries": 25,
+    "hits": 66,
+    "misses": 64
+  },
+  "cache_after": {
+    "bytes": 260030976,
+    "entries": 25,
+    "hits": 67,
+    "misses": 65
+  },
+  "peak_allocated_bytes": 18832194048,
+  "peak_reserved_bytes": 23169335296
+}

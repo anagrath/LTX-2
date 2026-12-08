@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Transform the close source photo into a single photorealistic full-bleed landscape landscape over-the-shoulder wide shot from the foot of the couch. The small real female dog Fu is in the middle distance, reclined belly up on a thick navy blanket on a navy couch. See her entire small natural canine body, head, curled forepaws, hindquarters and tail within the landscape frame. Her wispy white messy crest, long silky white muzzle fringe, black nose, dark eyes, delicate pale pink mostly hairless skin, dark ears and dusty pink ribbed sweater match the exact source dog. Her head points slightly toward the upper left of the image; her legs are angled to the lower right, resting in the blanket folds. Amber-shaded floor lamp above the couch makes a cozy pool of evening light; domestic background unassuming and softly blurred. One shot, no collage or lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Transform the close source photo into a single photorealistic full-bleed landscape landscape over-the-shoulder wide shot from the foot of the couch. The small real female dog Fu is in the middle distance, reclined belly up on a thick navy blanket on a navy couch. See her entire small natural canine body, head, curled forepaws, hindquarters and tail within the landscape frame. Her wispy white messy crest, long silky white muzzle fringe, black nose, dark eyes, delicate pale pink mostly hairless skin, dark ears and dusty pink ribbed sweater match the exact source dog. Her head points slightly toward the upper left of the image; her legs are angled to the lower right, resting in the blanket folds. Amber-shaded floor lamp above the couch makes a cozy pool of evening light; domestic background unassuming and softly blurred. One shot, no collage or lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070304,
+  "upsampled": false,
+  "generation_s": 18.045649,
+  "activation_s": 9e-05,
+  "cache_before": {
+    "bytes": 260030976,
+    "entries": 25,
+    "hits": 25,
+    "misses": 31
+  },
+  "cache_after": {
+    "bytes": 260030976,
+    "entries": 25,
+    "hits": 26,
+    "misses": 32
+  },
+  "peak_allocated_bytes": 18870536192,
+  "peak_reserved_bytes": 23135780864
+}

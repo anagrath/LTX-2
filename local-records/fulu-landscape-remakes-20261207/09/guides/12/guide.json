@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. An unoccupied environment, with no animal or person visible. Choose a natural cinematic angle that makes the action and environment readable. Quiet widescreen photorealistic memorial film. The song plays entirely offscreen. Retain the unoccupied spaces shown in the source without new performers. The red Jeep rolls steadily away down the quiet road, gradually becoming smaller. The camera remains still from the verge. Warm house lights blink on at a distance while the last gold in the sky slowly fades. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. An unoccupied environment, with no animal or person visible. Choose a natural cinematic angle that makes the action and environment readable. Quiet widescreen photorealistic memorial film. The song plays entirely offscreen. Retain the unoccupied spaces shown in the source without new performers. The red Jeep rolls steadily away down the quiet road, gradually becoming smaller. The camera remains still from the verge. Warm house lights blink on at a distance while the last gold in the sky slowly fades. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070912,
+  "upsampled": false,
+  "generation_s": 3.359131,
+  "activation_s": 9.2e-05,
+  "cache_before": {
+    "bytes": 259112448,
+    "entries": 29,
+    "hits": 93,
+    "misses": 83
+  },
+  "cache_after": {
+    "bytes": 265671168,
+    "entries": 30,
+    "hits": 93,
+    "misses": 84
+  },
+  "peak_allocated_bytes": 18369162240,
+  "peak_reserved_bytes": 23169335296
+}

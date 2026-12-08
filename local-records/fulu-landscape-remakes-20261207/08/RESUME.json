@@ -1,0 +1,29 @@
+{
+  "title": "Just Like Tupac",
+  "album_number": 8,
+  "source_video": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - Just like 2 Pack - Landscape Music Video Review 1.mp4",
+  "source_audio_hash": "SHA256=f3b24005ef3d493e67c3ba09b6b90076ac31a8c1b36b9bb1cb078138825b0ac7",
+  "source_frames": 3168,
+  "fps": 24,
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/08 - Just Like Tupac - Landscape Remake.mp4",
+  "stage": "Shared review delivered",
+  "owner_review": "pending",
+  "delivery": {
+    "title": "Just Like Tupac",
+    "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/08 - Just Like Tupac - Landscape Remake.mp4",
+    "sha256": "65abc961ef12f918cea862d34f27d0b08f2bbe9e9208a2fdebc78ffc4e003b4b",
+    "frames": 3168,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "audio_packet_sha256": "SHA256=f3b24005ef3d493e67c3ba09b6b90076ac31a8c1b36b9bb1cb078138825b0ac7",
+    "mac_playback": "AVPlayer playback advanced to 1.202197874 s",
+    "ocr": {
+      "frames_examined": 264,
+      "hits": [],
+      "sampling_seconds": 0.5
+    },
+    "owner_review": "pending",
+    "publish": "Shared review copy"
+  }
+}

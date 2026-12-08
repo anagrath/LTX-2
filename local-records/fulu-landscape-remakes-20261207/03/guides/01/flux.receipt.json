@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.472408369998448,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Widescreen scene in warm evening light. A close view of the hand holding the phone above the navy blanket. The thumb slows and stops. The camera stays focused on the phone. Its dim blue screen has only glass reflections throughout. The song plays offscreen and nobody sings on camera. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Widescreen scene in warm evening light. A close view of the hand holding the phone above the navy blanket. The thumb slows and stops. The camera stays focused on the phone. Its dim blue screen has only glass reflections throughout. The song plays offscreen and nobody sings on camera. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070301,
+    "upsampled": false,
+    "generation_s": 17.907368,
+    "activation_s": 8.9e-05,
+    "cache_before": {
+      "bytes": 261430272,
+      "entries": 25,
+      "hits": 23,
+      "misses": 27
+    },
+    "cache_after": {
+      "bytes": 260030976,
+      "entries": 26,
+      "hits": 23,
+      "misses": 29
+    },
+    "peak_allocated_bytes": 18831047168,
+    "peak_reserved_bytes": 23135780864,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/guides/01/guide.png"
+  }
+}

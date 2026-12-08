@@ -1,0 +1,17 @@
+{
+  "ripper3": {
+    "state": "waiting for eligible input"
+  },
+  "ripper": {
+    "state": "waiting for eligible input"
+  },
+  "halo": {
+    "state": "waiting for eligible input"
+  },
+  "mac": {
+    "state": "rendering",
+    "album": 11,
+    "shot": 14,
+    "started": 1796688312.5616071
+  }
+}

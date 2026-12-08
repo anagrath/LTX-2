@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Quiet widescreen photorealistic memorial film. The song plays entirely offscreen. Retain the unoccupied spaces shown in the source without new performers. The parked Jeep is seen low from outside in golden light. A friend rests an arm on the door as the people share a quiet moment offscreen. The passenger seat remains empty beyond the folded blanket. Hold human hands steady and unobtrusive. Make a deliberate fresh camera cut with the same staging, a slightly different eye-level composition and contained motion."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    105.66666666666667,
+    111.79166666666667
+  ],
+  "transition": "Independent planned cut"
+}

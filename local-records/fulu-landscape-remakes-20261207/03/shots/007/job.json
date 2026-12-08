@@ -1,0 +1,18 @@
+{
+  "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/guides/00/guide.png",
+  "story_plan": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/shots/007/story.json",
+  "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/shots/007/audio.wav",
+  "output_dir": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/shots/007/render",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 193,
+  "chunk_frames": 193,
+  "carry_frames": 0,
+  "seed": 202612078007,
+  "identity_references": [
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/guides/00/guide.png",
+      "strength": 0.75
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Warm, grateful memory film with daylight colors and understated framing. Real eye-level 16:9 frame cinematography, stable composition and canine anatomy. Preserve her exact crest, nose, dark eyes and coat. Quiet silent acting over the offscreen song. The petite dog keeps a calm closed muzzle, real natural movements and clear eyes. Pause on her gray chair 16:9 frame, rocking her chin a little as her eyes meet the lens. Make a deliberate fresh camera cut with the same staging, a slightly different eye-level composition and contained motion."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    69.41666666666667,
+    75.79166666666667
+  ],
+  "transition": "Independent planned cut"
+}

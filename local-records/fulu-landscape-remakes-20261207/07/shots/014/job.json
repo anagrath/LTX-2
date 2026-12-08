@@ -1,0 +1,18 @@
+{
+  "image": "/home/anagrath/ai/outputs/fulu-landscape-20261128/lip-sync-review-20261207/fu-stage-2.png",
+  "story_plan": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/07/shots/014/story.json",
+  "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/07/shots/014/audio.wav",
+  "output_dir": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/07/shots/014/render",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 145,
+  "chunk_frames": 145,
+  "carry_frames": 0,
+  "seed": 202612082014,
+  "identity_references": [
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-20261128/lip-sync-review-20261207/fu-stage-2.png",
+      "strength": 0.75
+    }
+  ]
+}

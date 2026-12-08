@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Low eye-level camera on the red carpet at a glamorous awards theater. The same small shaggy gray-white dog from the references stands naturally on all four paws looking at the lens with a cheeky alert face. Entire dog and paws visible. Red carpet stretches to soft gold light and blurry spectators behind velvet ropes. Preserve her actual face, dark nose, limber short legs, fine crest and asymmetrical fringe. She wears her own fur and no outfit. Photorealistic cinematic landscape landscape, lively awards-night atmosphere, rely on visual decor without writing or logos. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Low eye-level camera on the red carpet at a glamorous awards theater. The same small shaggy gray-white dog from the references stands naturally on all four paws looking at the lens with a cheeky alert face. Entire dog and paws visible. Red carpet stretches to soft gold light and blurry spectators behind velvet ropes. Preserve her actual face, dark nose, limber short legs, fine crest and asymmetrical fringe. She wears her own fur and no outfit. Photorealistic cinematic landscape landscape, lively awards-night atmosphere, rely on visual decor without writing or logos. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612071304,
+  "upsampled": false,
+  "generation_s": 17.683541,
+  "activation_s": 8.9e-05,
+  "cache_before": {
+    "bytes": 255352320,
+    "entries": 22,
+    "hits": 40,
+    "misses": 46
+  },
+  "cache_after": {
+    "bytes": 265190400,
+    "entries": 23,
+    "hits": 41,
+    "misses": 47
+  },
+  "peak_allocated_bytes": 18832194048,
+  "peak_reserved_bytes": 23133683712
+}

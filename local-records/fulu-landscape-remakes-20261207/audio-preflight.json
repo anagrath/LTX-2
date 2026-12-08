@@ -1,0 +1,112 @@
+[
+  {
+    "title": "My Name Is Fu",
+    "wav_windows": 7,
+    "source_frames": 1456,
+    "conditioning": {
+      "original mix": 1,
+      "isolated vocal": 6
+    }
+  },
+  {
+    "title": "Take Me Higher",
+    "wav_windows": 35,
+    "source_frames": 5760,
+    "conditioning": {
+      "isolated vocal": 15,
+      "silence for offscreen singing": 20
+    }
+  },
+  {
+    "title": "Pat My Belly",
+    "wav_windows": 32,
+    "source_frames": 4032,
+    "conditioning": {
+      "isolated vocal": 30,
+      "silence for offscreen singing": 2
+    }
+  },
+  {
+    "title": "Who's a Good Girl?",
+    "wav_windows": 18,
+    "source_frames": 2832,
+    "conditioning": {
+      "isolated vocal": 18
+    }
+  },
+  {
+    "title": "The Red, White, and Fu",
+    "wav_windows": 34,
+    "source_frames": 4104,
+    "conditioning": {
+      "isolated vocal": 28,
+      "silence for offscreen singing": 6
+    }
+  },
+  {
+    "title": "Put Fu on the List",
+    "wav_windows": 17,
+    "source_frames": 2544,
+    "conditioning": {
+      "isolated vocal": 17
+    }
+  },
+  {
+    "title": "And the Grammy Goes to Fu",
+    "wav_windows": 19,
+    "source_frames": 2592,
+    "conditioning": {
+      "isolated vocal": 19
+    }
+  },
+  {
+    "title": "Just Like Tupac",
+    "wav_windows": 25,
+    "source_frames": 3168,
+    "conditioning": {
+      "isolated vocal": 23,
+      "silence for offscreen singing": 2
+    }
+  },
+  {
+    "title": "The Day the Fu Lu Died",
+    "wav_windows": 28,
+    "source_frames": 3902,
+    "conditioning": {
+      "silence for offscreen singing": 28
+    }
+  },
+  {
+    "title": "Come Back to Me",
+    "wav_windows": 34,
+    "source_frames": 5760,
+    "conditioning": {
+      "silence for offscreen singing": 8,
+      "isolated vocal": 26
+    }
+  },
+  {
+    "title": "One More Day With Fu",
+    "wav_windows": 29,
+    "source_frames": 3984,
+    "conditioning": {
+      "silence for offscreen singing": 29
+    }
+  },
+  {
+    "title": "Thirteen Years",
+    "wav_windows": 24,
+    "source_frames": 3552,
+    "conditioning": {
+      "silence for offscreen singing": 24
+    }
+  },
+  {
+    "title": "Play It Again, Fu",
+    "wav_windows": 24,
+    "source_frames": 3624,
+    "conditioning": {
+      "isolated vocal": 24
+    }
+  }
+]

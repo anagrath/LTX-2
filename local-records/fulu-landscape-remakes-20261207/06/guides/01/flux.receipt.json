@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.63730773498537,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Candid nose-forward landscape of the exact gray-white dog with recognizable crest and black nose from the source. She sits on a purple velvet low bench in a pop-concert greenroom. Place a solid unprinted red metal snack tin closed far behind on a high table, and focus entirely on Fu's eyes and face. Warm mirror bulbs in gentle blur, hot pink and amber palette. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. The red tin is a solid color with a plain unmolded surface; magazine-free tabletop. Keep the dog in the foreground independent of the tin. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Candid nose-forward landscape of the exact gray-white dog with recognizable crest and black nose from the source. She sits on a purple velvet low bench in a pop-concert greenroom. Place a solid unprinted red metal snack tin closed far behind on a high table, and focus entirely on Fu's eyes and face. Warm mirror bulbs in gentle blur, hot pink and amber palette. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. The red tin is a solid color with a plain unmolded surface; magazine-free tabletop. Keep the dog in the foreground independent of the tin. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070601,
+    "upsampled": false,
+    "generation_s": 18.041077,
+    "activation_s": 9.1e-05,
+    "cache_before": {
+      "bytes": 90903552,
+      "entries": 11,
+      "hits": 9,
+      "misses": 11
+    },
+    "cache_after": {
+      "bytes": 104020992,
+      "entries": 12,
+      "hits": 10,
+      "misses": 12
+    },
+    "peak_allocated_bytes": 18869225472,
+    "peak_reserved_bytes": 23278387200,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/06/guides/01/guide.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.598356760980096,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Nighttime Fourth of July pop music video close landscape. Center the same petite white-gray silky tufted dog sitting still in the open passenger doorway of her stationary red Jeep. Her nose and eyes are clear, original markings and crest, navy bandana. The door and red exterior occupy the lower side of frame. Warm gentle light from just outside the Jeep illuminates her face fully. High behind her in the deep navy sky one small, distant gold and white show firework and small red pinpoints, well clear of her face. Compose a graceful medium close landscape at her eye level. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Nighttime Fourth of July pop music video close landscape. Center the same petite white-gray silky tufted dog sitting still in the open passenger doorway of her stationary red Jeep. Her nose and eyes are clear, original markings and crest, navy bandana. The door and red exterior occupy the lower side of frame. Warm gentle light from just outside the Jeep illuminates her face fully. High behind her in the deep navy sky one small, distant gold and white show firework and small red pinpoints, well clear of her face. Compose a graceful medium close landscape at her eye level. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070506,
+    "upsampled": false,
+    "generation_s": 18.051244,
+    "activation_s": 8.9e-05,
+    "cache_before": {
+      "bytes": 258631680,
+      "entries": 24,
+      "hits": 49,
+      "misses": 55
+    },
+    "cache_after": {
+      "bytes": 255352320,
+      "entries": 24,
+      "hits": 50,
+      "misses": 56
+    },
+    "peak_allocated_bytes": 18869880832,
+    "peak_reserved_bytes": 23133683712,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/05/guides/06/guide.png"
+  }
+}

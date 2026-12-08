@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. 16:9 frame 16:9 frame live-action cutaway from a locked floor-level camera. The object is the exact rigid rectangular black smartphone in the reference. It touches down face down on the warm wooden floor beside the dark blue couch, then the single hand opens its fingers and withdraws upward slowly. The smartphone stays on the floor motionless, screen down, showing its matte dark back and tiny camera bump. The room, warm light, wood floor and navy blanket remain consistent. Only a human hand and a smartphone; no faces, animals, text or graphics. The song is entirely offscreen."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    121.29166666666667,
+    126.5
+  ],
+  "transition": "Independent planned cut"
+}

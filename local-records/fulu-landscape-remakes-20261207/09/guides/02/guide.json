@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. An unoccupied environment, with no animal or person visible. Choose a natural cinematic angle that makes the action and environment readable. Quiet widescreen photorealistic memorial film. The song plays entirely offscreen. Retain the unoccupied spaces shown in the source without new performers. Parked Jeep, warm radio light reflecting gently in the red trim. One relaxed hand makes a single small deliberate movement to turn the volume knob, then withdraws. Ease focus toward the folded blanket in the empty seat. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. An unoccupied environment, with no animal or person visible. Choose a natural cinematic angle that makes the action and environment readable. Quiet widescreen photorealistic memorial film. The song plays entirely offscreen. Retain the unoccupied spaces shown in the source without new performers. Parked Jeep, warm radio light reflecting gently in the red trim. One relaxed hand makes a single small deliberate movement to turn the volume knob, then withdraws. Ease focus toward the folded blanket in the empty seat. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070902,
+  "upsampled": false,
+  "generation_s": 3.424714,
+  "activation_s": 9.9e-05,
+  "cache_before": {
+    "bytes": 262391808,
+    "entries": 28,
+    "hits": 79,
+    "misses": 79
+  },
+  "cache_after": {
+    "bytes": 255833088,
+    "entries": 28,
+    "hits": 79,
+    "misses": 80
+  },
+  "peak_allocated_bytes": 18369162240,
+  "peak_reserved_bytes": 23169335296
+}

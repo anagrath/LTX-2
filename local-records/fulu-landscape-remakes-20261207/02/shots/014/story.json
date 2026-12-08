@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Native 16:9 frame 16:9 frame photorealistic cinematic adventure-pop music video. Keep the full dog head and ears within the 16:9 frame. Preserve the exact real female dog FuLu from this reference: long white silky muzzle hair and shaggy crest, dark eyes, black nose, floppy gray silky ears, delicate face and gray-white natural canine body. Same red Jeep and black leather passenger seat. Bright natural alpine light, blue sky, pine forest, rocky mountain trail and snowy peaks. Preserve her face, fur length, canine anatomy and reference composition throughout. Clean cinematic picture, no captions, subtitles, words, lettering, logos or watermarks. \nSCENE / ACTION:\nExterior tracking view matching reference. The red Jeep drives slowly FORWARD uphill along the broad rocky trail. Tires rotate and suspension gently rocks over small stones. Track alongside at the same camera distance; mountain landscape moves naturally with parallax. FuLu stays INSIDE the front passenger seat. Driver is silent and remains a subtle background presence, no driver closeup. Voice is offscreen soundtrack; do not bring dog outside the car.\nVOICE / PERFORMANCE:\nFuLu is the single feminine pop lead. Supplied audio is fixed. Natural canine mouth articulation follows vocal phrasing in interior shots, relaxed mouth in pauses; real dog throughout. Exterior shots use the song as offscreen soundtrack, no visible singer required. The driver is silent."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    101.33333333333333,
+    109.08333333333333
+  ],
+  "transition": "Independent planned cut"
+}

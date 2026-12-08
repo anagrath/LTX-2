@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "Fu is the sole visible vocalist. Her natural canine jaw and lips articulate the supplied isolated lead syllables, closing and resting between phrases. Keep the muzzle visible. Small eye and ear reactions, steady head and natural body movements. No generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Photorealistic original FuLu rap performance. Match the reference camera position and scene, following the supplied FuLu vocal with subtle canine jaw movements and rhythmic head movements. If this is a walking shot, keep her natural gait; if it is a close-up, preserve that framing and gaze. One dog, no on-screen text. Continue her position and walking motion directly from the initial frame, with the camera rolling back on the same autumn path."
+  ],
+  "active_singer": "Fu Lu",
+  "source_audio_interval": [
+    8.666666666666666,
+    17.333333333333332
+  ],
+  "transition": "Independent planned cut"
+}

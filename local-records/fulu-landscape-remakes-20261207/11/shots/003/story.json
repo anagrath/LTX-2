@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Photorealistic 16:9 frame memory film, intimate soft natural light and restrained camera motion, stable framing and background, no captions, lyric writing, logos or text. The vocal is offscreen in the soundtrack. Fu silently acts in the shot with a natural relaxed closed muzzle and no articulation. Keep her exact gray-white face markings, silky fringe, nose, dark eyes and petite canine body. From inside the car, Fu settles on the red passenger seat and turns her face to the half-open window. Subtle morning light glides across the fur; she sniffs with closed mouth and slightly fluttering bangs."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    18.25,
+    22.625
+  ],
+  "transition": "Independent planned cut"
+}

@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable.  Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable.  Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070516,
+  "upsampled": false,
+  "generation_s": 17.555468,
+  "activation_s": 9e-05,
+  "cache_before": {
+    "bytes": 266589696,
+    "entries": 25,
+    "hits": 62,
+    "misses": 62
+  },
+  "cache_after": {
+    "bytes": 266589696,
+    "entries": 25,
+    "hits": 64,
+    "misses": 62
+  },
+  "peak_allocated_bytes": 18821640192,
+  "peak_reserved_bytes": 23169335296
+}

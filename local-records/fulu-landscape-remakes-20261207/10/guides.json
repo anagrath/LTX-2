@@ -1,0 +1,74 @@
+[
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/00/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/00/flux.json",
+    "scene": "waiting",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "0025",
+      "0075",
+      "1909",
+      "4340"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/01/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/01/flux.json",
+    "scene": "window",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "0025",
+      "0075",
+      "1909",
+      "4340"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/02/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/02/flux.json",
+    "scene": "singing",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "1802",
+      "4966",
+      "4340",
+      "4965"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/03/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/03/flux.json",
+    "scene": "arrival",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "0025",
+      "0075",
+      "1909",
+      "4340"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/04/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/04/flux.json",
+    "scene": "dooropen",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "4341",
+      "4967",
+      "1912",
+      "1802"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/05/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/10/guides/05/flux.json",
+    "scene": "reunion",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "1802",
+      "4966",
+      "4340",
+      "4965"
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "tracks": [
+    {
+      "album": 7,
+      "title": "And the Grammy Goes to Fu",
+      "shots_ready": 19,
+      "shots_total": 19,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 1,
+      "title": "My Name Is Fu",
+      "shots_ready": 7,
+      "shots_total": 7,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 6,
+      "title": "Put Fu on the List",
+      "shots_ready": 17,
+      "shots_total": 17,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 4,
+      "title": "Who's a Good Girl?",
+      "shots_ready": 18,
+      "shots_total": 18,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 8,
+      "title": "Just Like Tupac",
+      "shots_ready": 25,
+      "shots_total": 25,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 3,
+      "title": "Pat My Belly",
+      "shots_ready": 32,
+      "shots_total": 32,
+      "delivered": false,
+      "review_needed": true
+    },
+    {
+      "album": 13,
+      "title": "Play It Again, Fu",
+      "shots_ready": 24,
+      "shots_total": 24,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 5,
+      "title": "The Red, White, and Fu",
+      "shots_ready": 34,
+      "shots_total": 34,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 12,
+      "title": "Thirteen Years",
+      "shots_ready": 24,
+      "shots_total": 24,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 11,
+      "title": "One More Day With Fu",
+      "shots_ready": 14,
+      "shots_total": 29,
+      "delivered": false,
+      "review_needed": false
+    },
+    {
+      "album": 9,
+      "title": "The Day the Fu Lu Died",
+      "shots_ready": 28,
+      "shots_total": 28,
+      "delivered": false,
+      "review_needed": true
+    },
+    {
+      "album": 2,
+      "title": "Take Me Higher",
+      "shots_ready": 35,
+      "shots_total": 35,
+      "delivered": true,
+      "review_needed": false
+    },
+    {
+      "album": 10,
+      "title": "Come Back to Me",
+      "shots_ready": 34,
+      "shots_total": 34,
+      "delivered": true,
+      "review_needed": false
+    }
+  ],
+  "host_status": "assigned-hosts.json"
+}

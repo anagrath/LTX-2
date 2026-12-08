@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Photorealistic landscape landscape intimate memory from a quiet acoustic country music video. The exact little female dog Fu from the supplied photograph, with her silky side-parted white bangs, gray-black patch on one side of the face and ear, dark bright eyes, black nose, delicate small paws, wispy white muzzle and natural petite Chinese Crested build. Preserve the face pattern, real canine posture and small size. A private everyday moment seen by her person, softly lit, without visible text or graphic elements. Match the original gray woven patio chair with its aluminum frame and simple paved patio. From the person's point of view above her, Fu sits on the cushion looking up with direct gentle eye contact, her forepaws visible. Soft diffused outdoor daylight, roughly the source composition with room for her ears. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Photorealistic landscape landscape intimate memory from a quiet acoustic country music video. The exact little female dog Fu from the supplied photograph, with her silky side-parted white bangs, gray-black patch on one side of the face and ear, dark bright eyes, black nose, delicate small paws, wispy white muzzle and natural petite Chinese Crested build. Preserve the face pattern, real canine posture and small size. A private everyday moment seen by her person, softly lit, without visible text or graphic elements. Match the original gray woven patio chair with its aluminum frame and simple paved patio. From the person's point of view above her, Fu sits on the cushion looking up with direct gentle eye contact, her forepaws visible. Soft diffused outdoor daylight, roughly the source composition with room for her ears. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070911,
+  "upsampled": false,
+  "generation_s": 17.984619,
+  "activation_s": 9.1e-05,
+  "cache_before": {
+    "bytes": 259112448,
+    "entries": 29,
+    "hits": 91,
+    "misses": 83
+  },
+  "cache_after": {
+    "bytes": 259112448,
+    "entries": 29,
+    "hits": 93,
+    "misses": 83
+  },
+  "peak_allocated_bytes": 18870142976,
+  "peak_reserved_bytes": 23169335296
+}

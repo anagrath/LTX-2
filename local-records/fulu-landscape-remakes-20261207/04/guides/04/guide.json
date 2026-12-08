@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Photorealistic landscape landscape intimate memory from a quiet acoustic country music video. The exact little female dog Fu from the supplied photograph, with her silky side-parted white bangs, gray-black patch on one side of the face and ear, dark bright eyes, black nose, delicate small paws, wispy white muzzle and natural petite Chinese Crested build. Preserve the face pattern, real canine posture and small size. A private everyday moment seen by her person, softly lit, without visible text or graphic elements. Warm lived-in home with a simple couch, a soft woven blue blanket and amber window light. Fu lies loosely on her side looking toward a natural hand resting softly on her chest, two little paws relaxed. Medium close-up, whole head and upper body visible. Same unadorned dog from the photograph, no apparel. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Photorealistic landscape landscape intimate memory from a quiet acoustic country music video. The exact little female dog Fu from the supplied photograph, with her silky side-parted white bangs, gray-black patch on one side of the face and ear, dark bright eyes, black nose, delicate small paws, wispy white muzzle and natural petite Chinese Crested build. Preserve the face pattern, real canine posture and small size. A private everyday moment seen by her person, softly lit, without visible text or graphic elements. Warm lived-in home with a simple couch, a soft woven blue blanket and amber window light. Fu lies loosely on her side looking toward a natural hand resting softly on her chest, two little paws relaxed. Medium close-up, whole head and upper body visible. Same unadorned dog from the photograph, no apparel. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070404,
+  "upsampled": false,
+  "generation_s": 18.052636,
+  "activation_s": 9.8e-05,
+  "cache_before": {
+    "bytes": 164929536,
+    "entries": 19,
+    "hits": 15,
+    "misses": 19
+  },
+  "cache_after": {
+    "bytes": 178046976,
+    "entries": 20,
+    "hits": 16,
+    "misses": 20
+  },
+  "peak_allocated_bytes": 18869225472,
+  "peak_reserved_bytes": 23278387200
+}

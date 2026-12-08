@@ -1,0 +1,65 @@
+{
+  "soundtrack": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/soundtrack.wav",
+  "source": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - My Name Is Fu - Landscape Music Video Review 2.mp4",
+  "source_audio_hash": "SHA256=47cf5ab3e4003ba177bbbb1e12db4f2ee1c24fceafa7c6ff69c537d34527fd79",
+  "lead_gain": 0.9560866368696981,
+  "demucs_checkpoint_sha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+  "shots": [
+    {
+      "index": 0,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/000/audio.wav",
+      "sha256": "972b4c08e6d61861aa537980ffe94e6f192817f8144b43c1a044ad56ea8317f9",
+      "source_start_sample": 0,
+      "samples": 418000,
+      "method": "original mix"
+    },
+    {
+      "index": 1,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/001/audio.wav",
+      "sha256": "198a19d9bec1e89fac1d42250b9c64afcdfdb497fb805d98fcf0cb6e5c689fa7",
+      "source_start_sample": 416000,
+      "samples": 418000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 2,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/002/audio.wav",
+      "sha256": "53859ff9b41c2feed629edad5fdbf90913036065995e48e7e1425f2a260be7bf",
+      "source_start_sample": 832000,
+      "samples": 418000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 3,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/003/audio.wav",
+      "sha256": "6ae59288c16ffbf763262f1cdeec0508619c55851624571032a5e759d11bccb4",
+      "source_start_sample": 1248000,
+      "samples": 418000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 4,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/004/audio.wav",
+      "sha256": "25df7e4272a8a2a9495bfd6d8adae47b89b5ba53b436e6ae6b123ccdc6eb6fe3",
+      "source_start_sample": 1664000,
+      "samples": 418000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 5,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/005/audio.wav",
+      "sha256": "39aa9aed043133ba21147a53d4d53c4d1237ec67dcd018b2accf03c7dfb74d8c",
+      "source_start_sample": 2080000,
+      "samples": 418000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 6,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/01/shots/006/audio.wav",
+      "sha256": "f83c30f9cfffdd47e8d1951037d5ad27c01dffaae7381400eb2a4fcdad528997",
+      "source_start_sample": 2496000,
+      "samples": 418000,
+      "method": "isolated vocal"
+    }
+  ]
+}

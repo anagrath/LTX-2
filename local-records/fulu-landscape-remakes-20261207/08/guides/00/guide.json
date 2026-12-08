@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Photorealistic 16:9 frame music video, crisp warm red highlights and warm-purple shadows, stable framing and background, no captions, lyric writing, logos or text. Fu, the same little female dog, is the only visible rapper. Synchronize discreet natural canine jaw movement to the supplied solo female rap. Her mouth rests between words. Keep head, eyes, distinctive crest and real nose consistent in every frame. From the opening frame, Fu raps straight to the low camera, big nose in the foreground. Her eyes track the lens and the wispy forelock moves with two small nods. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. Photorealistic 16:9 frame music video, crisp warm red highlights and warm-purple shadows, stable framing and background, no captions, lyric writing, logos or text. Fu, the same little female dog, is the only visible rapper. Synchronize discreet natural canine jaw movement to the supplied solo female rap. Her mouth rests between words. Keep head, eyes, distinctive crest and real nose consistent in every frame. From the opening frame, Fu raps straight to the low camera, big nose in the foreground. Her eyes track the lens and the wispy forelock moves with two small nods. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070800,
+  "upsampled": false,
+  "generation_s": 18.050401,
+  "activation_s": 9.4e-05,
+  "cache_before": {
+    "bytes": 178046976,
+    "entries": 20,
+    "hits": 16,
+    "misses": 20
+  },
+  "cache_after": {
+    "bytes": 191164416,
+    "entries": 21,
+    "hits": 17,
+    "misses": 21
+  },
+  "peak_allocated_bytes": 18869225472,
+  "peak_reserved_bytes": 23278387200
+}

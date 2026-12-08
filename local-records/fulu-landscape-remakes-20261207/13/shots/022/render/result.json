@@ -1,0 +1,37 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/tasks/13-022-5a77e642/audio.wav",
+  "audio_sha256": "d3f44b6c657f64922efa54aad1966ead36e8da4ee3be9919e2b069bcc57affd0",
+  "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/tasks/13-022-5a77e642/guide.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 153,
+  "fps": 24,
+  "seed": 202612088022,
+  "glm_state": {
+    "scoped_halo_reservation": "qa-2026-12-07T170059485Z-a51554",
+    "local_hip": true
+  },
+  "image_conditioning": [
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/tasks/13-022-5a77e642/guide.png",
+      "sha256": "1e75188796d3cc6324ee2bf45d3fb3fb2fc6a6534c734695dc959a3afc35f316",
+      "strength": 1.0,
+      "binding": "replace",
+      "frame_idx": 0
+    },
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/tasks/13-022-5a77e642/guide.png",
+      "sha256": "1e75188796d3cc6324ee2bf45d3fb3fb2fc6a6534c734695dc959a3afc35f316",
+      "strength": 0.75,
+      "binding": "guide",
+      "frame_idx": 0
+    }
+  ],
+  "wall_s": 321.377935168799,
+  "peak_allocated_bytes": 46148860928,
+  "peak_reserved_bytes": 46535802880
+}

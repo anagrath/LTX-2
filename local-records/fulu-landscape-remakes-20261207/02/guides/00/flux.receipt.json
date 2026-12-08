@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.900241473980714,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Create a native landscape landscape landscape cinematic photorealistic still, using the two supplied images: first is the exact dog FuLu identity photograph, second is the selected mountain Jeep scene and setting. Preserve the EXACT individual female FuLu: long white silky muzzle hair and white shaggy crest, black nose, glossy dark eyes, floppy gray ears, gray-white long coat, small natural canine body. Same red Jeep, black seats and red dashboard, sunny mountain forest and snowcapped alpine peaks. Recompose this scene for a tall phone screen. Fill the entire landscape frame with the scene, no inset, no borders or blurred panels. Interior camera from driver side toward FuLu sitting upright in the front passenger seat. Her full head, floppy ears, upper body and front paws stay inside landscape frame, face prominent and centered, red dashboard and passenger door establish the Jeep at image left, black seat behind her. Retain the light, mood and mountain views of the second image. Mouth slightly open, bright happy singing expression, natural canine face. FuLu sits alone in the passenger seat. Only the dog is visible, with both her natural front paws on the black seat. Her person is offscreen; the foreground shows only the dog and car. No text, subtitles, lettering, watermarks or logos. Preserve recognizable canine identity, natural proportions, single dog, one head, no clothing. The roof sun visor is completely smooth plain gray material without any printed label or lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Create a native landscape landscape landscape cinematic photorealistic still, using the two supplied images: first is the exact dog FuLu identity photograph, second is the selected mountain Jeep scene and setting. Preserve the EXACT individual female FuLu: long white silky muzzle hair and white shaggy crest, black nose, glossy dark eyes, floppy gray ears, gray-white long coat, small natural canine body. Same red Jeep, black seats and red dashboard, sunny mountain forest and snowcapped alpine peaks. Recompose this scene for a tall phone screen. Fill the entire landscape frame with the scene, no inset, no borders or blurred panels. Interior camera from driver side toward FuLu sitting upright in the front passenger seat. Her full head, floppy ears, upper body and front paws stay inside landscape frame, face prominent and centered, red dashboard and passenger door establish the Jeep at image left, black seat behind her. Retain the light, mood and mountain views of the second image. Mouth slightly open, bright happy singing expression, natural canine face. FuLu sits alone in the passenger seat. Only the dog is visible, with both her natural front paws on the black seat. Her person is offscreen; the foreground shows only the dog and car. No text, subtitles, lettering, watermarks or logos. Preserve recognizable canine identity, natural proportions, single dog, one head, no clothing. The roof sun visor is completely smooth plain gray material without any printed label or lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070200,
+    "upsampled": false,
+    "generation_s": 18.401835,
+    "activation_s": 8.9e-05,
+    "cache_before": {
+      "bytes": 260030976,
+      "entries": 24,
+      "hits": 28,
+      "misses": 34
+    },
+    "cache_after": {
+      "bytes": 260030976,
+      "entries": 23,
+      "hits": 29,
+      "misses": 35
+    },
+    "peak_allocated_bytes": 18916679168,
+    "peak_reserved_bytes": 23135780864,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/guides/00/guide.png"
+  }
+}

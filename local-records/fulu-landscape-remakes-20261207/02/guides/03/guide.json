@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Native landscape landscape landscape cinematic photorealistic view of the SAME red Jeep from the second image slowly crossing a SHALLOW CLEAR CREEK on a rocky alpine trail. WATER fills the bottom third of the landscape image, with wet stones and small splashes around the tires. Entire red Jeep including all wheels and roof fits INSIDE the landscape frame, viewed from a more frontal three-quarter angle at a slightly farther camera distance so the car fits within the central85percent of image width. FuLu, exact small gray-white shaggy dog from the first photo with long silky white muzzle hair and dark eyes, remains INSIDE the front passenger seat. Silent anonymous driver on far side. Towering green pines and snowy mountain peaks fill the top half. Sunny natural light, mountain adventure. Natural vehicle proportions, four wheels, no extra dogs. Blank dark license plate, smooth red body without badges. No text, logos, lettering, subtitles or borders. This scene takes place in shallow flowing water, tire contact in the creek. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Native landscape landscape landscape cinematic photorealistic view of the SAME red Jeep from the second image slowly crossing a SHALLOW CLEAR CREEK on a rocky alpine trail. WATER fills the bottom third of the landscape image, with wet stones and small splashes around the tires. Entire red Jeep including all wheels and roof fits INSIDE the landscape frame, viewed from a more frontal three-quarter angle at a slightly farther camera distance so the car fits within the central85percent of image width. FuLu, exact small gray-white shaggy dog from the first photo with long silky white muzzle hair and dark eyes, remains INSIDE the front passenger seat. Silent anonymous driver on far side. Towering green pines and snowy mountain peaks fill the top half. Sunny natural light, mountain adventure. Natural vehicle proportions, four wheels, no extra dogs. Blank dark license plate, smooth red body without badges. No text, logos, lettering, subtitles or borders. This scene takes place in shallow flowing water, tire contact in the creek. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070203,
+  "upsampled": false,
+  "generation_s": 18.055203,
+  "activation_s": 8.7e-05,
+  "cache_before": {
+    "bytes": 266589696,
+    "entries": 23,
+    "hits": 32,
+    "misses": 36
+  },
+  "cache_after": {
+    "bytes": 260030976,
+    "entries": 22,
+    "hits": 33,
+    "misses": 37
+  },
+  "peak_allocated_bytes": 18870536192,
+  "peak_reserved_bytes": 23135780864
+}

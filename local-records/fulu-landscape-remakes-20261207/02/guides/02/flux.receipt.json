@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.663355063996278,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Create a native landscape landscape landscape cinematic photorealistic still, using the two supplied images: first is the exact dog FuLu identity photograph, second is the selected mountain Jeep scene and setting. Preserve the EXACT individual female FuLu: long white silky muzzle hair and white shaggy crest, black nose, glossy dark eyes, floppy gray ears, gray-white long coat, small natural canine body. Same red Jeep, black seats and red dashboard, sunny mountain forest and snowcapped alpine peaks. Recompose this scene for a tall phone screen. Fill the entire landscape frame with the scene, no inset, no borders or blurred panels. Exterior front passenger three-quarter view of the red Jeep, all four wheels and roof inside the frame with generous framing room. Jeep occupies the central lower two-thirds, tall pines and majestic snowy mountain peaks fill the upper background. FuLu is visible INSIDE the front passenger seat, silent anonymous driver on far side. Keep the setting and action location of second image, creek crossing if water is present, rocky switchback if dirt trail is present. Keep the license plate a completely blank dark rectangle, smooth body panels without badges, letters or symbols. Natural vehicle geometry. No text, subtitles, lettering, watermarks or logos. Preserve recognizable canine identity, natural proportions, single dog, one head, no clothing. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Create a native landscape landscape landscape cinematic photorealistic still, using the two supplied images: first is the exact dog FuLu identity photograph, second is the selected mountain Jeep scene and setting. Preserve the EXACT individual female FuLu: long white silky muzzle hair and white shaggy crest, black nose, glossy dark eyes, floppy gray ears, gray-white long coat, small natural canine body. Same red Jeep, black seats and red dashboard, sunny mountain forest and snowcapped alpine peaks. Recompose this scene for a tall phone screen. Fill the entire landscape frame with the scene, no inset, no borders or blurred panels. Exterior front passenger three-quarter view of the red Jeep, all four wheels and roof inside the frame with generous framing room. Jeep occupies the central lower two-thirds, tall pines and majestic snowy mountain peaks fill the upper background. FuLu is visible INSIDE the front passenger seat, silent anonymous driver on far side. Keep the setting and action location of second image, creek crossing if water is present, rocky switchback if dirt trail is present. Keep the license plate a completely blank dark rectangle, smooth body panels without badges, letters or symbols. Natural vehicle geometry. No text, subtitles, lettering, watermarks or logos. Preserve recognizable canine identity, natural proportions, single dog, one head, no clothing. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070202,
+    "upsampled": false,
+    "generation_s": 18.296141,
+    "activation_s": 8.8e-05,
+    "cache_before": {
+      "bytes": 260030976,
+      "entries": 23,
+      "hits": 31,
+      "misses": 35
+    },
+    "cache_after": {
+      "bytes": 266589696,
+      "entries": 23,
+      "hits": 32,
+      "misses": 36
+    },
+    "peak_allocated_bytes": 18907075584,
+    "peak_reserved_bytes": 23135780864,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/guides/02/guide.png"
+  }
+}

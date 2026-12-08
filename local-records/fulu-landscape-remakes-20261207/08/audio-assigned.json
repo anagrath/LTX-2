@@ -1,0 +1,209 @@
+{
+  "soundtrack": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/soundtrack.wav",
+  "source": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - Just like 2 Pack - Landscape Music Video Review 1.mp4",
+  "source_audio_hash": "SHA256=f3b24005ef3d493e67c3ba09b6b90076ac31a8c1b36b9bb1cb078138825b0ac7",
+  "lead_gain": 1.4125375446227544,
+  "demucs_checkpoint_sha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+  "shots": [
+    {
+      "index": 0,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/000/audio.wav",
+      "sha256": "8561cd7f53b7ea5ee142a20bea8090c0fc6ffcfe1c5d549b35e0971d589eab55",
+      "source_start_sample": 0,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 1,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/001/audio.wav",
+      "sha256": "505f537d26fe5bc01e214c91c80be47f54ac60e567674b3a6a1ddda3ac83e4cd",
+      "source_start_sample": 218000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 2,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/002/audio.wav",
+      "sha256": "e4d3a08957a2969d842ca6b63aeea9e4011b6a20dd055a6b19cf2772b78aa7e2",
+      "source_start_sample": 436000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 3,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/003/audio.wav",
+      "sha256": "a8dbdc418923a1a8acdd211c3166ca73d5b0403c2676e11dd68fabacc07760fd",
+      "source_start_sample": 666000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 4,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/004/audio.wav",
+      "sha256": "d116d81dc9d2a0bdc7a0a8cadb1fd738d467ab02b5c2ced04619141b929c2e52",
+      "source_start_sample": 896000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 5,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/005/audio.wav",
+      "sha256": "6e3852bfc18dd22569f146551237ccf585d53fcc444b4b4c36847268fba19aba",
+      "source_start_sample": 1132000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 6,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/006/audio.wav",
+      "sha256": "f9e19ed5b4402f015743958de439c818e1fee61f683c3644d4794ea57be63e02",
+      "source_start_sample": 1368000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 7,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/007/audio.wav",
+      "sha256": "d521e971a357397f34d9e24da51a9720ee61783ce087945fe044272a2ca4c36d",
+      "source_start_sample": 1594000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 8,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/008/audio.wav",
+      "sha256": "716486274e2877f74febfe79a3180136dd914621f6796a2f85979e6a28fc17a8",
+      "source_start_sample": 1820000,
+      "samples": 402000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 9,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/009/audio.wav",
+      "sha256": "1fbc55031091c7f9fc3a255065de88280493ecfd9da72820b2907a98e54aaf76",
+      "source_start_sample": 2214000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 10,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/010/audio.wav",
+      "sha256": "3a6dddb3355a4396998055ce090740f56951c117e39893087f0cc732688402f1",
+      "source_start_sample": 2446000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 11,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/011/audio.wav",
+      "sha256": "07e09a04fd7e4bea8dc5e1b97b38919a08319304862e893bf9149e8aeb2330a3",
+      "source_start_sample": 2680000,
+      "samples": 258000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 12,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/012/audio.wav",
+      "sha256": "bd9b9a201f9eac8d86c42d962404e5aa5d4329dd62dfa1e7819fe35eeb7e1ebe",
+      "source_start_sample": 2924000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 13,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/013/audio.wav",
+      "sha256": "4384b331ce9cbfb6c1c849ef168d13823af6d2a2fe78cd3e85e25958ac592408",
+      "source_start_sample": 3166000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 14,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/014/audio.wav",
+      "sha256": "85bf2dfb7e699dae8834b8e17ac0d6ef729e9b718f4f2bcb10b52c5d50fa0a77",
+      "source_start_sample": 3390000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 15,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/015/audio.wav",
+      "sha256": "62ff3afc749f6e4d1773d81bb9132ac88f354fb4959b4baf39224c215726d07e",
+      "source_start_sample": 3614000,
+      "samples": 258000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 16,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/016/audio.wav",
+      "sha256": "4056a26e60d893901300fb773b46091c2a2d75661184409917e3ffb900976a18",
+      "source_start_sample": 3862000,
+      "samples": 258000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 17,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/017/audio.wav",
+      "sha256": "b19b2cfb742faea1ce59feed32b8f3f93db3e9b4d1fa27c78c06dd6d9ada224b",
+      "source_start_sample": 4110000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 18,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/018/audio.wav",
+      "sha256": "fc410e72b50f318c4522d9c7775d3e5604a111296add6d6cbf9e5a119e8c7d47",
+      "source_start_sample": 4332000,
+      "samples": 226000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 19,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/019/audio.wav",
+      "sha256": "8f3ff95bbae46799ffab0c3931028a6d3c76e97e514fcffbba7fdd321093d1cc",
+      "source_start_sample": 4554000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 20,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/020/audio.wav",
+      "sha256": "1ce785d4fdea9cdd8cf21272e8399ebade94ee6142827f48c897f7609fa4bde4",
+      "source_start_sample": 4784000,
+      "samples": 242000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 21,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/021/audio.wav",
+      "sha256": "6e4bfc7b2dabaf4f0b9cc963af32fee935e57bb1e5d4408669e69dfaf8d76134",
+      "source_start_sample": 5014000,
+      "samples": 290000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 22,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/022/audio.wav",
+      "sha256": "03cd6f0c39aa356e877879bd98681eab636784b7976ff5972d3b0398c495e2e3",
+      "source_start_sample": 5290000,
+      "samples": 290000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 23,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/023/audio.wav",
+      "sha256": "51a11835a9172ac3e3d517ff81fba78b998586cf0b8bc6ed42118440a61942dd",
+      "source_start_sample": 5568000,
+      "samples": 386000,
+      "method": "silence for offscreen singing"
+    },
+    {
+      "index": 24,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/08/shots/024/audio.wav",
+      "sha256": "51a11835a9172ac3e3d517ff81fba78b998586cf0b8bc6ed42118440a61942dd",
+      "source_start_sample": 5952000,
+      "samples": 386000,
+      "method": "silence for offscreen singing"
+    }
+  ]
+}

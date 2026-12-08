@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Exterior view of the red Jeep stopped outside an elegant music awards venue at night. The same tiny gray-white shaggy female dog from the input photos sits on the passenger seat with the door open facing the camera, her full face and head tuft in sharp focus, all her paws inside the vehicle. Red carpet begins just beyond the curb and gold-lit stanchions lead away. Eye-level camera just outside the door, a few distant blurred photographers, polished warm gold and red awards-night color. Photorealistic cinematic landscape landscape, lively awards-night atmosphere, rely on visual decor without writing or logos. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Exterior view of the red Jeep stopped outside an elegant music awards venue at night. The same tiny gray-white shaggy female dog from the input photos sits on the passenger seat with the door open facing the camera, her full face and head tuft in sharp focus, all her paws inside the vehicle. Red carpet begins just beyond the curb and gold-lit stanchions lead away. Eye-level camera just outside the door, a few distant blurred photographers, polished warm gold and red awards-night color. Photorealistic cinematic landscape landscape, lively awards-night atmosphere, rely on visual decor without writing or logos. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070700,
+  "upsampled": false,
+  "generation_s": 20.247879,
+  "activation_s": 0.000105,
+  "cache_before": {
+    "bytes": 11718144,
+    "entries": 2,
+    "hits": 2,
+    "misses": 2
+  },
+  "cache_after": {
+    "bytes": 26715648,
+    "entries": 4,
+    "hits": 2,
+    "misses": 4
+  },
+  "peak_allocated_bytes": 18869225472,
+  "peak_reserved_bytes": 22636658688
+}

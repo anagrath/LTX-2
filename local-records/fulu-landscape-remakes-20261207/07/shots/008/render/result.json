@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/07/shots/008/audio.wav",
+  "audio_sha256": "ade78d853d05d7319cc351f8291fafb4941f09d3067ac2306fc36e8f95165d27",
+  "image": "/home/anagrath/ai/outputs/fulu-landscape-20261128/lip-sync-review-20261207/fu-stage-1.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 145,
+  "fps": 24,
+  "seed": 202612082008,
+  "glm_state": {
+    "success": true,
+    "draft_loaded": false,
+    "worker_running": false,
+    "distributed_paused": true
+  },
+  "image_conditioning": [
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-20261128/lip-sync-review-20261207/fu-stage-1.png",
+      "sha256": "fd51475567a281eaabe20c48cb08e4aad3db7bde5744a2881b97baee1069c612",
+      "strength": 1.0,
+      "binding": "replace",
+      "frame_idx": 0
+    },
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-20261128/lip-sync-review-20261207/fu-stage-1.png",
+      "sha256": "fd51475567a281eaabe20c48cb08e4aad3db7bde5744a2881b97baee1069c612",
+      "strength": 0.75,
+      "binding": "guide",
+      "frame_idx": 0
+    }
+  ],
+  "wall_s": 25.712977470015176,
+  "peak_allocated_bytes": 12093663232,
+  "peak_reserved_bytes": 13144948736
+}

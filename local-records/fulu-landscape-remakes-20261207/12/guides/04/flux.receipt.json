@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.370271163003054,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. The same small gray-white dog with the recognizable face and wispy crest pauses on four paws, turning back toward camera on a sunlit path beside an open grassy field. Full small dog visible including her face and short legs. Warm early-evening backlight, friendly natural trees, eye-level framing close to ground, unhurried afternoon together. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. The same small gray-white dog with the recognizable face and wispy crest pauses on four paws, turning back toward camera on a sunlit path beside an open grassy field. Full small dog visible including her face and short legs. Warm early-evening backlight, friendly natural trees, eye-level framing close to ground, unhurried afternoon together. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612071204,
+    "upsampled": false,
+    "generation_s": 17.914235,
+    "activation_s": 9.1e-05,
+    "cache_before": {
+      "bytes": 260030976,
+      "entries": 25,
+      "hits": 68,
+      "misses": 66
+    },
+    "cache_after": {
+      "bytes": 258631680,
+      "entries": 26,
+      "hits": 68,
+      "misses": 68
+    },
+    "peak_allocated_bytes": 18832194048,
+    "peak_reserved_bytes": 23169335296,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/guide.png"
+  }
+}

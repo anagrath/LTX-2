@@ -1,0 +1,14 @@
+{
+  "caption": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Cinematic photorealistic landscape landscape still of the exact real small female Chinese Crested dog Fu from the reference. Her signal features are her very dark eyes, large real black nose, elfin proportions, white wispy spiked forelock and fine silky cream-white fringe with muted gray ear accents. Natural four-legged dog anatomy. Fun late-90s West Coast party music video; tactile film-like contrast, bright highlights, crisp readable silhouette, no typography anywhere. It is one coherent full-frame scene. Recreate the supplied candid low angle with the large black nose close to the camera, eyes clearly visible and wispy forelock catching a soft tungsten highlight. Loosen framing just enough to see the lower muzzle and head movement. The background is warm wood and a dim room. She looks right into the lens with cheeky confidence. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "images": [
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_0025.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_0075.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_1909.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4340.png"
+  ],
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "seed": 202612071206,
+  "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/06/guide.png"
+}

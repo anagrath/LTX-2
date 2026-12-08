@@ -1,0 +1,43 @@
+{
+  "play": "Original Full-Song Music Video",
+  "stage": "Full album production with one title assigned per machine",
+  "titles": 13,
+  "photo_inputs": "photo-sources.json",
+  "order": [
+    7,
+    1,
+    6,
+    4,
+    8,
+    3,
+    13,
+    5,
+    12,
+    11,
+    9,
+    2,
+    10
+  ],
+  "delivery_folder": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes",
+  "approval": "Owner authorized all 13 complete remakes and rolling Shared delivery.",
+  "review": "Deliver as new review editions. Original soundtracks and frame timelines retained.",
+  "compute": {
+    "ripper3": "Managed FLUX and LTX",
+    "ripper": "Scoped video handoff with automatic Piper restoration",
+    "mac": "Metal LTX",
+    "halo": "ROCm LTX",
+    "max": "Live Piper"
+  },
+  "pilot": "/home/anagrath/ai/outputs/fulu-landscape-20261128/lip-sync-review-20261207/RESUME.json",
+  "services": [
+    "fulu-landscape-assigned.service",
+    "fulu-landscape-recover.service",
+    "fulu-landscape-artifact-fixes.service"
+  ],
+  "per_title": "NN/RESUME.json",
+  "status": "assigned-status.json",
+  "host_status": "assigned-hosts.json",
+  "next_action": "Check assigned-status.json for verified deliveries. One More Day With Fu is rendering on the M4. Pat My Belly, The Day the Fu Lu Died, and Come Back to Me have targeted reframes documented in finish-reframe.json and are going through export checks again.",
+  "routing": "routing.json",
+  "first_delivery": "07 - And the Grammy Goes to Fu - Landscape Remake.mp4"
+}

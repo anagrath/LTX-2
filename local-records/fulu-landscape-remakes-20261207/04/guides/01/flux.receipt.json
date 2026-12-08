@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.39797990999068,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Cozy sunny living room with the exact tiny gray-white female dog sitting royally at the edge of a deep teal couch, original dark eyes, black nose, crest and short paws. Yellow throw and bright coral cushion, centered frontal landscape at dog eye level, warm bright morning light. Fu is sole subject. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Cozy sunny living room with the exact tiny gray-white female dog sitting royally at the edge of a deep teal couch, original dark eyes, black nose, crest and short paws. Yellow throw and bright coral cushion, centered frontal landscape at dog eye level, warm bright morning light. Fu is sole subject. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070401,
+    "upsampled": false,
+    "generation_s": 17.674292,
+    "activation_s": 9.4e-05,
+    "cache_before": {
+      "bytes": 135415296,
+      "entries": 16,
+      "hits": 12,
+      "misses": 16
+    },
+    "cache_after": {
+      "bytes": 145253376,
+      "entries": 17,
+      "hits": 13,
+      "misses": 17
+    },
+    "peak_allocated_bytes": 18828950016,
+    "peak_reserved_bytes": 23278387200,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/01/guide.png"
+  }
+}

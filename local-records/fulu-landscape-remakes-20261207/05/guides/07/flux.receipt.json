@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.612007262010593,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. A quiet blue-hour porch swing scene showing the same small real gray and white shaggy dog from both photos, body settled snugly on a neutral blanket on a wooden porch swing, head fully upright with clear eyes, distinct wispy crest and long fringed ears. Preserve the actual face and coat pattern. Willow green summer yard and string lights in soft bokeh in the background. Small rich warmly lit face centered in a medium three-quarter landscape. The dog is alone in the full landscape frame. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. A quiet blue-hour porch swing scene showing the same small real gray and white shaggy dog from both photos, body settled snugly on a neutral blanket on a wooden porch swing, head fully upright with clear eyes, distinct wispy crest and long fringed ears. Preserve the actual face and coat pattern. Willow green summer yard and string lights in soft bokeh in the background. Small rich warmly lit face centered in a medium three-quarter landscape. The dog is alone in the full landscape frame. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070507,
+    "upsampled": false,
+    "generation_s": 18.051222,
+    "activation_s": 9e-05,
+    "cache_before": {
+      "bytes": 255352320,
+      "entries": 24,
+      "hits": 50,
+      "misses": 56
+    },
+    "cache_after": {
+      "bytes": 266589696,
+      "entries": 24,
+      "hits": 51,
+      "misses": 57
+    },
+    "peak_allocated_bytes": 18869880832,
+    "peak_reserved_bytes": 23133683712,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/05/guides/07/guide.png"
+  }
+}

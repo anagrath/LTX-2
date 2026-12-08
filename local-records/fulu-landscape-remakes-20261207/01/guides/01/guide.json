@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. A real autumn park path with a warm canopy and fallen leaves, low eye-level camera. The one small dog faces the camera, alert and playful, full landscape scene. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. A real autumn park path with a warm canopy and fallen leaves, low eye-level camera. The one small dog faces the camera, alert and playful, full landscape scene. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070101,
+  "upsampled": false,
+  "generation_s": 17.542841,
+  "activation_s": 9.7e-05,
+  "cache_before": {
+    "bytes": 81065472,
+    "entries": 10,
+    "hits": 6,
+    "misses": 10
+  },
+  "cache_after": {
+    "bytes": 81065472,
+    "entries": 10,
+    "hits": 8,
+    "misses": 10
+  },
+  "peak_allocated_bytes": 18818166784,
+  "peak_reserved_bytes": 23278387200
+}

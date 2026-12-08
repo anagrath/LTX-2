@@ -1,0 +1,62 @@
+[
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/00/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/00/flux.json",
+    "scene": "pillow",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "0074",
+      "2401",
+      "0024",
+      "2399"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/01/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/01/flux.json",
+    "scene": "couch",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "1802",
+      "4966",
+      "4340",
+      "4965"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/02/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/02/flux.json",
+    "scene": "kitchen",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "1802",
+      "4966",
+      "4340",
+      "4965"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/03/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/03/flux.json",
+    "scene": "ankle",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "1802",
+      "4966",
+      "4340",
+      "4965"
+    ]
+  },
+  {
+    "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/04/guide.png",
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/04/flux.json",
+    "scene": "old-couch",
+    "reused_pilot": false,
+    "source_photo_ids": [
+      "1802",
+      "4966",
+      "4340",
+      "4965"
+    ]
+  }
+]

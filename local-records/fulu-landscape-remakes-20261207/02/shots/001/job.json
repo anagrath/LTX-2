@@ -1,0 +1,18 @@
+{
+  "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/guides/01/guide.png",
+  "story_plan": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/shots/001/story.json",
+  "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/shots/001/audio.wav",
+  "output_dir": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/shots/001/render",
+  "width": 1024,
+  "height": 576,
+  "num_frames": 193,
+  "chunk_frames": 193,
+  "carry_frames": 0,
+  "seed": 202612077001,
+  "identity_references": [
+    {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/02/guides/01/guide.png",
+      "strength": 0.75
+    }
+  ]
+}

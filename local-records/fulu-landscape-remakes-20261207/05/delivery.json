@@ -1,0 +1,18 @@
+{
+  "title": "The Red, White, and Fu",
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/05 - The Red, White, and Fu - Landscape Remake.mp4",
+  "sha256": "26e642fd6b73a49aa48af089fc2a581639870bb563a9340b9bfa540dd0222253",
+  "frames": 4104,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "audio_packet_sha256": "SHA256=eddb551e8b94be9b17b02084f734a94c2aa19e62eff92d3273d03836d5655331",
+  "mac_playback": "AVPlayer playback advanced to 1.140717957 s",
+  "ocr": {
+    "frames_examined": 342,
+    "hits": [],
+    "sampling_seconds": 0.5
+  },
+  "owner_review": "pending",
+  "publish": "Shared review copy"
+}

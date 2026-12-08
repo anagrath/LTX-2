@@ -1,0 +1,29 @@
+{
+  "title": "Take Me Higher",
+  "album_number": 2,
+  "source_video": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - Take Me Higher - Landscape Music Video Review 1.mp4",
+  "source_audio_hash": "SHA256=7bdda6bf0ab0c7173abf4b9b024cf98aa5b732054ba16b6a00ac56607fd07da7",
+  "source_frames": 5760,
+  "fps": 24,
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/02 - Take Me Higher - Landscape Remake.mp4",
+  "stage": "Shared review delivered",
+  "owner_review": "pending",
+  "delivery": {
+    "title": "Take Me Higher",
+    "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/02 - Take Me Higher - Landscape Remake.mp4",
+    "sha256": "01dad5ca9adbac8702789958b3149347aa98c7a2bae7e9883299b933de68f1fe",
+    "frames": 5760,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "audio_packet_sha256": "SHA256=7bdda6bf0ab0c7173abf4b9b024cf98aa5b732054ba16b6a00ac56607fd07da7",
+    "mac_playback": "AVPlayer playback advanced to 1.24043525 s",
+    "ocr": {
+      "frames_examined": 480,
+      "hits": [],
+      "sampling_seconds": 0.5
+    },
+    "owner_review": "pending",
+    "publish": "Shared review copy"
+  }
+}

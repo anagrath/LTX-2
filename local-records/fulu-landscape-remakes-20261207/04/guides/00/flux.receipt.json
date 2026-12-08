@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.33781684099813,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. The exact small shaggy gray-white dog from the source has proudly claimed a plum pillow at the head of a real human bed in a colorful cozy bedroom. One unused small dog cushion is further away on the floor. Medium low frontal landscape of Fu with eyes, muzzle and all front paws clear. Sunny peach light and a coral blanket. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. The exact small shaggy gray-white dog from the source has proudly claimed a plum pillow at the head of a real human bed in a colorful cozy bedroom. One unused small dog cushion is further away on the floor. Medium low frontal landscape of Fu with eyes, muzzle and all front paws clear. Sunny peach light and a coral blanket. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070400,
+    "upsampled": false,
+    "generation_s": 17.90876,
+    "activation_s": 9.2e-05,
+    "cache_before": {
+      "bytes": 123697152,
+      "entries": 14,
+      "hits": 12,
+      "misses": 14
+    },
+    "cache_after": {
+      "bytes": 135415296,
+      "entries": 16,
+      "hits": 12,
+      "misses": 16
+    },
+    "peak_allocated_bytes": 18828950016,
+    "peak_reserved_bytes": 23278387200,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/guides/00/guide.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "My Name Is Fu",
+  "album_number": 1,
+  "source_video": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - My Name Is Fu - Landscape Music Video Review 2.mp4",
+  "source_audio_hash": "SHA256=47cf5ab3e4003ba177bbbb1e12db4f2ee1c24fceafa7c6ff69c537d34527fd79",
+  "source_frames": 1456,
+  "fps": 24,
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/01 - My Name Is Fu - Landscape Remake.mp4",
+  "stage": "Shared review delivered",
+  "owner_review": "pending",
+  "delivery": {
+    "title": "My Name Is Fu",
+    "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/01 - My Name Is Fu - Landscape Remake.mp4",
+    "sha256": "de8339445a05ba279eca111854eb0059434299afc5b913050182a70907c45eed",
+    "frames": 1456,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "audio_packet_sha256": "SHA256=47cf5ab3e4003ba177bbbb1e12db4f2ee1c24fceafa7c6ff69c537d34527fd79",
+    "mac_playback": "AVPlayer playback advanced to 1.249307375 s",
+    "ocr": {
+      "frames_examined": 122,
+      "hits": [],
+      "sampling_seconds": 0.5
+    },
+    "owner_review": "pending",
+    "publish": "Shared review copy"
+  }
+}

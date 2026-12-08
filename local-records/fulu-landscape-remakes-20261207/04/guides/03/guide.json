@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Low landscape shot of the same tiny gray-white dog leaning affectionately against one stationary person's denim-covered ankle near the front door, hands and faces out of frame. Fu's exact dark eyes and crest face the camera clearly; her front paws stay on the textured tan rug. Warm afternoon light. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Low landscape shot of the same tiny gray-white dog leaning affectionately against one stationary person's denim-covered ankle near the front door, hands and faces out of frame. Fu's exact dark eyes and crest face the camera clearly; her front paws stay on the textured tan rug. Warm afternoon light. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070403,
+  "upsampled": false,
+  "generation_s": 17.688796,
+  "activation_s": 8.6e-05,
+  "cache_before": {
+    "bytes": 155091456,
+    "entries": 18,
+    "hits": 14,
+    "misses": 18
+  },
+  "cache_after": {
+    "bytes": 164929536,
+    "entries": 19,
+    "hits": 15,
+    "misses": 19
+  },
+  "peak_allocated_bytes": 18828950016,
+  "peak_reserved_bytes": 23278387200
+}

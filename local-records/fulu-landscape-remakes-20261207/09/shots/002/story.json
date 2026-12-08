@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Native widescreen 16:9 frame with a stable camera and full-width scenery. Preserve the reference face, coat and pose, and follow the existing soundtrack. An unoccupied hallway in the reference home throughout. A quiet still life from a low, stable camera. Evening lamplight on the empty floor beneath a dark jacket near the front door. All characters remain offscreen."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    10.25,
+    15.666666666666666
+  ],
+  "transition": "Independent planned cut"
+}

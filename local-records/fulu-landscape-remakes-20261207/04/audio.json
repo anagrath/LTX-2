@@ -1,0 +1,153 @@
+{
+  "soundtrack": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/soundtrack.wav",
+  "source": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - Who's a Good Girl - Landscape Music Video Review 1.mp4",
+  "source_audio_hash": "SHA256=3da835a2112a7fbfcb8c83feb5006d0ce411365040aeb815adc840c8851ab0e2",
+  "lead_gain": 1.4125375446227544,
+  "demucs_checkpoint_sha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+  "shots": [
+    {
+      "index": 0,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/000/audio.wav",
+      "sha256": "31834169849dba1b182525a538c8e9db2f672f4144816de071bb54d24acaceba",
+      "source_start_sample": 0,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 1,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/001/audio.wav",
+      "sha256": "0d8e859db8b1642521b8304622f4152750b779dab16faf77a36f178919a6a690",
+      "source_start_sample": 312000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 2,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/002/audio.wav",
+      "sha256": "4dad523768882bb333d79d9ed6fbe8f50961e135c10cd31a36ed05de5994943b",
+      "source_start_sample": 624000,
+      "samples": 306000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 3,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/003/audio.wav",
+      "sha256": "13ed504694b11bf48c74c0616a27eaea47866cd8fa3d320e631f0270776b9d36",
+      "source_start_sample": 928000,
+      "samples": 306000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 4,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/004/audio.wav",
+      "sha256": "09e08959a0a5ee945bd5bba0fa0c9181b5eea0d75c289923ea77e16c82754974",
+      "source_start_sample": 1234000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 5,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/005/audio.wav",
+      "sha256": "80c08c90da2ec85892b1c4da4f7ad70512148b6509ea94de3eb4a34d44efe650",
+      "source_start_sample": 1550000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 6,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/006/audio.wav",
+      "sha256": "7f73ea4a131810252972a3883f4acf82b6016cc37c3614ab883066687497dbe7",
+      "source_start_sample": 1868000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 7,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/007/audio.wav",
+      "sha256": "f65114bad9e8c330c806e1209c631ca699b029798f3c1cfbf88cfcfe32de3f44",
+      "source_start_sample": 2182000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 8,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/008/audio.wav",
+      "sha256": "4c0f70e41afc7e505f14c3e28e915fa26357a2472b961c377d021676f720e912",
+      "source_start_sample": 2496000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 9,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/009/audio.wav",
+      "sha256": "2a48c62c5b5291de291d7afe864a5459085c466ccb8fcadf80c4fae9420c32d0",
+      "source_start_sample": 2808000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 10,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/010/audio.wav",
+      "sha256": "9b9d803d1c6a72da2a63fcb27b38611340bed529c788f29497faed89162bd33a",
+      "source_start_sample": 3120000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 11,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/011/audio.wav",
+      "sha256": "7200457587cd56c44f2564acefaf114a4f70b830bd8e2ec1c3f7e9529652a011",
+      "source_start_sample": 3432000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 12,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/012/audio.wav",
+      "sha256": "958d726d600e9e3f488a73db2921537a3d0c6de754646e935aba6dc3e9fb0a45",
+      "source_start_sample": 3744000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 13,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/013/audio.wav",
+      "sha256": "371040cec6fc435a66293ee16fea1657155e2689e7bf338a8f47bd37f7521ea6",
+      "source_start_sample": 4058000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 14,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/014/audio.wav",
+      "sha256": "f4ac0f55ef4e79ccccc9bc0f3615ac58a39a20766981de81c40a65593f212fb0",
+      "source_start_sample": 4372000,
+      "samples": 338000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 15,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/015/audio.wav",
+      "sha256": "fc292cded420e418a8e80899d54d3eb9eea441df65da65b16fdaf6b723d4d862",
+      "source_start_sample": 4700000,
+      "samples": 338000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 16,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/016/audio.wav",
+      "sha256": "da1ae95a80515f29615ea346b8ea9247a51ed04ba909d3fbb158db15fca8015c",
+      "source_start_sample": 5026000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    },
+    {
+      "index": 17,
+      "audio": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/04/shots/017/audio.wav",
+      "sha256": "b1c17d7bf64f0f96343ba904a4992d8a7ad1b851940cf43dc37b4fb5f6e6ad77",
+      "source_start_sample": 5346000,
+      "samples": 322000,
+      "method": "isolated vocal"
+    }
+  ]
+}

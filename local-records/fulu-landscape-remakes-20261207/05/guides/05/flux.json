@@ -1,0 +1,14 @@
+{
+  "caption": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Near ground level, preserve the same small gray and white shaggy dog and short legs from the reference walking confidently down a shady residential lane. Navy bandana, paws in a natural standing gait, looking directly into the centered camera. Keep the entire real dog and all paws in frame. Late summer-day neighborhood parade, flags with red and white stripes on porches, small unfocused audience on one distant curb, leafy canopy and soft gold backlight. Dog is unmistakably the star, realistic photographic proportions. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "images": [
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_1802.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4966.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4340.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4965.png"
+  ],
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "seed": 202612070505,
+  "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/05/guides/05/guide.png"
+}

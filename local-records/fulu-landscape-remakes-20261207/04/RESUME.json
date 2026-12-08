@@ -1,0 +1,29 @@
+{
+  "title": "Who's a Good Girl?",
+  "album_number": 4,
+  "source_video": "/mnt/mongo-raid/shared/Videos/Fu Lu/Fu Lu - Who's a Good Girl - Landscape Music Video Review 1.mp4",
+  "source_audio_hash": "SHA256=3da835a2112a7fbfcb8c83feb5006d0ce411365040aeb815adc840c8851ab0e2",
+  "source_frames": 2832,
+  "fps": 24,
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/04 - Who's a Good Girl - Landscape Remake.mp4",
+  "stage": "Shared review delivered",
+  "owner_review": "pending",
+  "delivery": {
+    "title": "Who's a Good Girl?",
+    "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/04 - Who's a Good Girl - Landscape Remake.mp4",
+    "sha256": "2df38fa5a04625645d040acde82b743603182201b5db9ecc4595ba81c2a7a155",
+    "frames": 2832,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "audio_packet_sha256": "SHA256=3da835a2112a7fbfcb8c83feb5006d0ce411365040aeb815adc840c8851ab0e2",
+    "mac_playback": "AVPlayer playback advanced to 1.045383333 s",
+    "ocr": {
+      "frames_examined": 236,
+      "hits": [],
+      "sampling_seconds": 0.5
+    },
+    "owner_review": "pending",
+    "publish": "Shared review copy"
+  }
+}

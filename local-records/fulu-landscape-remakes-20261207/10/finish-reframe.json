@@ -1,0 +1,53 @@
+{
+  "reason": "Remove a generated lower-edge subtitle in the car window shot.",
+  "shots": {
+    "24": [
+      896,
+      504,
+      64,
+      0
+    ]
+  },
+  "original_ocr": {
+    "frames_examined": 480,
+    "hits": [
+      {
+        "confidence": 1,
+        "h": 0.08333333333333337,
+        "text": "Fu the'y e sout tming",
+        "time": 177,
+        "w": 0.38226744333902996,
+        "x": 0.3095930224361735,
+        "y": 0.03333333294083396
+      },
+      {
+        "confidence": 1,
+        "h": 0.08148148148148149,
+        "text": "Fu the y e sout tming",
+        "time": 177.5,
+        "w": 0.3833333333333333,
+        "x": 0.3083333330676329,
+        "y": 0.02962962968867411
+      },
+      {
+        "confidence": 1,
+        "h": 0.08148148148148149,
+        "text": "Fu the y e sout tming",
+        "time": 178,
+        "w": 0.3833333333333333,
+        "x": 0.3083333330676329,
+        "y": 0.02962962968867411
+      },
+      {
+        "confidence": 1,
+        "h": 0.08148148148148149,
+        "text": "Fu the y e sout tming",
+        "time": 178.5,
+        "w": 0.3833333333333333,
+        "x": 0.3083333330676329,
+        "y": 0.02962962968867411
+      }
+    ],
+    "sampling_seconds": 0.5
+  }
+}

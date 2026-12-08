@@ -1,0 +1,14 @@
+{
+  "caption": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. From just outside the open front passenger window of a glossy red Jeep, the same petite shaggy white and gray female dog from the reference sits fully inside on the dark seat, crest, dark eyes and black nose clear and unchanged. Medium close eye-level three-quarter view from the window, her head and chest fill the center. Dark dash and red door frame. Sunny summer neighborhood green and white house facades are softly out of focus past the opposite window. Clear blue sky, crisp midday sunlight, a tiny flag on a porch far away, vivid warm vintage pop video finish. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "images": [
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_0134.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4966.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_1803.png",
+    "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/photos/IMG_4341.png"
+  ],
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "seed": 202612070501,
+  "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/05/guides/01/guide.png"
+}

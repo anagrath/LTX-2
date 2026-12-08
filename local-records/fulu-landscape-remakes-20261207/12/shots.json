@@ -1,0 +1,554 @@
+[
+  {
+    "index": 0,
+    "scene": "old-keys",
+    "start_frame": 0,
+    "end_frame": 150,
+    "used_frames": 150,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/000/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/00/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/00/flux.json",
+      "scene": "old-keys",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 1,
+    "scene": "old-keys",
+    "start_frame": 150,
+    "end_frame": 300,
+    "used_frames": 150,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/001/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/00/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/00/flux.json",
+      "scene": "old-keys",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 2,
+    "scene": "old-ride",
+    "start_frame": 300,
+    "end_frame": 451,
+    "used_frames": 151,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/002/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/flux.json",
+      "scene": "old-ride",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0134",
+        "4966",
+        "1803",
+        "4341"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 3,
+    "scene": "old-ride",
+    "start_frame": 451,
+    "end_frame": 602,
+    "used_frames": 151,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/003/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/flux.json",
+      "scene": "old-ride",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0134",
+        "4966",
+        "1803",
+        "4341"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 4,
+    "scene": "waiting",
+    "start_frame": 602,
+    "end_frame": 754,
+    "used_frames": 152,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/004/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/02/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/02/flux.json",
+      "scene": "waiting",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 5,
+    "scene": "waiting",
+    "start_frame": 754,
+    "end_frame": 905,
+    "used_frames": 151,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/005/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/02/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/02/flux.json",
+      "scene": "waiting",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 6,
+    "scene": "return",
+    "start_frame": 905,
+    "end_frame": 1053,
+    "used_frames": 148,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/006/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/03/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/03/flux.json",
+      "scene": "return",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 7,
+    "scene": "return",
+    "start_frame": 1053,
+    "end_frame": 1200,
+    "used_frames": 147,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/007/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/03/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/03/flux.json",
+      "scene": "return",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 8,
+    "scene": "outside",
+    "start_frame": 1200,
+    "end_frame": 1356,
+    "used_frames": 156,
+    "native_frames": 161,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/008/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/flux.json",
+      "scene": "outside",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "1911",
+        "1912",
+        "4964",
+        "1803"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 9,
+    "scene": "outside",
+    "start_frame": 1356,
+    "end_frame": 1512,
+    "used_frames": 156,
+    "native_frames": 161,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/009/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/flux.json",
+      "scene": "outside",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "1911",
+        "1912",
+        "4964",
+        "1803"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 10,
+    "scene": "old-chair",
+    "start_frame": 1512,
+    "end_frame": 1666,
+    "used_frames": 154,
+    "native_frames": 161,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/010/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/flux.json",
+      "scene": "old-chair",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0074",
+        "2401",
+        "0024",
+        "2399"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 11,
+    "scene": "old-chair",
+    "start_frame": 1666,
+    "end_frame": 1819,
+    "used_frames": 153,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/011/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/flux.json",
+      "scene": "old-chair",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0074",
+        "2401",
+        "0024",
+        "2399"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 12,
+    "scene": "old-low-angle",
+    "start_frame": 1819,
+    "end_frame": 1971,
+    "used_frames": 152,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/012/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/06/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/06/flux.json",
+      "scene": "old-low-angle",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 13,
+    "scene": "old-low-angle",
+    "start_frame": 1971,
+    "end_frame": 2124,
+    "used_frames": 153,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/013/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/06/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/06/flux.json",
+      "scene": "old-low-angle",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 14,
+    "scene": "afternoon",
+    "start_frame": 2124,
+    "end_frame": 2274,
+    "used_frames": 150,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/014/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/flux.json",
+      "scene": "afternoon",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 15,
+    "scene": "afternoon",
+    "start_frame": 2274,
+    "end_frame": 2424,
+    "used_frames": 150,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/015/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/flux.json",
+      "scene": "afternoon",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 16,
+    "scene": "outside",
+    "start_frame": 2424,
+    "end_frame": 2573,
+    "used_frames": 149,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/016/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/flux.json",
+      "scene": "outside",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "1911",
+        "1912",
+        "4964",
+        "1803"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 17,
+    "scene": "outside",
+    "start_frame": 2573,
+    "end_frame": 2722,
+    "used_frames": 149,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/017/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/04/flux.json",
+      "scene": "outside",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "1911",
+        "1912",
+        "4964",
+        "1803"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 18,
+    "scene": "old-ride",
+    "start_frame": 2722,
+    "end_frame": 2873,
+    "used_frames": 151,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/018/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/flux.json",
+      "scene": "old-ride",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0134",
+        "4966",
+        "1803",
+        "4341"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 19,
+    "scene": "old-ride",
+    "start_frame": 2873,
+    "end_frame": 3024,
+    "used_frames": 151,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/019/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/01/flux.json",
+      "scene": "old-ride",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0134",
+        "4966",
+        "1803",
+        "4341"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 20,
+    "scene": "old-chair",
+    "start_frame": 3024,
+    "end_frame": 3172,
+    "used_frames": 148,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/020/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/flux.json",
+      "scene": "old-chair",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0074",
+        "2401",
+        "0024",
+        "2399"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 21,
+    "scene": "old-chair",
+    "start_frame": 3172,
+    "end_frame": 3319,
+    "used_frames": 147,
+    "native_frames": 153,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/021/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/05/flux.json",
+      "scene": "old-chair",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0074",
+        "2401",
+        "0024",
+        "2399"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 22,
+    "scene": "afternoon",
+    "start_frame": 3319,
+    "end_frame": 3435,
+    "used_frames": 116,
+    "native_frames": 121,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/022/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/flux.json",
+      "scene": "afternoon",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  },
+  {
+    "index": 23,
+    "scene": "afternoon",
+    "start_frame": 3435,
+    "end_frame": 3552,
+    "used_frames": 117,
+    "native_frames": 121,
+    "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/shots/023/job.json",
+    "sings": false,
+    "guide": {
+      "image": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/guide.png",
+      "job": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/07/flux.json",
+      "scene": "afternoon",
+      "reused_pilot": false,
+      "source_photo_ids": [
+        "0025",
+        "0075",
+        "1909",
+        "4340"
+      ]
+    },
+    "montage": false
+  }
+]

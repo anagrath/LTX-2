@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 3.9384823679865804,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. An unoccupied environment, with no animal or person visible. Choose a natural cinematic angle that makes the action and environment readable. Quiet American home at blue hour. Still camera view at knee height down a warm wood hallway toward a closed front door. A dark canvas jacket drapes on a chair at the left, and low amber lamplight makes a soft pool on the floor. Compose with a notably empty stretch of floor where a tiny dog would usually run up. Calm intimate atmosphere, slightly soft shadows and realistic home textures. No people or animals in view. Photoreal landscape folk-rock memory film, realistic detail, gentle grain, no decorative text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. An unoccupied environment, with no animal or person visible. Choose a natural cinematic angle that makes the action and environment readable. Quiet American home at blue hour. Still camera view at knee height down a warm wood hallway toward a closed front door. A dark canvas jacket drapes on a chair at the left, and low amber lamplight makes a soft pool on the floor. Compose with a notably empty stretch of floor where a tiny dog would usually run up. Calm intimate atmosphere, slightly soft shadows and realistic home textures. No people or animals in view. Photoreal landscape folk-rock memory film, realistic detail, gentle grain, no decorative text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070901,
+    "upsampled": false,
+    "generation_s": 3.400927,
+    "activation_s": 8.8e-05,
+    "cache_before": {
+      "bytes": 265671168,
+      "entries": 28,
+      "hits": 79,
+      "misses": 78
+    },
+    "cache_after": {
+      "bytes": 262391808,
+      "entries": 28,
+      "hits": 79,
+      "misses": 79
+    },
+    "peak_allocated_bytes": 18372441600,
+    "peak_reserved_bytes": 23169335296,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/09/guides/01/guide.png"
+  }
+}

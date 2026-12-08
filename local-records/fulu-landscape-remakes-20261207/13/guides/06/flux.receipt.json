@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.214240550005343,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Very close frontal landscape of the same small gray-white long-haired dog, full head and both eyes in frame, distinctive nose and forelock. Soft warm side light and unlit studio wood behind, focus on her recognizable face as if she might say something very close to the camera. Natural muzzle and no visible human body. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Very close frontal landscape of the same small gray-white long-haired dog, full head and both eyes in frame, distinctive nose and forelock. Soft warm side light and unlit studio wood behind, focus on her recognizable face as if she might say something very close to the camera. Natural muzzle and no visible human body. Photorealistic landscape music video still with real canine proportions. Keep clean framing without any lettering. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612071306,
+    "upsampled": false,
+    "generation_s": 17.685169,
+    "activation_s": 9e-05,
+    "cache_before": {
+      "bytes": 265190400,
+      "entries": 23,
+      "hits": 42,
+      "misses": 48
+    },
+    "cache_after": {
+      "bytes": 258631680,
+      "entries": 23,
+      "hits": 43,
+      "misses": 49
+    },
+    "peak_allocated_bytes": 18832194048,
+    "peak_reserved_bytes": 23133683712,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/13/guides/06/guide.png"
+  }
+}

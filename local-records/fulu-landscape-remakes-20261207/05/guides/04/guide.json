@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. The same petite real shaggy female gray-white dog with black nose and white fringed brow sits close to camera on a red picnic blanket, behind her a low blue picnic table and a soft distant outdoor July 4 gathering in a lush green garden. Her head and front legs fill the bottom two-thirds. A plate of hot dog buns rests on an elevated tabletop behind and off to one side, out of reach. Warm clean late-afternoon light, playful expression aimed at the lens, little patch of blue sky and subtle red and white decorations. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. The same petite real shaggy female gray-white dog with black nose and white fringed brow sits close to camera on a red picnic blanket, behind her a low blue picnic table and a soft distant outdoor July 4 gathering in a lush green garden. Her head and front legs fill the bottom two-thirds. A plate of hot dog buns rests on an elevated tabletop behind and off to one side, out of reach. Warm clean late-afternoon light, playful expression aimed at the lens, little patch of blue sky and subtle red and white decorations. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070504,
+  "upsampled": false,
+  "generation_s": 18.051601,
+  "activation_s": 9.1e-05,
+  "cache_before": {
+    "bytes": 265190400,
+    "entries": 24,
+    "hits": 47,
+    "misses": 53
+  },
+  "cache_after": {
+    "bytes": 265190400,
+    "entries": 24,
+    "hits": 48,
+    "misses": 54
+  },
+  "peak_allocated_bytes": 18869880832,
+  "peak_reserved_bytes": 23133683712
+}

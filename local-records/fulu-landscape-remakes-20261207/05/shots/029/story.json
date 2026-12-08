@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Photorealistic widescreen home-video memory of FuLu, faithful to the photograph. Capture a continuous two-second live-action moment with subtle breathing, a natural blink and a slight glance toward the camera. Keep her exact face, crest, nose and coat, and keep her original resting or seated pose. The camera gently drifts forward with natural scene parallax. Preserve the reference setting and lighting. One dog and no text."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    161.0,
+    163.0
+  ],
+  "transition": "Independent planned cut"
+}

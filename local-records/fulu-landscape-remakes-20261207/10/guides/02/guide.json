@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Photorealistic cinematic music video of FuLu, the exact real FEMALE dog from the supplied source-based scene reference. Preserve her recognizable delicate face, long white silky facial hair and crest, dark eyes, black canine nose, floppy silky ears, gray-and-white long body hair, natural female canine body and size. Same red dashboard and door panels, black passenger-seat leather, rainy blue-hour parked car, warm dashboard glow against cool wet parking-lot streetlights. Fixed eye-level camera matching this exact reference framing and face size throughout. FuLu acts naturally inside the stable composition. FuLu is the only vocalist. Her natural canine mouth and jaw visibly articulate the supplied FEMALE rock lead in synchronization, with expressive eyes and gentle feminine presence; keep her a real dog. She sings on the lead-vocal phrases, holds a closed relaxed mouth during instrumental pauses, with blinks and natural breathing. No extra voices or substituted soundtrack: the supplied music is fixed. The car stays parked. Preserve the selected scene composition and consistent lighting. Clean picture without text, lettering, subtitles, logos or watermarks. \n\nSCENE ACTION:\nFuLu passionately sings the rock anthem toward the camera from the passenger seat. She dances in a natural canine way: rhythmic gentle body sways, alternating small front-paw taps on the leather seat, head bobs and happy short tail flicks in time with the rock beat, interspersed with hopeful glances toward the window. Keep paws grounded in the car and natural dog anatomy, same body proportions and fur. Her face and expressive mouth stay large and readable; maintain the current medium camera distance. Only FuLu is in the car. Her long shaggy white muzzle hair and flowing silky crest remain visible through the entire shot, with the same dark eyes, black nose and gray long body hair. Preserve her original individual facial proportions and natural fur length throughout; keep the camera at the reference distance. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Photorealistic cinematic music video of FuLu, the exact real FEMALE dog from the supplied source-based scene reference. Preserve her recognizable delicate face, long white silky facial hair and crest, dark eyes, black canine nose, floppy silky ears, gray-and-white long body hair, natural female canine body and size. Same red dashboard and door panels, black passenger-seat leather, rainy blue-hour parked car, warm dashboard glow against cool wet parking-lot streetlights. Fixed eye-level camera matching this exact reference framing and face size throughout. FuLu acts naturally inside the stable composition. FuLu is the only vocalist. Her natural canine mouth and jaw visibly articulate the supplied FEMALE rock lead in synchronization, with expressive eyes and gentle feminine presence; keep her a real dog. She sings on the lead-vocal phrases, holds a closed relaxed mouth during instrumental pauses, with blinks and natural breathing. No extra voices or substituted soundtrack: the supplied music is fixed. The car stays parked. Preserve the selected scene composition and consistent lighting. Clean picture without text, lettering, subtitles, logos or watermarks. \n\nSCENE ACTION:\nFuLu passionately sings the rock anthem toward the camera from the passenger seat. She dances in a natural canine way: rhythmic gentle body sways, alternating small front-paw taps on the leather seat, head bobs and happy short tail flicks in time with the rock beat, interspersed with hopeful glances toward the window. Keep paws grounded in the car and natural dog anatomy, same body proportions and fur. Her face and expressive mouth stay large and readable; maintain the current medium camera distance. Only FuLu is in the car. Her long shaggy white muzzle hair and flowing silky crest remain visible through the entire shot, with the same dark eyes, black nose and gray long body hair. Preserve her original individual facial proportions and natural fur length throughout; keep the camera at the reference distance. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612071002,
+  "upsampled": false,
+  "generation_s": 18.785259,
+  "activation_s": 8.7e-05,
+  "cache_before": {
+    "bytes": 263791104,
+    "entries": 28,
+    "hits": 95,
+    "misses": 86
+  },
+  "cache_after": {
+    "bytes": 262391808,
+    "entries": 27,
+    "hits": 95,
+    "misses": 88
+  },
+  "peak_allocated_bytes": 18956266496,
+  "peak_reserved_bytes": 23169335296
+}

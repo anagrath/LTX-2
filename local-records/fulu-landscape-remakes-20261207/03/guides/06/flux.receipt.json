@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.67188417701982,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Single continuous landscape landscape full-bleed photorealistic film frame, photographed from a low close angle. The only subject is a natural adult right hand just about to set a charcoal gray smartphone face down onto a warm oak floor. We see the solid matte charcoal back and tiny camera lenses, with the glass screen aimed downward, impossible to see. The hand has five relaxed natural fingers, the fingertips barely touching one short edge of the phone. A narrow out-of-focus corner of navy blue upholstered sofa and a deep-blue blanket enter the upper edge. Amber evening lamplight, gentle shadows, natural cinematic shallow depth of field. One perspective and one picture filling the entire canvas seamlessly. No animal, no people except the hand, no type or graphics. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Single continuous landscape landscape full-bleed photorealistic film frame, photographed from a low close angle. The only subject is a natural adult right hand just about to set a charcoal gray smartphone face down onto a warm oak floor. We see the solid matte charcoal back and tiny camera lenses, with the glass screen aimed downward, impossible to see. The hand has five relaxed natural fingers, the fingertips barely touching one short edge of the phone. A narrow out-of-focus corner of navy blue upholstered sofa and a deep-blue blanket enter the upper edge. Amber evening lamplight, gentle shadows, natural cinematic shallow depth of field. One perspective and one picture filling the entire canvas seamlessly. No animal, no people except the hand, no type or graphics. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612070306,
+    "upsampled": false,
+    "generation_s": 18.059152,
+    "activation_s": 9.1e-05,
+    "cache_before": {
+      "bytes": 260030976,
+      "entries": 24,
+      "hits": 27,
+      "misses": 33
+    },
+    "cache_after": {
+      "bytes": 260030976,
+      "entries": 24,
+      "hits": 28,
+      "misses": 34
+    },
+    "peak_allocated_bytes": 18870536192,
+    "peak_reserved_bytes": 23135780864,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/03/guides/06/guide.png"
+  }
+}

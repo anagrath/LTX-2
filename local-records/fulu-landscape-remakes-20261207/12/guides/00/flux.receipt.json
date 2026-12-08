@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "wall_s": 18.537981276022037,
+  "details": {
+    "model": "distilled",
+    "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Photorealistic landscape landscape intimate memory from a quiet acoustic country music video. The exact little female dog Fu from the supplied photograph, with her silky side-parted white bangs, gray-black patch on one side of the face and ear, dark bright eyes, black nose, delicate small paws, wispy white muzzle and natural petite Chinese Crested build. Preserve the face pattern, real canine posture and small size. A private everyday moment seen by her person, softly lit, without visible text or graphic elements. Low intimate landscape view of a quiet home entryway. Fu waits on all four paws by the wooden front door looking high toward her person's hand entering at the edge holding two metal keys. A warm early-morning light strip crosses the floor. Keep the small dog's whole body visible and the hand safely apart from her. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Choose a natural cinematic angle that makes the action and environment readable. Photorealistic landscape landscape intimate memory from a quiet acoustic country music video. The exact little female dog Fu from the supplied photograph, with her silky side-parted white bangs, gray-black patch on one side of the face and ear, dark bright eyes, black nose, delicate small paws, wispy white muzzle and natural petite Chinese Crested build. Preserve the face pattern, real canine posture and small size. A private everyday moment seen by her person, softly lit, without visible text or graphic elements. Low intimate landscape view of a quiet home entryway. Fu waits on all four paws by the wooden front door looking high toward her person's hand entering at the edge holding two metal keys. A warm early-morning light strip crosses the floor. Keep the small dog's whole body visible and the hand safely apart from her. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+    "boxes": null,
+    "width": 1024,
+    "height": 576,
+    "steps": 16,
+    "guidance": null,
+    "seed": 202612071200,
+    "upsampled": false,
+    "generation_s": 18.039638,
+    "activation_s": 8.3e-05,
+    "cache_before": {
+      "bytes": 266589696,
+      "entries": 25,
+      "hits": 64,
+      "misses": 62
+    },
+    "cache_after": {
+      "bytes": 263310336,
+      "entries": 25,
+      "hits": 65,
+      "misses": 63
+    },
+    "peak_allocated_bytes": 18869880832,
+    "peak_reserved_bytes": 23169335296,
+    "output": "/home/anagrath/ai/outputs/fulu-landscape-remakes-20261207/12/guides/00/guide.png"
+  }
+}

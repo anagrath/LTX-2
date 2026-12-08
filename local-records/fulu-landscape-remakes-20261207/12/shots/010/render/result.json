@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/ripper-rtx/61aae4e50d08/inputs/2-audio.wav",
+  "audio_sha256": "9f06fba31de0963eeda63f911b2199830ec089e4a48301b255d844d0a8d4565a",
+  "image": "/home/anagrath/ai/outputs/ripper-rtx/61aae4e50d08/inputs/1-guide.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 161,
+  "fps": 24,
+  "seed": 202612087010,
+  "glm_state": {
+    "success": true,
+    "draft_loaded": false,
+    "worker_running": false,
+    "host": "ripper",
+    "scoped_rtx": true
+  },
+  "image_conditioning": [
+    {
+      "image": "/home/anagrath/ai/outputs/ripper-rtx/61aae4e50d08/inputs/1-guide.png",
+      "sha256": "ac7970bf670acdf8daa3ef98e1d273719a3a0f86cd6acb69d60607fca3ed7b0d",
+      "strength": 1.0,
+      "binding": "replace",
+      "frame_idx": 0
+    },
+    {
+      "image": "/home/anagrath/ai/outputs/ripper-rtx/61aae4e50d08/inputs/4-guide.png",
+      "sha256": "ac7970bf670acdf8daa3ef98e1d273719a3a0f86cd6acb69d60607fca3ed7b0d",
+      "strength": 0.75,
+      "binding": "guide",
+      "frame_idx": 0
+    }
+  ],
+  "wall_s": 399.6610149019398,
+  "peak_allocated_bytes": 16738770432,
+  "peak_reserved_bytes": 17523802112
+}

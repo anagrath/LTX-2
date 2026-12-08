@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "model": "LTX-2.5 distilled",
+  "audio_conditioned": true,
+  "audio_regenerated": false,
+  "audio": "/home/anagrath/ai/outputs/fu-ripper-title-7ef26e4983f2/009/audio.wav",
+  "audio_sha256": "2a48c62c5b5291de291d7afe864a5459085c466ccb8fcadf80c4fae9420c32d0",
+  "image": "/home/anagrath/ai/outputs/fu-ripper-title-7ef26e4983f2/009/guide.png",
+  "width": 1024,
+  "height": 576,
+  "frames": 161,
+  "fps": 24,
+  "seed": 202612079009,
+  "glm_state": {
+    "success": true,
+    "draft_loaded": false,
+    "worker_running": false,
+    "host": "ripper",
+    "scoped_rtx": true
+  },
+  "image_conditioning": [
+    {
+      "image": "/home/anagrath/ai/outputs/fu-ripper-title-7ef26e4983f2/009/guide.png",
+      "sha256": "c82c099eb203149c87e0790361224231c0cbdfd91d2cfe5cf6795608f0c3f859",
+      "strength": 1.0,
+      "binding": "replace",
+      "frame_idx": 0
+    },
+    {
+      "image": "/home/anagrath/ai/outputs/fu-ripper-title-7ef26e4983f2/009/guide.png",
+      "sha256": "c82c099eb203149c87e0790361224231c0cbdfd91d2cfe5cf6795608f0c3f859",
+      "strength": 0.75,
+      "binding": "guide",
+      "frame_idx": 0
+    }
+  ],
+  "wall_s": 398.3061703280546,
+  "peak_allocated_bytes": 16745072640,
+  "peak_reserved_bytes": 22120759296
+}

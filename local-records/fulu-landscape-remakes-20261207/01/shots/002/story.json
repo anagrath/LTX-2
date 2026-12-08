@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "Fu is the sole visible vocalist. Her natural canine jaw and lips articulate the supplied isolated lead syllables, closing and resting between phrases. Keep the muzzle visible. Small eye and ear reactions, steady head and natural body movements. No generated writing. Photorealistic widescreen view of the exact little dog in the starting image, on the same autumn path. Keep her black nose, dark eyes, narrow proportions, fine gray-tipped ear fringes and wispy forehead exactly as shown. Keep the same coat length and color, face shape, size, and real canine gait. The low camera keeps pace backward as she gently opens her jaw in time with the recording. Hold consistent autumn daylight and the same clean camera view. She keeps the same steady, natural small-dog gait on the leaf-strewn path."
+  ],
+  "active_singer": "Fu Lu",
+  "source_audio_interval": [
+    17.333333333333332,
+    26.0
+  ],
+  "transition": "Independent planned cut"
+}

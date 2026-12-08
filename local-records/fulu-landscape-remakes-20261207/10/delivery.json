@@ -1,0 +1,18 @@
+{
+  "title": "Come Back to Me",
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/10 - Come Back to Me - Landscape Remake.mp4",
+  "sha256": "61b8ef124155ac037d4f9fec3c252e7c6bbe88e9ad0d93f3d0de2bb915cc4ee3",
+  "frames": 5760,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "audio_packet_sha256": "SHA256=d4dd40bced3119021a3fc2d5facb0fed1ed54922d95695f65847f787b182c490",
+  "mac_playback": "AVPlayer playback advanced to 1.228334833 s",
+  "ocr": {
+    "frames_examined": 480,
+    "hits": [],
+    "sampling_seconds": 0.5
+  },
+  "owner_review": "pending",
+  "publish": "Shared review copy"
+}

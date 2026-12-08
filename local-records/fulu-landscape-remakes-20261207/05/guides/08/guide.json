@@ -1,0 +1,28 @@
+{
+  "model": "distilled",
+  "prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Use the original cuddle photograph as the reference for the person's natural hand holding and gently petting the same small gray-white long-haired dog. Reframe at Fu's eye level resting comfortably against a faded navy blanket at a Fourth of July porch gathering after sunset. Petite black nose, recognizable eyes and wispy crest lit by one warm soft porch lamp, muted colors behind and a touch of red fabric. One unobtrusive hand beneath the chest, her head upright, content expression, intimate and realistically photographed. Dog face centered and fully visible. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "input_prompt": "A new cinematic photorealistic landscape scene in 16:9. The images are photographs of the same small female Chinese Crested. Match Fu's dark eyes and nose, wispy pale crest, asymmetrical gray-white silky fringes, real canine muzzle and petite proportions. Create an original scene using the photos solely for the dog's identity. Close or medium-close eye-level framing, with her entire face and jaw clearly visible, relaxed with the mouth closed before she begins. Use the original cuddle photograph as the reference for the person's natural hand holding and gently petting the same small gray-white long-haired dog. Reframe at Fu's eye level resting comfortably against a faded navy blanket at a Fourth of July porch gathering after sunset. Petite black nose, recognizable eyes and wispy crest lit by one warm soft porch lamp, muted colors behind and a touch of red fabric. One unobtrusive hand beneath the chest, her head upright, content expression, intimate and realistically photographed. Dog face centered and fully visible. Photorealistic landscape American summer-pop cinematography, realistic small dog anatomy, film-like contrast, clean image without any overlay, captions, branded lettering or graphic text. Natural texture and light, stable coherent scene, free of titles, subtitles, and signage.",
+  "boxes": null,
+  "width": 1024,
+  "height": 576,
+  "steps": 16,
+  "guidance": null,
+  "seed": 202612070508,
+  "upsampled": false,
+  "generation_s": 18.040622,
+  "activation_s": 8.9e-05,
+  "cache_before": {
+    "bytes": 266589696,
+    "entries": 24,
+    "hits": 51,
+    "misses": 57
+  },
+  "cache_after": {
+    "bytes": 266589696,
+    "entries": 24,
+    "hits": 52,
+    "misses": 58
+  },
+  "peak_allocated_bytes": 18869880832,
+  "peak_reserved_bytes": 23133683712
+}

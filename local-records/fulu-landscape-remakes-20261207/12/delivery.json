@@ -1,0 +1,18 @@
+{
+  "title": "Thirteen Years",
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/12 - Thirteen Years - Landscape Remake.mp4",
+  "sha256": "9102ade251c016e18ed046095f791094206f3a546c39284d11ef81568efb7ab4",
+  "frames": 3552,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "audio_packet_sha256": "SHA256=a8e0b5db367469e2be2cf33fc48277b10b092e474ed02568c0b59baa30c3f5ec",
+  "mac_playback": "AVPlayer playback advanced to 1.090969208 s",
+  "ocr": {
+    "frames_examined": 296,
+    "hits": [],
+    "sampling_seconds": 0.5
+  },
+  "owner_review": "pending",
+  "publish": "Shared review copy"
+}

@@ -1,0 +1,13 @@
+{
+  "script": "",
+  "dialogue": [],
+  "prompts": [
+    "The singer stays offscreen in this scene. Visible animals and people keep relaxed closed mouths and act silently. Subtle natural motion in the setting, no generated writing. Widescreen scene in warm evening light. A close view of the hand holding the phone above the navy blanket. The thumb slows and stops. The camera stays focused on the phone. Its dim blue screen has only glass reflections throughout. The song plays offscreen and nobody sings on camera."
+  ],
+  "active_singer": "Offscreen",
+  "source_audio_interval": [
+    8.0,
+    12.083333333333334
+  ],
+  "transition": "Independent planned cut"
+}
