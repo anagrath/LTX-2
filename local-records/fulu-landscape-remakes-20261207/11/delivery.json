@@ -1,0 +1,18 @@
+{
+  "title": "One More Day With Fu",
+  "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/11 - One More Day With Fu - Landscape Remake.mp4",
+  "sha256": "6c1e84b452752ab4d9a29959d9af1956a8efb8321a1d016de0055921ed350597",
+  "frames": 3984,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "audio_packet_sha256": "SHA256=c4a8cd6ebac992c33ff45929a7f580f6d6103ddcf1f7d876cd8087203cf435a3",
+  "mac_playback": "AVPlayer playback advanced to 1.247733958 s",
+  "ocr": {
+    "frames_examined": 332,
+    "hits": [],
+    "sampling_seconds": 0.5
+  },
+  "owner_review": "pending",
+  "publish": "Shared review copy"
+}

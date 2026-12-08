@@ -6,6 +6,24 @@
   "source_frames": 3902,
   "fps": 24,
   "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/09 - The Day the Fu Lu Died - Landscape Remake.mp4",
-  "stage": "New guides and fixed-audio jobs planned",
-  "owner_review": "pending"
+  "stage": "Shared review delivered",
+  "owner_review": "pending",
+  "delivery": {
+    "title": "The Day the Fu Lu Died",
+    "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/09 - The Day the Fu Lu Died - Landscape Remake.mp4",
+    "sha256": "985b694c1ca00fff13d002a03ded88e1136539c8dd5c0025365f3b0e854f4596",
+    "frames": 3902,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "audio_packet_sha256": "SHA256=859ba55cf919eefacb46c100593cd91ab21340cbb90a40dc52ee6298f75b0747",
+    "mac_playback": "AVPlayer playback advanced to 1.116435126 s",
+    "ocr": {
+      "frames_examined": 326,
+      "hits": [],
+      "sampling_seconds": 0.5
+    },
+    "owner_review": "pending",
+    "publish": "Shared review copy"
+  }
 }

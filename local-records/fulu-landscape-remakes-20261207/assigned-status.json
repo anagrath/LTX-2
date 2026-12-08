@@ -45,8 +45,8 @@
       "title": "Pat My Belly",
       "shots_ready": 32,
       "shots_total": 32,
-      "delivered": false,
-      "review_needed": true
+      "delivered": true,
+      "review_needed": false
     },
     {
       "album": 13,
@@ -75,9 +75,9 @@
     {
       "album": 11,
       "title": "One More Day With Fu",
-      "shots_ready": 14,
+      "shots_ready": 29,
       "shots_total": 29,
-      "delivered": false,
+      "delivered": true,
       "review_needed": false
     },
     {
@@ -85,8 +85,8 @@
       "title": "The Day the Fu Lu Died",
       "shots_ready": 28,
       "shots_total": 28,
-      "delivered": false,
-      "review_needed": true
+      "delivered": true,
+      "review_needed": false
     },
     {
       "album": 2,

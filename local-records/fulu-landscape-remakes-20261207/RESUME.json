@@ -1,6 +1,6 @@
 {
   "play": "Original Full-Song Music Video",
-  "stage": "Full album production with one title assigned per machine",
+  "stage": "All 13 landscape remakes delivered to Shared for owner review",
   "titles": 13,
   "photo_inputs": "photo-sources.json",
   "order": [
@@ -32,12 +32,12 @@
   "services": [
     "fulu-landscape-assigned.service",
     "fulu-landscape-recover.service",
-    "fulu-landscape-artifact-fixes.service"
+    "fulu-ripper3-final-handoff.service"
   ],
   "per_title": "NN/RESUME.json",
   "status": "assigned-status.json",
   "host_status": "assigned-hosts.json",
-  "next_action": "Check assigned-status.json for verified deliveries. One More Day With Fu is rendering on the M4. Pat My Belly, The Day the Fu Lu Died, and Come Back to Me have targeted reframes documented in finish-reframe.json and are going through export checks again.",
+  "next_action": "Owner playback review. All 13 delivery receipts are in the per-title directories. For One More Day With Fu, the M4 finished its active shot while Ripper3 completed eight remaining shots. See 11/ripper3-handoff.json and 11/delivery.json.",
   "routing": "routing.json",
   "first_delivery": "07 - And the Grammy Goes to Fu - Landscape Remake.mp4"
 }

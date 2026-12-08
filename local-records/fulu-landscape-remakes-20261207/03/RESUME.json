@@ -6,6 +6,24 @@
   "source_frames": 4032,
   "fps": 24,
   "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/03 - Pat My Belly - Landscape Remake.mp4",
-  "stage": "New guides and fixed-audio jobs planned",
-  "owner_review": "pending"
+  "stage": "Shared review delivered",
+  "owner_review": "pending",
+  "delivery": {
+    "title": "Pat My Belly",
+    "shared_video": "/home/anagrath/Shared/Audio/Play It Again, Fu/Music Videos/Landscape Remakes/03 - Pat My Belly - Landscape Remake.mp4",
+    "sha256": "24e6f44da70ecedc707f2e35d5170be33c5cde18612ee734d9f78fd11fbfe57a",
+    "frames": 4032,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "audio_packet_sha256": "SHA256=09245bf33fbcd0ac52af8bbd3b5ae41264e03d7b1e8a4f3e50b28303198634ac",
+    "mac_playback": "AVPlayer playback advanced to 1.153036041 s",
+    "ocr": {
+      "frames_examined": 336,
+      "hits": [],
+      "sampling_seconds": 0.5
+    },
+    "owner_review": "pending",
+    "publish": "Shared review copy"
+  }
 }
